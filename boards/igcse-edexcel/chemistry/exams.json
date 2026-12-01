@@ -1,0 +1,23 @@
+{
+ "series": "Summer 2027",
+ "source": "Pearson Edexcel International GCSE Summer 2027 final timetable",
+ "papers": [
+  {
+   "code": "4CH1 1C",
+   "name": "Chemistry Paper 1 (also the Chemistry paper of Science Double Award, 4SD0)",
+   "date": "2027-05-18",
+   "session": "Afternoon",
+   "length": "2 hours",
+   "marks": 110
+  },
+  {
+   "code": "4CH1 2C",
+   "name": "Chemistry Paper 2",
+   "date": "2027-06-15",
+   "session": "Morning",
+   "length": "1 hour 15 minutes",
+   "marks": 70
+  }
+ ],
+ "note": "The R papers (1CR and 2CR) are on the same dates. Your centre sets the start time."
+}

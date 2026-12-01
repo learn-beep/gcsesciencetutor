@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import QuestionCard from '../../components/QuestionCard.astro';
+import { allPapers, byId, topicByslug } from '../../lib/data';
+import { S, IG, AQA_SEP, kindOf } from '../../lib/subject';
+export function getStaticPaths() {
+  return allPapers.map((p) => ({ params: { slug: p.slug }, props: { paper: p } }));
+}
+const { paper } = Astro.props;
+const qs = paper.questions.map((id) => byId.get(id)).filter(Boolean);
+const kind = kindOf(paper.qual);
+const own = paper.spec === IG.code;
+const code = `${paper.spec}/${paper.paperNo}`;
+const name = own ? `${IG.qualShort} ${S} ${paper.paper}` : paper.paper;
+const title = `${paper.series} ${name} (${code})`;
+---
+<Base title={`${IG.boardShort} ${title}: questions, mark scheme and examiner's report`} description={`Every question in ${IG.boardName} ${title} with its topic, marks and AO, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+  <h1>{paper.series}: {name}</h1>
+  <p class="muted">{code}{kind && own ? ` · ${kind.name || paper.qual} · ${kind.time}, ${kind.marks} marks` : ''} · {qs.length} question parts · <a href={AQA_SEP} rel="noopener">Papers on {IG.boardShort}'s site</a></p>
+  {!own && <p class="muted">This is a combined-science paper: only its {S.toLowerCase()} questions ({paper.total} marks) are here.</p>}
+  {own && kind && paper.total < kind.marks && <p class="muted">{paper.total} of the {kind.marks} marks are here: one or more questions were withdrawn or could not be shown.</p>}
+  <h2>Question by question</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>AO</th><th>Type</th></tr></thead>
+    <tbody>{qs.map((q) => <tr>
+      <td><a href={`#${q.id}`}>{q.question}</a></td>
+      <td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name ?? t}</a></>)}</td>
+      <td>{q.marks}</td><td>{q.aoText}</td><td>{q.format}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <h2>The questions</h2>
+  <div class="jump">{qs.map((q) => <a href={`#${q.id}`}>{q.question}</a>)}</div>
+  {qs.map((q) => <QuestionCard q={q} showTopics={true} />)}
+</Base>

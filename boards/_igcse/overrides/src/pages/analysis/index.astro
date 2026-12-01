@@ -1,0 +1,26 @@
+---
+import { S, IG, shortSeries } from '../../lib/subject';
+import Base from '../../layouts/Base.astro';
+import Heatmap from '../../components/Heatmap.astro';
+import weighting from '../../data/weighting.json';
+import { allPapers } from '../../lib/data';
+const areas = Object.entries(weighting.areas);
+const series = [...new Set(allPapers.filter((p) => p.kind === 'exam').map((p) => p.series))].reverse();
+const marksFor = (qual) => (s, area) => allPapers.filter((p) => p.qual === qual && p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0);
+const MONTH = { January: 1, March: 3, June: 6, November: 11 };
+const key = (x) => Number(x.split(' ')[1]) * 100 + (MONTH[x.split(' ')[0]] || 0);
+const ordered = [...series].sort((a, b) => key(a) - key(b));
+const own = (p) => p.spec === IG.code;
+const marks = (qual) => (s, area) => allPapers.filter((p) => own(p) && p.qual === qual && p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0);
+const kinds = IG.papers.filter((k) => allPapers.some((p) => own(p) && p.qual === k.k));
+---
+<Base title={`What comes up in ${IG.short}: marks by topic in every series`} context="analysis">
+  <h1>What comes up, paper by paper</h1>
+  <p>Marks assessed under each section of the {IG.docName} in each series, from our tagging of every question part. Darker cells carry more marks; the right-hand column is the total. A part that assesses two sections counts its marks under both, and where a series has more than one version of a paper their marks are added together.</p>
+  {kinds.map((k) => <>
+    <h2>{k.k} ({k.marks} marks)</h2>
+    <Heatmap areas={areas.filter(([a]) => ordered.some((s) => marks(k.k)(s, a)))} series={ordered.filter((s) => allPapers.some((p) => own(p) && p.qual === k.k && p.series === s))} value={marks(k.k)} title={`Marks by section by series, ${k.k}`} short={(s) => shortSeries(s).replace(' 20', ' ')} />
+  </>)}
+  <p class="muted">{IG.latestNote}</p>
+  <p><a href="/what-came-up/">What came up in the latest papers</a> · <a href="/timeline/">Every paper as a timeline</a></p>
+</Base>

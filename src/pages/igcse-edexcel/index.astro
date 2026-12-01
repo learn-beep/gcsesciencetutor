@@ -1,0 +1,11 @@
+---
+import IgcseHome from '../../components/IgcseHome.astro';
+import home from '../../data/home.json';
+const cam = !!(home as any)['igcse-cambridge/biology'];
+---
+<IgcseHome section="igcse-edexcel" board="Pearson Edexcel" short="Edexcel" qual="International GCSE" codes={{ biology: '4BI1', chemistry: '4CH1', physics: '4PH1' }}
+  blurb="Pearson Edexcel International GCSEs in Biology (4BI1), Chemistry (4CH1) and Physics (4PH1) are graded 9 to 1 and have no tiers: every candidate sits the same papers. There is no coursework and no practical exam; practical work is examined in the written papers."
+  structure="Each science has two papers. Paper 1 is 2 hours and 110 marks (61.1% of the grade) and covers the core content. Paper 2 is 1 hour 15 minutes and 70 marks (38.9%) and can ask about anything in the specification, including the statements printed in bold."
+  double="Students taking International GCSE Science (Double Award) (4SD0) sit only the three Paper 1s (1B, 1C and 1P) and receive two grades, from 9-9 to 1-1. Every Paper 1 question on this site is a Double Award question too, and each subject section marks the content that is not in Double Award.">
+  {cam && <> · <a href="/igcse-cambridge/">Cambridge IGCSE Biology, Chemistry and Physics</a></>}
+</IgcseHome>

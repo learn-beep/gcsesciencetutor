@@ -11,20 +11,30 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.part
 const current = allQuestions.filter((q) => !q.notCurrentSpec).length;
 const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).sort((a, b) => Number(b.split(' ')[1]) - Number(a.split(' ')[1]))[0];
 const H: any = home;
-const total = Object.values(H).reduce((n: number, x: any) => n + x.parts, 0);
+const total = SUBJECTS.reduce((n: number, x) => n + H[x.sub].parts, 0);
+const IGB = [['igcse-edexcel', 'Edexcel International GCSE', 'Pearson Edexcel International GCSE Biology (4BI1), Chemistry (4CH1) and Physics (4PH1), including the papers shared with Science (Double Award)'], ['igcse-cambridge', 'Cambridge IGCSE', 'Cambridge IGCSE Biology (0610), Chemistry (0620) and Physics (0625), Extended papers']]
+  .map(([sec, name, text]) => ({ sec, name, text, subs: SUBJECTS.filter((x) => H[`${sec}/${x.sub}`]) })).filter((b) => b.subs.length)
+  .map((b) => ({ ...b, parts: b.subs.reduce((n: number, x) => n + H[`${b.sec}/${x.sub}`].parts, 0) }));
 const dates = SUBJECTS.flatMap((x) => H[x.sub].exams.map((e: any) => ({ ...e, sub: x.name }))).sort((a: any, b: any) => a.date.localeCompare(b.date));
 const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'long' });
 const sepOnly = allTopics.filter((t: any) => !(t.asStatements || []).length).length;
 const sam = (tutors as any[])[0];
 ---
 {IS_HOME ? (
-<Base title="GCSE Science past-paper questions by topic: AQA Biology, Chemistry and Physics" context="home" leadLine="Not sure where to start? Tell us the year group, the course and the target grade and we will arrange a trial lesson with Sam.">
+<Base title="GCSE and IGCSE Science past-paper questions by topic: Biology, Chemistry and Physics" context="home" leadLine="Not sure where to start? Tell us the year group, the course and the target grade and we will arrange a trial lesson with Sam.">
   <h1>GCSE Science past-paper questions, one topic at a time</h1>
   <p>{total.toLocaleString()} question parts from every AQA GCSE Biology, Chemistry and Physics higher-tier paper since 2018, for separate sciences and Combined Science: Trilogy, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
 
   <div class="tiles">
     {SUBJECTS.map((x) => <a class="tile-card" href={`/${x.sub}/`}><Icon name="book" /><strong>{x.name}</strong><span>{H[x.sub].parts.toLocaleString()} question parts from {H[x.sub].papers} papers, in {H[x.sub].topics} topics. GCSE {x.name} ({x.code}) and the {x.name} papers of Combined Science (8464).</span></a>)}
   </div>
+
+  {IGB.length > 0 && <>
+  <h2>IGCSE sciences</h2>
+  <p>Taking International GCSEs? The same tools, built from each board's own papers.</p>
+  <div class="tiles">
+    {IGB.map((b) => <a class="tile-card" href={`/${b.sec}/`}><Icon name="book" /><strong>{b.name}</strong><span>{b.parts.toLocaleString()} question parts. {b.text}.</span></a>)}
+  </div></>}
 
   <h2>Separate sciences or Combined Science?</h2>
   <p>Most students take <strong>Combined Science: Trilogy</strong> (8464): six papers, two each in biology, chemistry and physics, each 1 hour 15 minutes and 70 marks, giving two grades from 9-9 down to 1-1. Students taking <strong>separate sciences</strong> (triple science) sit GCSE Biology (8461), Chemistry (8462) and Physics (8463): two papers in each, 1 hour 45 minutes and 100 marks, and a grade for each subject.</p>

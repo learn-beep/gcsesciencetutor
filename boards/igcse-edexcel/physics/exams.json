@@ -1,0 +1,23 @@
+{
+ "series": "Summer 2027",
+ "source": "Pearson Edexcel International GCSE Summer 2027 final timetable",
+ "papers": [
+  {
+   "code": "4PH1 1P",
+   "name": "Physics Paper 1 (also the Physics paper of Science Double Award, 4SD0)",
+   "date": "2027-05-25",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 110
+  },
+  {
+   "code": "4PH1 2P",
+   "name": "Physics Paper 2",
+   "date": "2027-06-18",
+   "session": "Morning",
+   "length": "1 hour 15 minutes",
+   "marks": 70
+  }
+ ],
+ "note": "The R papers (1PR and 2PR) are on the same dates. Your centre sets the start time."
+}

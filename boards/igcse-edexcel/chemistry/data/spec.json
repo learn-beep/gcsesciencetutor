@@ -1,0 +1,2962 @@
+[
+{
+"code": "1",
+"title": "Principles of chemistry",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": null,
+"statements": []
+},
+{
+"code": "1.a",
+"title": "States of matter",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "states-of-matter",
+"statements": [
+{
+"id": "1.1",
+"short": "",
+"text": "understand the three states of matter in terms of the arrangement, movement and energy of the particles",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.2",
+"short": "",
+"text": "understand the interconversions between the three states of matter in terms of: the names of the interconversions how they are achieved the changes in arrangement, movement and energy of the particles.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.3",
+"short": "",
+"text": "understand how the results of experiments involving the dilution of coloured solutions and diffusion of gases can be explained",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.4",
+"short": "",
+"text": "know what is meant by the terms: solvent solute solution saturated solution.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.5C",
+"short": "",
+"text": "know what is meant by the term solubility in the units g per 100 g of solvent",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.6C",
+"short": "",
+"text": "understand how to plot and interpret solubility curves",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"states-of-matter"
+]
+},
+{
+"id": "1.7C",
+"short": "",
+"text": "practical: investigate the solubility of a solid in water at a specific temperature",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"states-of-matter"
+]
+}
+]
+},
+{
+"code": "1.b",
+"title": "Elements, compounds and mixtures",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "elements-compounds-and-mixtures",
+"statements": [
+{
+"id": "1.8",
+"short": "",
+"text": "understand how to classify a substance as an element, compound or mixture",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+},
+{
+"id": "1.9",
+"short": "",
+"text": "understand that a pure substance has a fixed melting and boiling point, but that a mixture may melt or boil over a range of temperatures",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+},
+{
+"id": "1.10",
+"short": "",
+"text": "describe these experimental techniques for the separation of mixtures: simple distillation fractional distillation filtration crystallisation paper chromatography.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+},
+{
+"id": "1.11",
+"short": "",
+"text": "understand how a chromatogram provides information about the composition of a mixture",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+},
+{
+"id": "1.12",
+"short": "",
+"text": "understand how to use the calculation of Rf values to identify the components of a mixture",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+},
+{
+"id": "1.13",
+"short": "",
+"text": "practical: investigate paper chromatography using inks/food colourings",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"elements-compounds-and-mixtures"
+]
+}
+]
+},
+{
+"code": "1.c",
+"title": "Atomic structure",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "atomic-structure",
+"statements": [
+{
+"id": "1.14",
+"short": "",
+"text": "know what is meant by the terms atom and molecule",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"atomic-structure"
+]
+},
+{
+"id": "1.15",
+"short": "",
+"text": "know the structure of an atom in terms of the positions, relative masses and relative charges of sub-atomic particles",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"atomic-structure"
+]
+},
+{
+"id": "1.16",
+"short": "",
+"text": "know what is meant by the terms atomic number, mass number, isotopes and relative atomic mass (Ar)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"atomic-structure"
+]
+},
+{
+"id": "1.17",
+"short": "",
+"text": "be able to calculate the relative atomic mass of an element (Ar) from isotopic abundances",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"atomic-structure"
+]
+}
+]
+},
+{
+"code": "1.d",
+"title": "The Periodic Table",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "the-periodic-table",
+"statements": [
+{
+"id": "1.18",
+"short": "",
+"text": "understand how elements are arranged in the Periodic Table: in order of atomic number in groups and periods.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.19",
+"short": "",
+"text": "understand how to deduce the electronic configurations of the first 20 elements from their positions in the Periodic Table",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.20",
+"short": "",
+"text": "understand how to use electrical conductivity and the acid-base character of oxides to classify elements as metals or non-metals",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.21",
+"short": "",
+"text": "identify an element as a metal or a non-metal according to its position in the Periodic Table",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.22",
+"short": "",
+"text": "understand how the electronic configuration of a main group element is related to its position in the Periodic Table",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.23",
+"short": "",
+"text": "understand why elements in the same group of the Periodic Table have similar chemical properties",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+},
+{
+"id": "1.24",
+"short": "",
+"text": "understand why the noble gases (Group 0) do not readily react",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"the-periodic-table"
+]
+}
+]
+},
+{
+"code": "1.e",
+"title": "Chemical formulae, equations and calculations",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "chemical-formulae-equations-and-calculations",
+"statements": [
+{
+"id": "1.25",
+"short": "",
+"text": "write word equations and balanced chemical equations (including state symbols): for reactions studied in this specification for unfamiliar reactions where suitable information is provided.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.26",
+"short": "",
+"text": "calculate relative formula masses (including relative molecular masses) (Mr) from relative atomic masses (Ar)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.27",
+"short": "",
+"text": "know that the mole (mol) is the unit for the amount of a substance",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.28",
+"short": "",
+"text": "understand how to carry out calculations involving amount of substance, relative atomic mass (Ar) and relative formula mass (Mr)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.29",
+"short": "",
+"text": "calculate reacting masses using experimental data and chemical equations",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.30",
+"short": "",
+"text": "calculate percentage yield",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.31",
+"short": "",
+"text": "understand how the formulae of simple compounds can be obtained experimentally, including metal oxides, water and salts containing water of crystallisation",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.32",
+"short": "",
+"text": "know what is meant by the terms empirical formula and molecular formula",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.33",
+"short": "",
+"text": "calculate empirical and molecular formulae from experimental data",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.34C",
+"short": "",
+"text": "understand how to carry out calculations involving amount of substance, volume and concentration (in mol/dm3) of solution",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.35C",
+"short": "",
+"text": "understand how to carry out calculations involving gas volumes and the molar volume of a gas (24 dm3 and 24 000 cm3 at room temperature and pressure (rtp))",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+},
+{
+"id": "1.36",
+"short": "",
+"text": "practical: know how to determine the formula of a metal oxide by combustion (e.g. magnesium oxide) or by reduction (e.g. copper(II) oxide)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-formulae-equations-and-calculations"
+]
+}
+]
+},
+{
+"code": "1.f",
+"title": "Ionic bonding",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "ionic-bonding",
+"statements": [
+{
+"id": "1.37",
+"short": "",
+"text": "understand how ions are formed by electron loss or gain",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.38",
+"short": "",
+"text": "know the charges of these ions: metals in Groups 1, 2 and 3 non-metals in Groups 5, 6 and 7 Ag+, Cu2+, Fe2+, Fe3+, Pb2+, Zn2+ hydrogen (H+), hydroxide (OH–), ammonium (NH4+), carbonate (CO32–), nitrate (NO3-), sulfate (SO42–).",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.39",
+"short": "",
+"text": "write formulae for compounds formed between the ions listed above",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.40",
+"short": "",
+"text": "draw dot-and-cross diagrams to show the formation of ionic compounds by electron transfer, limited to combinations of elements from Groups 1, 2, 3 and 5, 6, 7 only outer electrons need be shown",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.41",
+"short": "",
+"text": "understand ionic bonding in terms of electrostatic attractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.42",
+"short": "",
+"text": "understand why compounds with giant ionic lattices have high melting and boiling points",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+},
+{
+"id": "1.43",
+"short": "",
+"text": "know that ionic compounds do not conduct electricity when solid, but do conduct electricity when molten and in aqueous solution",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"ionic-bonding"
+]
+}
+]
+},
+{
+"code": "1.g",
+"title": "Covalent bonding",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "covalent-bonding",
+"statements": [
+{
+"id": "1.44",
+"short": "",
+"text": "know that a covalent bond is formed between atoms by the sharing of a pair of electrons",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.45",
+"short": "",
+"text": "understand covalent bonds in terms of electrostatic attractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.46",
+"short": "",
+"text": "understand how to use dot-and-cross diagrams to represent covalent bonds in: diatomic molecules, including hydrogen, oxygen, nitrogen, halogens and hydrogen halides inorganic molecules including water, ammonia and carbon dioxide organic molecules containing up to two carbon atoms, including methane, ethane, ethene and those containing halogen atoms.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.47",
+"short": "",
+"text": "explain why substances with a simple molecular structures are gases or liquids, or solids with low melting and boiling points the term intermolecular forces of attraction can be used to represent all forces between molecules",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.48",
+"short": "",
+"text": "explain why the melting and boiling points of substances with simple molecular structures increase, in general, with increasing relative molecular mass",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.49",
+"short": "",
+"text": "explain why substances with giant covalent structures are solids with high melting and boiling points",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.50",
+"short": "",
+"text": "explain how the structures of diamond, graphite and C60 fullerene influence their physical properties, including electrical conductivity and hardness",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+},
+{
+"id": "1.51",
+"short": "",
+"text": "know that covalent compounds do not usually conduct electricity",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"covalent-bonding"
+]
+}
+]
+},
+{
+"code": "1.h",
+"title": "Metallic bonding",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "metallic-bonding",
+"statements": [
+{
+"id": "1.52C",
+"short": "",
+"text": "know how to represent a metallic lattice by a 2-D diagram",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"metallic-bonding"
+]
+},
+{
+"id": "1.53C",
+"short": "",
+"text": "understand metallic bonding in terms of electrostatic attractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"metallic-bonding"
+]
+},
+{
+"id": "1.54C",
+"short": "",
+"text": "explain typical physical properties of metals, including electrical conductivity and malleability",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"metallic-bonding"
+]
+}
+]
+},
+{
+"code": "1.i",
+"title": "Electrolysis",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 1,
+"aLevelOnly": false,
+"topic": "electrolysis",
+"statements": [
+{
+"id": "1.55C",
+"short": "",
+"text": "understand why covalent compounds do not conduct electricity",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+},
+{
+"id": "1.56C",
+"short": "",
+"text": "understand why ionic compounds conduct electricity only when molten or in aqueous solution",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+},
+{
+"id": "1.57C",
+"short": "",
+"text": "know that anion and cation are terms used to refer to negative and positive ions respectively",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+},
+{
+"id": "1.58C",
+"short": "",
+"text": "describe experiments to investigate electrolysis, using inert electrodes, of molten compounds (including lead(II) bromide) and aqueous solutions (including sodium chloride, dilute sulfuric acid and copper(II) sulfate) and to predict the products",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+},
+{
+"id": "1.59C",
+"short": "",
+"text": "write ionic half-equations representing the reactions at the electrodes during electrolysis and understand why these reactions are classified as oxidation or reduction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+},
+{
+"id": "1.60C",
+"short": "",
+"text": "practical: investigate the electrolysis of aqueous solutions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"electrolysis"
+]
+}
+]
+},
+{
+"code": "2",
+"title": "Inorganic chemistry",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": null,
+"statements": []
+},
+{
+"code": "2.a",
+"title": "Group 1 (alkali metals) – lithium, sodium and potassium",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "group-1-alkali-metals-lithium-sodium-and-potassium",
+"statements": [
+{
+"id": "2.1",
+"short": "",
+"text": "understand how the similarities in the reactions of these elements with water provide evidence for their recognition as a family of elements",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-1-alkali-metals-lithium-sodium-and-potassium"
+]
+},
+{
+"id": "2.2",
+"short": "",
+"text": "understand how the differences between the reactions of these elements with air and water provide evidence for the trend in reactivity in Group 1",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-1-alkali-metals-lithium-sodium-and-potassium"
+]
+},
+{
+"id": "2.3",
+"short": "",
+"text": "use knowledge of trends in Group 1 to predict the properties of other alkali metals",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-1-alkali-metals-lithium-sodium-and-potassium"
+]
+},
+{
+"id": "2.4C",
+"short": "",
+"text": "explain the trend in reactivity in Group 1 in terms of electronic configurations",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"group-1-alkali-metals-lithium-sodium-and-potassium"
+]
+}
+]
+},
+{
+"code": "2.b",
+"title": "Group 7 (halogens) – chlorine, bromine and iodine",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "group-7-halogens-chlorine-bromine-and-iodine",
+"statements": [
+{
+"id": "2.5",
+"short": "",
+"text": "know the colours, physical states (at room temperature) and trends in physical properties of these elements",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-7-halogens-chlorine-bromine-and-iodine"
+]
+},
+{
+"id": "2.6",
+"short": "",
+"text": "use knowledge of trends in Group 7 to predict the properties of other halogens",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-7-halogens-chlorine-bromine-and-iodine"
+]
+},
+{
+"id": "2.7",
+"short": "",
+"text": "understand how displacement reactions involving halogens and halides provide evidence for the trend in reactivity in Group 7",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"group-7-halogens-chlorine-bromine-and-iodine"
+]
+},
+{
+"id": "2.8C",
+"short": "",
+"text": "explain the trend in reactivity in Group 7 in terms of electronic configurations",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"group-7-halogens-chlorine-bromine-and-iodine"
+]
+}
+]
+},
+{
+"code": "2.c",
+"title": "Gases in the atmosphere",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "gases-in-the-atmosphere",
+"statements": [
+{
+"id": "2.9",
+"short": "",
+"text": "know the approximate percentages by volume of the four most abundant gases in dry air",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+},
+{
+"id": "2.10",
+"short": "",
+"text": "understand how to determine the percentage by volume of oxygen in air using experiments involving the reactions of metals (e.g. iron) and non-metals (e.g. phosphorus) with air",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+},
+{
+"id": "2.11",
+"short": "",
+"text": "describe the combustion of elements in oxygen, including magnesium, hydrogen and sulfur",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+},
+{
+"id": "2.12",
+"short": "",
+"text": "describe the formation of carbon dioxide from the thermal decomposition of metal carbonates, including copper(II) carbonate",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+},
+{
+"id": "2.13",
+"short": "",
+"text": "know that carbon dioxide is a greenhouse gas and that increasing amounts in the atmosphere may contribute to climate change",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+},
+{
+"id": "2.14",
+"short": "",
+"text": "practical: determine the approximate percentage by volume of oxygen in air using a metal or a non-metal",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"gases-in-the-atmosphere"
+]
+}
+]
+},
+{
+"code": "2.d",
+"title": "Reactivity series",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "reactivity-series",
+"statements": [
+{
+"id": "2.15",
+"short": "",
+"text": "understand how metals can be arranged in a reactivity series based on their reactions with: water dilute hydrochloric or sulfuric acid.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.16",
+"short": "",
+"text": "understand how metals can be arranged in a reactivity series based on their displacement reactions between: metals and metal oxides metals and aqueous solutions of metal salts.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.17",
+"short": "",
+"text": "know the order of reactivity of these metals: potassium, sodium, lithium, calcium, magnesium, aluminium, zinc, iron, copper, silver, gold",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.18",
+"short": "",
+"text": "know the conditions under which iron rusts",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.19",
+"short": "",
+"text": "understand how the rusting of iron may be prevented by: barrier methods galvanising sacrificial protection.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.20",
+"short": "",
+"text": "understand the terms: oxidation reduction redox oxidising agent reducing agent in terms of gain or loss of oxygen and loss or gain of electrons.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+},
+{
+"id": "2.21",
+"short": "",
+"text": "practical: investigate reactions between dilute hydrochloric and sulfuric acids and metals (e.g. magnesium, zinc and iron)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reactivity-series"
+]
+}
+]
+},
+{
+"code": "2.e",
+"title": "Extraction and uses of metals",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "extraction-and-uses-of-metals",
+"statements": [
+{
+"id": "2.22C",
+"short": "",
+"text": "know that most metals are extracted from ores found in the Earth’s crust and that unreactive metals are often found as the uncombined element",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+},
+{
+"id": "2.23C",
+"short": "",
+"text": "explain how the method of extraction of a metal is related to its position in the reactivity series, illustrated by carbon extraction for iron and electrolysis for aluminium",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+},
+{
+"id": "2.24C",
+"short": "",
+"text": "be able to comment on a metal extraction process, given appropriate information detailed knowledge of the processes used in the extraction of a specific metal is not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+},
+{
+"id": "2.25C",
+"short": "",
+"text": "explain the uses of aluminium, copper, iron and steel in terms of their properties the types of steel will be limited to low-carbon (mild), high-carbon and stainless",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+},
+{
+"id": "2.26C",
+"short": "",
+"text": "know that an alloy is a mixture of a metal and one or more elements, usually other metals or carbon",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+},
+{
+"id": "2.27C",
+"short": "",
+"text": "explain why alloys are harder than pure metals",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"extraction-and-uses-of-metals"
+]
+}
+]
+},
+{
+"code": "2.f",
+"title": "Acids, alkalis and titrations",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "acids-alkalis-and-titrations",
+"statements": [
+{
+"id": "2.28",
+"short": "",
+"text": "describe the use of litmus, phenolphthalein and methyl orange to distinguish between acidic and alkaline solutions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+},
+{
+"id": "2.29",
+"short": "",
+"text": "understand how to use the pH scale, from 0–14, can be used to classify solutions as strongly acidic (0–3), weakly acidic (4–6), neutral (7), weakly alkaline (8–10) and strongly alkaline (11–14)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+},
+{
+"id": "2.30",
+"short": "",
+"text": "describe the use of universal indicator to measure the approximate pH value of an aqueous solution",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+},
+{
+"id": "2.31",
+"short": "",
+"text": "know that acids in aqueous solution are a source of hydrogen ions and alkalis in a aqueous solution are a source of hydroxide ions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+},
+{
+"id": "2.32",
+"short": "",
+"text": "know that alkalis can neutralise acids",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+},
+{
+"id": "2.33C",
+"short": "",
+"text": "describe how to carry out an acid-alkali titration",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"acids-alkalis-and-titrations"
+]
+}
+]
+},
+{
+"code": "2.g",
+"title": "Acids, bases and salt preparations",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "acids-bases-and-salt-preparations",
+"statements": [
+{
+"id": "2.34",
+"short": "",
+"text": "know the general rules for predicting the solubility of ionic compounds in water: common sodium, potassium and ammonium compounds are soluble all nitrates are soluble common chlorides are soluble, except those of silver and lead(II) common sulfates are soluble, except for those of barium, calcium and lead(II) common carbonates are insoluble, except for those of sodium, potassium and ammonium common hydroxides are insoluble except for those of sodium, potassium and calcium (calcium hydroxide is slightly soluble).",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.35",
+"short": "",
+"text": "understand acids and bases in terms of proton transfer",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.36",
+"short": "",
+"text": "understand that an acid is a proton donor and a base is a proton acceptor",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.37",
+"short": "",
+"text": "describe the reactions of hydrochloric acid, sulfuric acid and nitric acid with metals, bases and metal carbonates (excluding the reactions between nitric acid and metals) to form salts",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.38",
+"short": "",
+"text": "know that metal oxides, metal hydroxides and ammonia can act as bases, and that alkalis are bases that are soluble in water",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.39",
+"short": "",
+"text": "describe an experiment to prepare a pure, dry sample of a soluble salt, starting from an insoluble reactant",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.40C",
+"short": "",
+"text": "describe an experiment to prepare a pure, dry sample of a soluble salt, starting from an acid and alkali",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.41C",
+"short": "",
+"text": "describe an experiment to prepare a pure, dry sample of an insoluble salt, starting from two soluble reactants",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.42",
+"short": "",
+"text": "practical: prepare a sample of pure, dry hydrated copper(II) sulfate crystals starting from copper(II) oxide",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+},
+{
+"id": "2.43C",
+"short": "",
+"text": "practical: prepare a sample of pure, dry lead(II) sulfate",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"acids-bases-and-salt-preparations"
+]
+}
+]
+},
+{
+"code": "2.h",
+"title": "Chemical tests",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 2,
+"aLevelOnly": false,
+"topic": "chemical-tests",
+"statements": [
+{
+"id": "2.44",
+"short": "",
+"text": "describe tests for these gases: hydrogen oxygen carbon dioxide ammonia chlorine.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.45",
+"short": "",
+"text": "describe how to carry out a flame test",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.46",
+"short": "",
+"text": "know the colours formed in flame tests for these cations: Li+ is red Na+ is yellow K+ is lilac Ca2+ is orange-red Cu2+ is blue-green.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.47",
+"short": "",
+"text": "describe tests for these cations: NH4+ using sodium hydroxide solution and identifying the gas evolved Cu2+, Fe2+ and Fe3+ using sodium hydroxide solution.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.48",
+"short": "",
+"text": "describe tests for these anions: Cl–, Br– and I– using acidified silver nitrate solution SO42– using acidified barium chloride solution CO32– using hydrochloric acid and identifying the gas evolved.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.49",
+"short": "",
+"text": "describe a test for the presence of water using anhydrous copper(II) sulfate",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+},
+{
+"id": "2.50",
+"short": "",
+"text": "describe a physical test to show whether a sample of water is pure",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"chemical-tests"
+]
+}
+]
+},
+{
+"code": "3",
+"title": "Physical chemistry",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 3,
+"aLevelOnly": false,
+"topic": null,
+"statements": []
+},
+{
+"code": "3.a",
+"title": "Energetics",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 3,
+"aLevelOnly": false,
+"topic": "energetics",
+"statements": [
+{
+"id": "3.1",
+"short": "",
+"text": "know that chemical reactions in which heat energy is given out are described as exothermic, and those in which heat energy is taken in are described as endothermic",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.2",
+"short": "",
+"text": "describe simple calorimetry experiments for reactions such as combustion, displacement, dissolving and neutralisation",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.3",
+"short": "",
+"text": "calculate the heat energy change from a measured temperature change using the expression Q = mcΔT",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.4",
+"short": "",
+"text": "calculate the molar enthalpy change (ΔH) from the heat energy change, Q",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.5C",
+"short": "",
+"text": "draw and explain energy level diagrams to represent exothermic and endothermic reactions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.6C",
+"short": "",
+"text": "know that bond-breaking is an endothermic process and that bond-making is an exothermic process",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.7C",
+"short": "",
+"text": "use bond energies to calculate the enthalpy change during a chemical reaction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"energetics"
+]
+},
+{
+"id": "3.8",
+"short": "",
+"text": "practical: investigate temperature changes accompanying some of the following types of change: salts dissolving in water neutralisation reactions displacement reactions combustion reactions.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"energetics"
+]
+}
+]
+},
+{
+"code": "3.b",
+"title": "Rates of reaction",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 3,
+"aLevelOnly": false,
+"topic": "rates-of-reaction",
+"statements": [
+{
+"id": "3.9",
+"short": "",
+"text": "describe experiments to investigate the effects of changes in surface area of a solid, concentration of a solution, temperature and the use of a catalyst on the rate of a reaction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.10",
+"short": "",
+"text": "describe the effects of changes in surface area of a solid, concentration of a solution, pressure of a gas, temperature and the use of a catalyst on the rate of a reaction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.11",
+"short": "",
+"text": "explain the effects of changes in surface area of a solid, concentration of a solution, pressure of a gas and temperature on the rate of a reaction in terms of particle collision theory",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.12",
+"short": "",
+"text": "know that a catalyst is a substance that increases the rate of a reaction, but is chemically unchanged at the end of the reaction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.13",
+"short": "",
+"text": "know that a catalyst works by providing an alternative pathway with lower activation energy",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.14C",
+"short": "",
+"text": "draw and explain reaction profile diagrams showing ΔH and activation energy",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.15",
+"short": "",
+"text": "practical: investigate the effect of changing the surface area of marble chips and of changing the concentration of hydrochloric acid on the rate of reaction between marble chips and dilute hydrochloric acid",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+},
+{
+"id": "3.16",
+"short": "",
+"text": "practical: investigate the effect of different solids on the catalytic decomposition of hydrogen peroxide solution",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"rates-of-reaction"
+]
+}
+]
+},
+{
+"code": "3.c",
+"title": "Reversible reactions and equilibria",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 3,
+"aLevelOnly": false,
+"topic": "reversible-reactions-and-equilibria",
+"statements": [
+{
+"id": "3.17",
+"short": "",
+"text": "know that some reactions are reversible and this is indicated by the symbol ⇌ in equations",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+},
+{
+"id": "3.18",
+"short": "",
+"text": "describe reversible reactions such as the dehydration of hydrated copper(II) sulfate and the effect of heat on ammonium chloride",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+},
+{
+"id": "3.19C",
+"short": "",
+"text": "know that a reversible reaction can reach dynamic equilibrium in a sealed container",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+},
+{
+"id": "3.20C",
+"short": "",
+"text": "know that the characteristics of a reaction at dynamic equilibrium are: the forward and reverse reactions occur at the same rate the concentrations of reactants and products remain constant.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+},
+{
+"id": "3.21C",
+"short": "",
+"text": "understand why a catalyst does not affect the position of equilibrium in a reversible reaction",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+},
+{
+"id": "3.22C",
+"short": "",
+"text": "know the effect of changing either temperature or pressure on the position of equilibrium in a reversible reaction: an increase (or decrease) in temperature shifts the position of equilibrium in the direction of the endothermic (or exothermic) reaction an increase (or decrease) in pressure shifts the position of equilibrium in the direction that produces fewer (or more) moles of gas References to Le Chatelier's principle are not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"reversible-reactions-and-equilibria"
+]
+}
+]
+},
+{
+"code": "4",
+"title": "Organic chemistry",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": null,
+"statements": []
+},
+{
+"code": "4.a",
+"title": "Introduction",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "introduction-to-organic-chemistry",
+"statements": [
+{
+"id": "4.1",
+"short": "",
+"text": "know that a hydrocarbon is a compound of hydrogen and carbon only",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+},
+{
+"id": "4.2",
+"short": "",
+"text": "understand how to represent organic molecules using empirical formulae, molecular formulae, general formulae, structural formulae and displayed formulae",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+},
+{
+"id": "4.3",
+"short": "",
+"text": "know what is meant by the terms homologous series, functional group and isomerism",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+},
+{
+"id": "4.4",
+"short": "",
+"text": "understand how to name compounds relevant to this specification using the rules of International Union of Pure and Applied Chemistry (IUPAC) nomenclature students will be expected to name compounds containing up to six carbon atoms",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+},
+{
+"id": "4.5",
+"short": "",
+"text": "understand how to write the possible structural and displayed formulae of an organic molecule given its molecular formula",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+},
+{
+"id": "4.6",
+"short": "",
+"text": "understand how to classify reactions of organic compounds as substitution, addition and combustion knowledge of reaction mechanisms is not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"introduction-to-organic-chemistry"
+]
+}
+]
+},
+{
+"code": "4.b",
+"title": "Crude oil",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "crude-oil",
+"statements": [
+{
+"id": "4.7",
+"short": "",
+"text": "know that crude oil is a mixture of hydrocarbons",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.8",
+"short": "",
+"text": "describe how the industrial process of fractional distillation separates crude oil into fractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.9",
+"short": "",
+"text": "know the names and uses of the main fractions obtained from crude oil: refinery gases, gasoline, kerosene, diesel, fuel oil and bitumen",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.10",
+"short": "",
+"text": "know the trend in colour, boiling point and viscosity of the main fractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.11",
+"short": "",
+"text": "know that a fuel is a substance that, when burned, releases heat energy",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.12",
+"short": "",
+"text": "know the possible products of complete and incomplete combustion of hydrocarbons with oxygen in the air",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.13",
+"short": "",
+"text": "understand why carbon monoxide is poisonous, in terms of its effect on the capacity of blood to transport oxygen references to haemoglobin are not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.14",
+"short": "",
+"text": "know that, in car engines, the temperature reached is high enough to allow nitrogen and oxygen from air to react, forming oxides of nitrogen",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.15",
+"short": "",
+"text": "explain how the combustion of some impurities in hydrocarbon fuels results in the formation of sulfur dioxide",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.16",
+"short": "",
+"text": "understand how sulfur dioxide and oxides of nitrogen contribute to acid rain",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.17",
+"short": "",
+"text": "describe how long-chain alkanes are converted to alkenes and shorter-chain alkanes by catalytic cracking (using silica or alumina as the catalyst and a temperature in the range of 600–700 ºC)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+},
+{
+"id": "4.18",
+"short": "",
+"text": "explain why cracking is necessary, in terms of the balance between supply and demand for different fractions",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"crude-oil"
+]
+}
+]
+},
+{
+"code": "4.c",
+"title": "Alkanes",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "alkanes",
+"statements": [
+{
+"id": "4.19",
+"short": "",
+"text": "know the general formula for alkanes",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkanes"
+]
+},
+{
+"id": "4.20",
+"short": "",
+"text": "explain why alkanes are classified as saturated hydrocarbons",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkanes"
+]
+},
+{
+"id": "4.21",
+"short": "",
+"text": "understand how to draw the structural and displayed formulae for alkanes with up to five carbon atoms in the molecule, and to name the unbranched-chain isomers",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkanes"
+]
+},
+{
+"id": "4.22",
+"short": "",
+"text": "describe the reactions of alkanes with halogens in the presence of ultraviolet radiation, limited to mono-substitution knowledge of reaction mechanisms is not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkanes"
+]
+}
+]
+},
+{
+"code": "4.d",
+"title": "Alkenes",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "alkenes",
+"statements": [
+{
+"id": "4.23",
+"short": "",
+"text": "know that alkenes contain the functional group >C=C<",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+},
+{
+"id": "4.24",
+"short": "",
+"text": "know the general formula for alkenes",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+},
+{
+"id": "4.25",
+"short": "",
+"text": "explain why alkenes are classified as unsaturated hydrocarbons",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+},
+{
+"id": "4.26",
+"short": "",
+"text": "understand how to draw the structural and displayed formulae for alkenes with up to four carbon atoms in the molecule, and name the unbranched-chain isomers knowledge of cis/trans or E/Z notation is not required",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+},
+{
+"id": "4.27",
+"short": "",
+"text": "describe the reactions of alkenes with bromine to produce dibromoalkanes",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+},
+{
+"id": "4.28",
+"short": "",
+"text": "describe how bromine water can be used to distinguish between an alkane and an alkene",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"alkenes"
+]
+}
+]
+},
+{
+"code": "4.e",
+"title": "Alcohols",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "alcohols",
+"statements": [
+{
+"id": "4.29C",
+"short": "",
+"text": "know that alcohols contain the functional group −OH",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"alcohols"
+]
+},
+{
+"id": "4.30C",
+"short": "",
+"text": "understand how to draw structural and displayed formulae for methanol, ethanol, propanol (propan-1-ol only) and butanol (butan-1-ol only), and name each compound the names propanol and butanol are acceptable",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"alcohols"
+]
+},
+{
+"id": "4.31C",
+"short": "",
+"text": "know that ethanol can be oxidised by: burning in air or oxygen (complete combustion) reaction with oxygen in the air to form ethanoic acid (microbial oxidation) heating with potassium dichromate(VI) in dilute sulfuric acid to form ethanoic acid",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"alcohols"
+]
+},
+{
+"id": "4.32C",
+"short": "",
+"text": "know that ethanol can be manufactured by: reacting ethene with steam in the presence of a phosphoric acid catalyst at a temperature of about 300 ºC and a pressure of about 60–70 atm the fermentation of glucose, in the absence of air, at an optimum temperature of about 30 ºC and using the enzymes in yeast",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"alcohols"
+]
+},
+{
+"id": "4.33C",
+"short": "",
+"text": "understand the reasons for fermentation, in the absence of air, and at an optimum temperature",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"alcohols"
+]
+}
+]
+},
+{
+"code": "4.f",
+"title": "Carboxylic acids",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "carboxylic-acids",
+"statements": [
+{
+"id": "4.34C",
+"short": "",
+"text": "know that carboxylic acids contain the functional group -COOH (drawn in the specification)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"carboxylic-acids"
+]
+},
+{
+"id": "4.35C",
+"short": "",
+"text": "understand how to draw structural and displayed formulae for unbranched-chain carboxylic acids with up to four carbon atoms in the molecule, and name each compound",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"carboxylic-acids"
+]
+},
+{
+"id": "4.36C",
+"short": "",
+"text": "describe the reactions of aqueous solutions of carboxylic acids with metals and metal carbonates",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"carboxylic-acids"
+]
+},
+{
+"id": "4.37C",
+"short": "",
+"text": "know that vinegar is an aqueous solution containing ethanoic acid",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"carboxylic-acids"
+]
+}
+]
+},
+{
+"code": "4.g",
+"title": "Esters",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "esters",
+"statements": [
+{
+"id": "4.38C",
+"short": "",
+"text": "know that esters contain the functional group -COO- (drawn in the specification)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+},
+{
+"id": "4.39C",
+"short": "",
+"text": "know that ethyl ethanoate is the ester produced when ethanol and ethanoic acid react in the presence of an acid catalyst",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+},
+{
+"id": "4.40C",
+"short": "",
+"text": "understand how to write the structural and displayed formulae of ethyl ethanoate",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+},
+{
+"id": "4.41C",
+"short": "",
+"text": "understand how to write the structural and displayed formulae of an ester, given the name or formula of the alcohol and carboxylic acid from which it is formed and vice versa",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+},
+{
+"id": "4.42C",
+"short": "",
+"text": "know that esters are volatile compounds with distinctive smells and are used as food flavourings and in perfumes",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+},
+{
+"id": "4.43C",
+"short": "",
+"text": "practical: prepare a sample of an ester such as ethyl ethanoate",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"esters"
+]
+}
+]
+},
+{
+"code": "4.h",
+"title": "Synthetic polymers",
+"paper": 0,
+"option": null,
+"area": null,
+"theme": null,
+"module": 4,
+"aLevelOnly": false,
+"topic": "synthetic-polymers",
+"statements": [
+{
+"id": "4.44",
+"short": "",
+"text": "know that an addition polymer is formed by joining up many small molecules called monomers",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.45",
+"short": "",
+"text": "understand how to draw the repeat unit of an addition polymer, including poly(ethene), poly(propene), poly(chloroethene) and (poly)tetrafluoroethene",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.46",
+"short": "",
+"text": "understand how to deduce the structure of a monomer from the repeat unit of an addition polymer and vice versa",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.47",
+"short": "",
+"text": "explain problems in the disposal of addition polymers, including: their inertness and inability to biodegrade the production of toxic gases when they are burned.",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": true,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.48C",
+"short": "",
+"text": "know that condensation polymerisation, in which a dicarboxylic acid reacts with a diol, produces a polyester and water",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.49C",
+"short": "",
+"text": "understand how to write the structural and displayed formula of a polyester, showing the repeat unit, given the formulae of the monomers from which it is formed including the reaction of ethanedioic acid and ethanediol (equation drawn in the specification)",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"synthetic-polymers"
+]
+},
+{
+"id": "4.50C",
+"short": "",
+"text": "know that some polyesters, known as biopolyesters, are biodegradable",
+"guidance": "",
+"level": "",
+"points": [],
+"page": null,
+"aLevelPart": "",
+"as": false,
+"topics": [
+"synthetic-polymers"
+]
+}
+]
+}
+]

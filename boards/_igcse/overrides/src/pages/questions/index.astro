@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allTopics } from '../../lib/data';
+import { GROUPS, badgeClass, badgeText, onlyTopic } from '../../lib/groups';
+import { IG } from '../../lib/subject';
+---
+<Base title={`${IG.short} questions by topic (${IG.code} past papers)`} description={`Every ${IG.full} past-paper question sorted into ${allTopics.length} topics, each with mark schemes and examiners' comments.`} context="questions-index">
+  <h1>Questions by topic</h1>
+  <p>Every {IG.full} question in our bank, sorted into {allTopics.length} topics in the order of the {IG.docName}. Each topic page shows every question with its mark scheme and the examiner's comment, with filters for paper, year and question type. {IG.sharedNote}</p>
+  {GROUPS.map((g) => (
+    <>
+      <h2 class="strand-head">{g.heading}</h2>
+      <ul class="topic-list">
+        {allTopics.filter((t) => t.group === g.key).map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={badgeClass(t.group)}>{t.code.split(',').pop().trim()}</span> {onlyTopic(t) && `${IG.onlyLabel} · `}{t.parts} parts</span></a></li>)}
+      </ul>
+    </>
+  ))}
+  <h2>By question type</h2>
+  <p>Or work on a kind of question across every topic: <a href="/questions/type/multiple-choice/">multiple choice</a>, <a href="/questions/type/calculations/">calculations</a>, <a href="/questions/type/explanations/">explain and describe</a>, <a href="/questions/type/graphs-and-diagrams/">graphs and diagrams</a>, <a href="/questions/type/longer-answers/">longer answers</a>, <a href="/questions/type/practical-questions/">practical and data questions</a>, <a href="/questions/type/short-answer/">short answers</a>.</p>
+</Base>

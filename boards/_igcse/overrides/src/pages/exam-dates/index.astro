@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import exams from '../../data/exams.json';
+import { S, IG } from '../../lib/subject';
+const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+const year = exams.series.split(' ').pop();
+---
+<Base title={`${IG.short} exam dates ${year} with countdown (${IG.code})`} description={`Paper dates for ${IG.full} in ${exams.series}, from ${IG.boardShort}'s timetable, with a countdown.`} context="exam-dates" leadLine="Weeks to go and a topic you still can't do? Message us.">
+  <h1>{IG.short} exam dates: {exams.series}</h1>
+  <p class="muted">Days until the first {S} paper</p>
+  <p class="countdown" id="countdown" data-date={exams.papers[0].date}>—</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
+    <tbody>{exams.papers.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code}</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}, {e.marks} marks</td></tr>)}</tbody>
+  </table></div>
+  <p class="muted">{exams.source}. {exams.note}</p>
+  <p><a href="/grade-boundaries/">Grade boundaries and calculator</a> · <a href="/planner/">Build a revision plan to the first paper</a></p>
+  <script>
+    const el = document.getElementById('countdown');
+    const target = new Date(el.dataset.date + 'T09:00:00+01:00');
+    const days = Math.ceil((target - new Date()) / 86400000);
+    el.textContent = days > 0 ? `${days} days` : days === 0 ? 'Today' : 'Done';
+  </script>
+</Base>

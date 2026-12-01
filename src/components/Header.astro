@@ -3,6 +3,7 @@ import site from '../data/site.json';
 import Icon from './Icon.astro';
 import Search from './Search.astro';
 import { SUBJECTS, SUB, IS_HOME } from '../lib/subject';
+import home from '../data/home.json';
 ---
 <header class="site-header">
   <div class="wrap">
@@ -13,6 +14,8 @@ import { SUBJECTS, SUB, IS_HOME } from '../lib/subject';
         <a href="/biology/"><Icon name="book" />Biology</a>
         <a href="/chemistry/"><Icon name="book" />Chemistry</a>
         <a href="/physics/"><Icon name="book" />Physics</a>
+        {(home as any)['igcse-edexcel/biology'] && <a href="/igcse-edexcel/"><Icon name="book" />IGCSE Edexcel</a>}
+        {(home as any)['igcse-cambridge/biology'] && <a href="/igcse-cambridge/"><Icon name="book" />IGCSE Cambridge</a>}
       </> : <>
         <a href="/" data-home-board><Icon name="book" />{site.subject} home</a>
         <a href="/questions/"><Icon name="book" />Questions</a>

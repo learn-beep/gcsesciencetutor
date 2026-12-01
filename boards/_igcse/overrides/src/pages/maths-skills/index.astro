@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allQuestions, allTopics, topicByslug } from '../../lib/data';
+import { S, IG, shortSeries } from '../../lib/subject';
+const maths = allQuestions.filter((q) => q.format === 'Calculation' || (q.skills || []).some((k) => k.code === 'Maths'));
+const graphs = allQuestions.filter((q) => (q.skills || []).some((k) => k.code === 'Graph'));
+const byTopic = allTopics.map((t) => [t, maths.filter((q) => q.topics.includes(t.slug)).sort((a, b) => b.year - a.year)] as const).filter(([, qs]) => qs.length);
+const ref = (q) => `${shortSeries(q.series)} ${q.paper.replace('Paper ', 'P')} Q${q.question}`;
+const mathsText = maths.flatMap((q) => q.skills || []).find((x) => x.code === 'Maths')?.text || '';
+---
+<Base title={`${IG.short} maths skills: every calculation and graph question by topic`} description={`Every ${IG.full} question that needs a calculation (${maths.length} parts) or a graph (${graphs.length} parts), sorted by topic, with mark schemes.`} context="maths-skills" leadLine="Losing marks on the calculations? A tutor can show you how to set them out so the method marks are safe.">
+  <h1>{S} maths skills</h1>
+  <p>{maths.length} question parts in our bank need a calculation and {graphs.length} need a graph to be plotted or read. {mathsText && <>{mathsText}. </>}Set out the working: the mark schemes give marks for a correct method even when the final answer is wrong, and a bare wrong answer earns nothing. Give the unit, and round only at the end.</p>
+  <p><a class="btn" href="/questions/type/calculations/">All calculation questions with mark schemes</a> <a class="btn" href="/questions/type/graphs-and-diagrams/">Graph and diagram questions</a></p>
+  <h2>Calculation questions by topic</h2>
+  <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Calculation parts</th><th>Graph parts</th></tr></thead>
+  <tbody>{byTopic.map(([t, qs]) => <tr><td><a href={`#${t.slug}`}>{t.name}</a></td><td>{qs.length}</td><td>{graphs.filter((q) => q.topics.includes(t.slug)).length || ''}</td></tr>)}</tbody></table></div>
+  {byTopic.map(([t, qs]) => <section id={t.slug}><h2><a href={`/questions/${t.slug}/`}>{t.name}</a></h2>
+    <details class="spec-fold"><summary>{qs.length} questions</summary><ul class="qlinks">{qs.map((q) => <li><a href={`/questions/${t.slug}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {q.format}</span></li>)}</ul></details></section>)}
+</Base>

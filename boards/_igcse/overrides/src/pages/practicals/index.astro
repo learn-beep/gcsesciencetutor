@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allQuestions, allTopics, topicByslug } from '../../lib/data';
+import { S, IG, shortSeries } from '../../lib/subject';
+const SK = ['Planning', 'Techniques and safety', 'Observing and recording', 'Interpreting and evaluating data', 'Evaluating methods', 'Graph', 'Biological drawing'];
+// How each skill is examined, in the site's words. To be checked by our tutor.
+const HOW: Record<string, string> = {
+  'Planning': 'Describe or design an investigation: the variable you change, the one you measure and how, what you keep the same, repeats, and how the results will be used. Plan questions are usually the longest practical answers on the paper.',
+  'Techniques and safety': 'Name the apparatus, say how a technique is carried out and why each step is there, and give a hazard with a sensible precaution.',
+  'Observing and recording': 'Read scales and instruments, record observations, and complete a results table with headings and units to a consistent number of decimal places.',
+  'Interpreting and evaluating data': 'Describe the pattern in results, use figures from the table or graph, spot an anomalous result, and say whether the data support a conclusion.',
+  'Evaluating methods': 'Identify a source of error or a weakness in a method and suggest an improvement that would make the results more accurate or more reliable.',
+  'Graph': 'Choose scales that use most of the grid, label axes with units, plot to within half a small square, draw a line or curve of best fit, and read values or a gradient from it.',
+  'Biological drawing': 'A large, clear outline drawing with single unbroken lines and no shading, in the right proportions, with labels; and measuring a drawing or image to calculate magnification.',
+};
+const prac = allQuestions.filter((q) => (q.features || []).includes('practical') || (q.skills || []).some((k) => SK.includes(k.code)));
+const by = SK.map((k) => ({ k, text: prac.flatMap((q) => q.skills || []).find((x) => x.code === k)?.text || '', qs: prac.filter((q) => (q.skills || []).some((x) => x.code === k)).sort((a, b) => b.year - a.year) })).filter((x) => x.qs.length);
+const byTopic = allTopics.map((t) => [t, prac.filter((q) => q.topics.includes(t.slug))] as const).filter(([, qs]) => qs.length).sort((a, b) => b[1].length - a[1].length);
+const ref = (q) => `${shortSeries(q.series)} ${q.paper.replace('Paper ', 'P')} Q${q.question}`;
+const id = (k: string) => k.toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<Base title={`${IG.short} practical questions: every one, by skill and by topic`} description={`Every practical and experimental-skills question from ${IG.full} papers (${prac.length} parts): planning, apparatus and safety, results tables, graphs, conclusions and evaluation, with mark schemes.`} context="practicals" leadLine="Practical questions are some of the most predictable marks on the paper. A tutor can take you through each skill and the questions on it.">
+  <h1>{S} practical questions</h1>
+  <p>{IG.practicalNote} There are {prac.length} practical and experimental-skills question parts in our bank, sorted below by the skill they test and by topic; <a href="/questions/type/practical-questions/">see the practical and data questions with their mark schemes</a>.</p>
+  <div class="table-wrap"><table><thead><tr><th>Skill</th><th>What the papers ask</th><th>Questions</th></tr></thead>
+  <tbody>{by.map((x) => <tr><td><a href={`#${id(x.k)}`}>{x.k}</a></td><td>{HOW[x.k]}</td><td>{x.qs.length}</td></tr>)}</tbody></table></div>
+  <p class="muted">Descriptions written by the site from the {IG.docName} and the mark schemes; being checked by our tutor.</p>
+  {by.map((x) => <section id={id(x.k)}><h2>{x.k}</h2><p class="muted">{x.text}</p>
+    <details class="spec-fold"><summary>{x.qs.length} questions</summary><ul class="qlinks">{x.qs.map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></details></section>)}
+  <h2>Practical questions by topic</h2>
+  <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Practical question parts</th></tr></thead>
+  <tbody>{byTopic.map(([t, qs]) => <tr><td><a href={`/questions/${t.slug}/`}>{t.name}</a></td><td>{qs.length}</td></tr>)}</tbody></table></div>
+</Base>

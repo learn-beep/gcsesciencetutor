@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import { allTopics, allQuestions, allPapers } from '../lib/data';
+import Icon from '../components/Icon.astro';
+import { badgeClass, badgeText, onlyTopic } from '../lib/groups';
+import { S, IG, SUBJECTS, SUB } from '../lib/subject';
+import exams from '../data/exams.json';
+const top = [...allTopics].sort((a, b) => b.parts - a.parts).slice(0, 16);
+const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.parts }));
+const years = allPapers.map((p) => p.year).sort();
+const latest = allPapers.map((p) => p.series).sort((a, b) => Number(b.split(' ')[1]) - Number(a.split(' ')[1]))[0];
+const onlyN = allTopics.filter(onlyTopic).length;
+const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'long' });
+---
+<Base title={`${IG.short} (${IG.code}): past-paper questions by topic, mark schemes and a tutor`} context="home" leadLine="Not sure where to start? Tell us the year group, the exam board and the target grade and we will arrange a trial lesson with Sam.">
+  <h1>{IG.short}, one topic at a time</h1>
+  <p>{allQuestions.length.toLocaleString()} question parts from {allPapers.length} {IG.full} papers from {years[0]} to {latest}, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <p class="muted">{IG.intro} {IG.latestNote}</p>
+
+  <div class="progress-box" id="progress" hidden>
+    <strong>Your progress</strong>
+    <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
+    <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
+  </div>
+
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/practicals/"><Icon name="checklist" />Practicals</a>
+    <a href="/maths-skills/"><Icon name="calculator" />Maths skills</a>
+    <a href="/mock/"><Icon name="timer" />Mock</a>
+    <a href="/specification/"><Icon name="checklist" />Checklist</a>
+  </nav>
+
+  <label for="topic-search" class="muted">Find a topic</label>
+  <input id="topic-search" class="search" type="search" placeholder="Type a topic" autocomplete="off" />
+
+  <h2 class="strand-head">Most-examined topics</h2>
+  <ul class="topic-list" id="topic-list">
+    {top.map((t) => <li><a href={`/questions/${t.slug}/`}><span>{t.name}</span><span class="strand"><span class={badgeClass(t.group)}>{badgeText(t.group)}</span> {t.parts} parts</span></a></li>)}
+  </ul>
+  <p><a href="/questions/">All {allTopics.length} topics</a>{onlyN > 0 && <> · {onlyN} of them are {IG.onlyLabel.toLowerCase()} content</>}</p>
+
+  <h2>The papers</h2>
+  <div class="table-wrap"><table><thead><tr><th>Paper</th><th>Marks</th><th>Time</th><th>Weighting</th><th>What it covers</th></tr></thead>
+  <tbody>{IG.papers.map((p: any) => <tr><td>{p.k}<br /><span class="muted">{p.codes}</span></td><td>{p.marks}</td><td>{p.time}</td><td>{p.weight}</td><td>{p.what}</td></tr>)}</tbody></table></div>
+  <p class="muted">{IG.tierNote} {IG.variantNote}</p>
+
+  <h2>Everything for {IG.short}</h2>
+  <div class="tiles">
+    <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every {IG.code} paper from {years[0]} to {latest}, question by question, with mark schemes and examiners' comments</span></a>
+    <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time, filtered by topic, paper and question type, marked against the mark scheme</span></a>
+    <a class="tile-card" href="/practicals/"><Icon name="checklist" /><strong>Practical questions</strong><span>Every question on planning, measurements, results, graphs and evaluation, sorted by skill</span></a>
+    <a class="tile-card" href="/maths-skills/"><Icon name="calculator" /><strong>Maths skills</strong><span>Every calculation and graph question, by topic</span></a>
+    <a class="tile-card" href="/longer-answers/"><Icon name="layers" /><strong>Longer answers</strong><span>Every four- to six-mark written answer, by topic, with a timed practice tool</span></a>
+    <a class="tile-card" href="/mock/"><Icon name="timer" /><strong>Mini-mock builder</strong><span>A timed mock from real questions, shaped like each paper</span></a>
+    <a class="tile-card" href="/specification/"><Icon name="checklist" /><strong>{IG.docName === 'syllabus' ? 'Syllabus' : 'Spec'} checklist</strong><span>Every statement of the {IG.docName}, tickable, linked to its questions</span></a>
+    <a class="tile-card" href="/analysis/"><Icon name="chart" /><strong>What comes up</strong><span>Marks by topic in every series, the latest papers, every paper as a timeline</span></a>
+    <a class="tile-card" href="/grade-boundaries/"><Icon name="calendar" /><strong>Boundaries and dates</strong><span>{IG.boundaryTile}</span></a>
+    <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>Online one-to-one lessons with Sam, an experienced science teacher</span></a>
+  </div>
+
+  <h2>{exams.series} exam dates</h2>
+  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Length</th></tr></thead>
+  <tbody>{exams.papers.map((e: any) => <tr><td>{fmtDate(e.date)}, {e.session.toLowerCase()}</td><td>{e.name} <span class="muted">({e.code})</span></td><td>{e.length}</td></tr>)}</tbody></table></div>
+  <p class="muted">{exams.source}. {exams.note}</p>
+
+  <h2>Other sciences and boards</h2>
+  <p>{SUBJECTS.filter((x) => x.sub !== SUB).map((x, i) => <>{i > 0 && ' · '}<a href={`/${IG.section}/${x.sub}/`}>{IG.boardShort} {IG.qualShort} {x.name}</a></>)} · <a href={`/${IG.section}/`}>{IG.sectionName} sciences</a> · <a href="/">AQA GCSE sciences and the other boards</a></p>
+
+  <script define:vars={{ topics }}>
+    try {
+      const ticks = JSON.parse(localStorage.getItem('gcsesci-spec') || '{}'), scores = JSON.parse(localStorage.getItem('gcsesci-scores') || '{}');
+      const nTicks = Object.values(ticks).filter(Boolean).length, rows = Object.entries(scores);
+      const nQ = rows.reduce((n, [, r]) => n + (r.n || 0), 0);
+      if (nTicks || nQ) {
+        document.getElementById('progress').hidden = false;
+        document.getElementById('pr-ticks').textContent = nTicks;
+        document.getElementById('pr-q').textContent = nQ;
+        const weak = rows.filter(([, r]) => r.total).sort((a, b) => a[1].earned / a[1].total - b[1].earned / b[1].total)[0];
+        if (weak) { const t = topics.find((x) => x.slug === weak[0]); document.getElementById('pr-weak').innerHTML = t ? `<a href="/questions/${t.slug}/">${t.name.split(':')[0]}</a> ${Math.round(100 * weak[1].earned / weak[1].total)}%` : '—'; }
+      }
+    } catch {}
+    const input = document.getElementById('topic-search');
+    const list = document.getElementById('topic-list');
+    const initial = list.innerHTML;
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) { list.innerHTML = initial; return; }
+      const items = topics.filter((t) => t.name.toLowerCase().includes(q) || t.slug.includes(q.replace(/\s+/g, '-')));
+      list.innerHTML = items.length
+        ? items.map((t) => `<li><a href="/questions/${t.slug}/"><span>${t.name}</span><span class="strand">${t.parts} parts</span></a></li>`).join('')
+        : '<li class="muted">No topic matches that. <a href="/questions/">Browse all topics</a>.</li>';
+    });
+  </script>
+</Base>

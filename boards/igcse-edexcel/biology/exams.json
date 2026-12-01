@@ -1,0 +1,23 @@
+{
+ "series": "Summer 2027",
+ "source": "Pearson Edexcel International GCSE Summer 2027 final timetable",
+ "papers": [
+  {
+   "code": "4BI1 1B",
+   "name": "Biology Paper 1 (also the Biology paper of Science Double Award, 4SD0)",
+   "date": "2027-05-11",
+   "session": "Morning",
+   "length": "2 hours",
+   "marks": 110
+  },
+  {
+   "code": "4BI1 2B",
+   "name": "Biology Paper 2",
+   "date": "2027-06-10",
+   "session": "Morning",
+   "length": "1 hour 15 minutes",
+   "marks": 70
+  }
+ ],
+ "note": "The R papers (1BR and 2BR) are on the same dates. Your centre sets the start time."
+}

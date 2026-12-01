@@ -8,6 +8,15 @@ Free AQA GCSE science revision site (higher tier) with Sam as the tutor. Static 
 - Subject facts (paper split, required practicals, physics equations, papers AQA has withdrawn) are in `src/lib/subject.ts`.
 - `public/img/` holds the WebP crops for all three banks; `public/tutors/sam.webp` is Sam's photo.
 
+## IGCSE sections
+
+- `/igcse-edexcel/` (Pearson Edexcel International GCSE 4BI1, 4CH1, 4PH1) and `/igcse-cambridge/` (Cambridge IGCSE 0610, 0620, 0625) each have a board home (`src/pages/<section>/index.astro`, `src/components/IgcseHome.astro`) and three subject sections under `/<section>/<subject>/`.
+- Their data and config are in `boards/<section>/<subject>/` (`site.config.json` with an `ig` block that drives the wording, `exams.json`, `boundaries.json`, `topics.json`, `replace.json`, `data/`).
+- They share the page and library overrides in `boards/_igcse/overrides/src/` (copied over `src/` for those sections only, before the replacements). The AQA pages are not affected by them.
+- A section is built only when `boards/<section>/<subject>/data/questions.json` exists.
+- Export: `python3 scripts/make_topics_igcse.py --bank "<Question Bank>" --out boards/<section>/<subject>/topics.json`, then `python3 scripts/export.py --bank "<Question Bank>" --topics boards/<section>/<subject>/topics.json --config boards/<section>/<subject>/site.config.json --out boards/<section>/<subject>/data`, then `python3 scripts/webp_all.py "<Question Bank>"`.
+- Not yet written for the IGCSE sections: flashcard decks, calculations/equations pages. Questions, mark schemes and examiner reports there are © Pearson Education Ltd or © Cambridge University Press & Assessment.
+
 ## Build
 
     npm install

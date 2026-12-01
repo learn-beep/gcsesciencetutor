@@ -1,0 +1,408 @@
+[
+ {
+  "slug": "states-of-matter",
+  "name": "States of matter",
+  "group": "Principles of chemistry",
+  "code": "1.a",
+  "statements": [
+   "1.1",
+   "1.2",
+   "1.3",
+   "1.4",
+   "1.5C",
+   "1.6C",
+   "1.7C"
+  ]
+ },
+ {
+  "slug": "elements-compounds-and-mixtures",
+  "name": "Elements, compounds and mixtures",
+  "group": "Principles of chemistry",
+  "code": "1.b",
+  "statements": [
+   "1.8",
+   "1.9",
+   "1.10",
+   "1.11",
+   "1.12",
+   "1.13"
+  ]
+ },
+ {
+  "slug": "atomic-structure",
+  "name": "Atomic structure",
+  "group": "Principles of chemistry",
+  "code": "1.c",
+  "statements": [
+   "1.14",
+   "1.15",
+   "1.16",
+   "1.17"
+  ]
+ },
+ {
+  "slug": "the-periodic-table",
+  "name": "The Periodic Table",
+  "group": "Principles of chemistry",
+  "code": "1.d",
+  "statements": [
+   "1.18",
+   "1.19",
+   "1.20",
+   "1.21",
+   "1.22",
+   "1.23",
+   "1.24"
+  ]
+ },
+ {
+  "slug": "chemical-formulae-equations-and-calculations",
+  "name": "Chemical formulae, equations and calculations",
+  "group": "Principles of chemistry",
+  "code": "1.e",
+  "statements": [
+   "1.25",
+   "1.26",
+   "1.27",
+   "1.28",
+   "1.29",
+   "1.30",
+   "1.31",
+   "1.32",
+   "1.33",
+   "1.34C",
+   "1.35C",
+   "1.36"
+  ]
+ },
+ {
+  "slug": "ionic-bonding",
+  "name": "Ionic bonding",
+  "group": "Principles of chemistry",
+  "code": "1.f",
+  "statements": [
+   "1.37",
+   "1.38",
+   "1.39",
+   "1.40",
+   "1.41",
+   "1.42",
+   "1.43"
+  ]
+ },
+ {
+  "slug": "covalent-bonding",
+  "name": "Covalent bonding",
+  "group": "Principles of chemistry",
+  "code": "1.g",
+  "statements": [
+   "1.44",
+   "1.45",
+   "1.46",
+   "1.47",
+   "1.48",
+   "1.49",
+   "1.50",
+   "1.51"
+  ]
+ },
+ {
+  "slug": "metallic-bonding",
+  "name": "Metallic bonding",
+  "group": "Principles of chemistry",
+  "code": "1.h",
+  "statements": [
+   "1.52C",
+   "1.53C",
+   "1.54C"
+  ]
+ },
+ {
+  "slug": "electrolysis",
+  "name": "Electrolysis",
+  "group": "Principles of chemistry",
+  "code": "1.i",
+  "statements": [
+   "1.55C",
+   "1.56C",
+   "1.57C",
+   "1.58C",
+   "1.59C",
+   "1.60C"
+  ]
+ },
+ {
+  "slug": "group-1-alkali-metals-lithium-sodium-and-potassium",
+  "name": "Group 1 (alkali metals) – lithium, sodium and potassium",
+  "group": "Inorganic chemistry",
+  "code": "2.a",
+  "statements": [
+   "2.1",
+   "2.2",
+   "2.3",
+   "2.4C"
+  ]
+ },
+ {
+  "slug": "group-7-halogens-chlorine-bromine-and-iodine",
+  "name": "Group 7 (halogens) – chlorine, bromine and iodine",
+  "group": "Inorganic chemistry",
+  "code": "2.b",
+  "statements": [
+   "2.5",
+   "2.6",
+   "2.7",
+   "2.8C"
+  ]
+ },
+ {
+  "slug": "gases-in-the-atmosphere",
+  "name": "Gases in the atmosphere",
+  "group": "Inorganic chemistry",
+  "code": "2.c",
+  "statements": [
+   "2.9",
+   "2.10",
+   "2.11",
+   "2.12",
+   "2.13",
+   "2.14"
+  ]
+ },
+ {
+  "slug": "reactivity-series",
+  "name": "Reactivity series",
+  "group": "Inorganic chemistry",
+  "code": "2.d",
+  "statements": [
+   "2.15",
+   "2.16",
+   "2.17",
+   "2.18",
+   "2.19",
+   "2.20",
+   "2.21"
+  ]
+ },
+ {
+  "slug": "extraction-and-uses-of-metals",
+  "name": "Extraction and uses of metals",
+  "group": "Inorganic chemistry",
+  "code": "2.e",
+  "statements": [
+   "2.22C",
+   "2.23C",
+   "2.24C",
+   "2.25C",
+   "2.26C",
+   "2.27C"
+  ]
+ },
+ {
+  "slug": "acids-alkalis-and-titrations",
+  "name": "Acids, alkalis and titrations",
+  "group": "Inorganic chemistry",
+  "code": "2.f",
+  "statements": [
+   "2.28",
+   "2.29",
+   "2.30",
+   "2.31",
+   "2.32",
+   "2.33C"
+  ]
+ },
+ {
+  "slug": "acids-bases-and-salt-preparations",
+  "name": "Acids, bases and salt preparations",
+  "group": "Inorganic chemistry",
+  "code": "2.g",
+  "statements": [
+   "2.34",
+   "2.35",
+   "2.36",
+   "2.37",
+   "2.38",
+   "2.39",
+   "2.40C",
+   "2.41C",
+   "2.42",
+   "2.43C"
+  ]
+ },
+ {
+  "slug": "chemical-tests",
+  "name": "Chemical tests",
+  "group": "Inorganic chemistry",
+  "code": "2.h",
+  "statements": [
+   "2.44",
+   "2.45",
+   "2.46",
+   "2.47",
+   "2.48",
+   "2.49",
+   "2.50"
+  ]
+ },
+ {
+  "slug": "energetics",
+  "name": "Energetics",
+  "group": "Physical chemistry",
+  "code": "3.a",
+  "statements": [
+   "3.1",
+   "3.2",
+   "3.3",
+   "3.4",
+   "3.5C",
+   "3.6C",
+   "3.7C",
+   "3.8"
+  ]
+ },
+ {
+  "slug": "rates-of-reaction",
+  "name": "Rates of reaction",
+  "group": "Physical chemistry",
+  "code": "3.b",
+  "statements": [
+   "3.9",
+   "3.10",
+   "3.11",
+   "3.12",
+   "3.13",
+   "3.14C",
+   "3.15",
+   "3.16"
+  ]
+ },
+ {
+  "slug": "reversible-reactions-and-equilibria",
+  "name": "Reversible reactions and equilibria",
+  "group": "Physical chemistry",
+  "code": "3.c",
+  "statements": [
+   "3.17",
+   "3.18",
+   "3.19C",
+   "3.20C",
+   "3.21C",
+   "3.22C"
+  ]
+ },
+ {
+  "slug": "introduction-to-organic-chemistry",
+  "name": "Introduction to organic chemistry",
+  "group": "Organic chemistry",
+  "code": "4.a",
+  "statements": [
+   "4.1",
+   "4.2",
+   "4.3",
+   "4.4",
+   "4.5",
+   "4.6"
+  ]
+ },
+ {
+  "slug": "crude-oil",
+  "name": "Crude oil",
+  "group": "Organic chemistry",
+  "code": "4.b",
+  "statements": [
+   "4.7",
+   "4.8",
+   "4.9",
+   "4.10",
+   "4.11",
+   "4.12",
+   "4.13",
+   "4.14",
+   "4.15",
+   "4.16",
+   "4.17",
+   "4.18"
+  ]
+ },
+ {
+  "slug": "alkanes",
+  "name": "Alkanes",
+  "group": "Organic chemistry",
+  "code": "4.c",
+  "statements": [
+   "4.19",
+   "4.20",
+   "4.21",
+   "4.22"
+  ]
+ },
+ {
+  "slug": "alkenes",
+  "name": "Alkenes",
+  "group": "Organic chemistry",
+  "code": "4.d",
+  "statements": [
+   "4.23",
+   "4.24",
+   "4.25",
+   "4.26",
+   "4.27",
+   "4.28"
+  ]
+ },
+ {
+  "slug": "alcohols",
+  "name": "Alcohols",
+  "group": "Organic chemistry",
+  "code": "4.e",
+  "statements": [
+   "4.29C",
+   "4.30C",
+   "4.31C",
+   "4.32C",
+   "4.33C"
+  ]
+ },
+ {
+  "slug": "carboxylic-acids",
+  "name": "Carboxylic acids",
+  "group": "Organic chemistry",
+  "code": "4.f",
+  "statements": [
+   "4.34C",
+   "4.35C",
+   "4.36C",
+   "4.37C"
+  ]
+ },
+ {
+  "slug": "esters",
+  "name": "Esters",
+  "group": "Organic chemistry",
+  "code": "4.g",
+  "statements": [
+   "4.38C",
+   "4.39C",
+   "4.40C",
+   "4.41C",
+   "4.42C",
+   "4.43C"
+  ]
+ },
+ {
+  "slug": "synthetic-polymers",
+  "name": "Synthetic polymers",
+  "group": "Organic chemistry",
+  "code": "4.h",
+  "statements": [
+   "4.44",
+   "4.45",
+   "4.46",
+   "4.47",
+   "4.48C",
+   "4.49C",
+   "4.50C"
+  ]
+ }
+]

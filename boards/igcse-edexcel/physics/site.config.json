@@ -1,0 +1,108 @@
+{
+ "site": {
+  "name": "GCSE Science Tutor",
+  "domain": "https://www.sciencegcsetutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@sciencegcsetutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "examYear": 2027,
+  "spec": "Pearson Edexcel International GCSE Physics (4PH1), specification Issue 4.",
+  "board": "physics",
+  "boardName": "Pearson Edexcel",
+  "subject": "Physics",
+  "sub": "physics",
+  "base": "/igcse-edexcel/physics/",
+  "ig": {
+   "board": "edexcel",
+   "boardName": "Pearson Edexcel",
+   "boardShort": "Edexcel",
+   "qual": "International GCSE",
+   "qualShort": "IGCSE",
+   "code": "4PH1",
+   "full": "Pearson Edexcel International GCSE Physics (4PH1)",
+   "short": "Edexcel IGCSE Physics",
+   "copyright": "Pearson Education Ltd",
+   "docName": "specification",
+   "section": "igcse-edexcel",
+   "sectionName": "Edexcel International GCSE",
+   "storage": "igedxphy-",
+   "resources": "https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-physics-2017.coursematerials.html",
+   "sharedLabel": "Double Award",
+   "onlyLabel": "Physics only",
+   "onlyNote": "in bold in the specification: Physics only, examined on Paper 2",
+   "sharedNote": "Statements not in bold are also in International GCSE Science (Double Award) (4SD0), whose Physics paper is this Paper 1.",
+   "levels": [
+    {
+     "v": "Paper 1",
+     "label": "Paper 1 (P and Double Award)"
+    },
+    {
+     "v": "Paper 2",
+     "label": "Paper 2 (Physics only)"
+    }
+   ],
+   "papers": [
+    {
+     "k": "Paper 1",
+     "codes": "1P and 1PR",
+     "marks": 110,
+     "time": "2 hours",
+     "mins": 120,
+     "weight": "61.1%",
+     "what": "Core content only (everything not in bold). Also sat as the Physics paper of Science (Double Award)."
+    },
+    {
+     "k": "Paper 2",
+     "codes": "2P and 2PR",
+     "marks": 70,
+     "time": "1 hour 15 minutes",
+     "mins": 75,
+     "weight": "38.9%",
+     "what": "Any content in the specification, including the bold statements."
+    }
+   ],
+   "variantNote": "Papers with an R (PR) are the versions of the June papers sat in other time zones: different questions on the same specification, and just as good for practice. January series ran until 2023; since then the second series is in November.",
+   "latestNote": "Pearson keeps each series in its secure area for teachers for several months before making it public, so the November 2025 and June 2026 papers are not here yet.",
+   "practicalNote": "There is no practical exam and no coursework. The specification lists practical investigations within the content, and both written papers ask about them and about experimental skills (AO3 is 20% of the marks).",
+   "mcqNote": "Multiple-choice items are scattered through the papers as parts of questions; there is no separate multiple-choice paper.",
+   "grades": "9 to 1",
+   "tierNote": "There are no tiers: every candidate sits the same papers and all grades 9 to 1 are available.",
+   "intro": "International GCSE Physics (4PH1) has two written papers: Paper 1 (2 hours, 110 marks) and Paper 2 (1 hour 15 minutes, 70 marks). Paper 1 is also the Physics paper of International GCSE Science (Double Award), so Double Award students can use every Paper 1 question here.",
+   "whereShared": "Paper 1 and Paper 2. Paper 1 is also the Physics paper of Science (Double Award).",
+   "whereMixed": "The statements in bold (Physics only) are examined on Paper 2 only.",
+   "whereOnly": "Paper 2 only: this is Physics-only content (in bold in the specification) and is not in Science (Double Award).",
+   "hint": "Paper 1P and 1PR questions are also Science (Double Award) questions; Paper 2P and 2PR are Physics only.",
+   "boundaryTile": "Grade calculators for Physics and for Science (Double Award), and the 2027 exam dates",
+   "boundaryIntro": "Pearson adds the raw marks from Paper 1 (110) and Paper 2 (70) and sets the grade boundaries on the total out of 180. The R papers have their own boundaries.",
+   "longNote": "Edexcel International GCSE science answers are marked point by point, not by levels: each mark in the mark scheme is one creditworthy point, and the scheme lists more points than there are marks. A six-mark discuss, describe or explain question needs six separate, correct points; design-an-investigation questions give marks for the variable changed, the measurement, the controls, repeats and how the results are used."
+  }
+ },
+ "overrides": "../../_igcse/overrides",
+ "usePcode": true,
+ "qualFrom": "paper",
+ "qualNames": {
+  "1": "Paper 1",
+  "2": "Paper 2"
+ },
+ "moduleFrom": "top",
+ "skillCodes": [
+  "Techniques and safety",
+  "Planning",
+  "Observing and recording",
+  "Interpreting and evaluating data",
+  "Evaluating methods",
+  "Graph",
+  "Biological drawing",
+  "Maths"
+ ],
+ "formatMap": {
+  "Extended response": "Extended answer"
+ },
+ "noMcqLetters": false,
+ "oldSpecFlag": "not_current_spec",
+ "asLevel": "Paper 1",
+ "bothLabel": "Physics and Double Award",
+ "onlyLabel": "Physics only"
+}

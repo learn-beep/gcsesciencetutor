@@ -1,0 +1,18 @@
+{
+ "all": [
+  [
+   "gcsesci-",
+   "igedxbio-"
+  ]
+ ],
+ "delete": [
+  "src/pages/equations",
+  "src/pages/calculations",
+  "src/pages/flashcards",
+  "src/pages/hardest-questions",
+  "src/pages/practice/define",
+  "src/pages/questions/[slug]/terms.astro",
+  "src/pages/required-practicals",
+  "src/pages/six-mark-questions"
+ ]
+}

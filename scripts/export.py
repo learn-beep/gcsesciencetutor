@@ -32,7 +32,10 @@ def extract_mcq(mt):
             if m: found += [x for x in m.groups() if x]
     return list(dict.fromkeys(found))
 
+USE_PCODE = False
+
 def paper_code(p):
+    if USE_PCODE and p.get("pcode"): return str(p["pcode"])          # IGCSE banks: 1B, 1BR, 22, 42 ...
     parts = str(p["id"]).split("-")
     return parts[1] if len(parts) > 1 else str(p.get("paper"))
 
@@ -87,12 +90,15 @@ def main():
     sec_of = {st["id"]: s["code"] for s in QB["spec"] for st in s["st"]}
     old_flag = cfg.get("oldSpecFlag", "not_current_spec")
     paper_names = cfg.get("paperNames", {})
-    global FMT_MAP, ER_CLEAN
+    global FMT_MAP, ER_CLEAN, USE_PCODE
+    USE_PCODE = bool(cfg.get("usePcode"))
+    if cfg.get("qualFrom") == "paper":                                 # IGCSE: the "level" of a part is the kind of paper it is on
+        for p in QB["papers"]: p["variant"] = p.get("qual"); p["qual"] = cfg.get("qualNames", {}).get(str(p["paper"]), str(p["paper"]))
     ER_CLEAN = cfg.get("erClean", [])
     FMT_MAP = cfg.get("formatMap", {})
 
     def pname(p):
-        return paper_names.get(f"{p['spec']}-{paper_code(p)}") or p.get("name") or f"Paper {p.get('paper')}"
+        return paper_names.get(f"{p['spec']}-{paper_code(p)}") or p.get("name") or (f"{cfg.get('paperPrefix', {}).get(p['spec'], '')}Paper {paper_code(p)}" if USE_PCODE else f"Paper {p.get('paper')}")
 
     stems = QB.get("stems") or {}
     skills = dict(QB.get("skills") or {}); skills.update(cfg.get("skillText", {}))
@@ -112,7 +118,7 @@ def main():
             if q.get(fl) or fl in (q.get("fl") or []) or fl in (q.get("sk") or []): slugs.append(slug)
         slugs = list(dict.fromkeys(slugs))
         flags = q.get("fl") or []
-        level = cfg.get("levelNames", {}).get(p["qual"]) or ("AS" if p["qual"] == "AS" else "A level")
+        level = cfg.get("levelNames", {}).get(p["qual"]) or (p["qual"] if cfg.get("qualFrom") else "AS" if p["qual"] == "AS" else "A level")
         fmt = FMT_MAP.get(derive_format(q), derive_format(q))
         stem = stems.get(q.get("sid") or "")
         sk = q.get("sk") or []
@@ -139,7 +145,7 @@ def main():
                "erCrop": f"/img/{bundle}/{pathlib.Path(q['ei']).stem}.webp" if q.get("ei") else None,
                "msBands": q.get("mb") or [], "lds": bool(q.get("lds")),
                "notCurrentSpec": old_flag in flags, "specNote": next((m for m in (q.get("mc") or []) if str(m).startswith("Off-spec")), ""),
-               "mcqAnswers": ([q["ans"]] if q.get("ans") else [q["key"]] if q.get("key") else extract_mcq(q.get("mt"))) if fmt == "Multiple choice" and not cfg.get("noMcqLetters") else None}
+               "mcqAnswers": ([q["ans"]] if q.get("ans") else [q["key"]] if q.get("key") else re.findall(r"^Answer:\s*([A-D])\b", (q.get("mc") or [""])[0])[:1] or extract_mcq(q.get("mt"))) if fmt == "Multiple choice" and not cfg.get("noMcqLetters") else None}
         questions.append(rec); per_paper[p["id"]].append(rec["id"])
         for s in slugs:
             t = tc[s]; t["parts"] += 1; t["marks"] += q["m"]; t["papers"].add(rec["paper"]); t["levels"].add(level)
@@ -154,7 +160,7 @@ def main():
         if a.only and not per_paper.get(pid): continue
         code = paper_code(p).zfill(2)
         paper_recs.append({"id": pid, "bundle": p.get("prefix") or next((x["bundle"] for x in questions if x["paperId"] == pid), None), "series": p["series"], "year": p["year"], "qual": p["qual"], "spec": p["spec"],
-            "paperNo": code, "paper": pname(p), "name": p.get("name"), "total": p.get("total"), "source": p.get("prov"), "kind": p.get("src", "exam"),
+            "paperNo": code, "variant": p.get("variant"), "paper": pname(p), "name": p.get("name"), "total": p.get("total"), "source": p.get("prov"), "kind": p.get("src", "exam"),
             "files": {"qp": p.get("qp"), "ms": p.get("ms"), "er": p.get("er")},
             "slug": f"{p['series'].lower().replace(' ', '-')}-{p['spec'].lower()}-{code.lower()}", "questions": per_paper.get(pid, [])})
     paper_recs.sort(key=lambda r: (-r["year"], r["series"], r["spec"], str(r["paperNo"])))
@@ -174,7 +180,7 @@ def main():
     (out / "topics.json").write_text(json.dumps(topic_recs, ensure_ascii=False, indent=0), encoding="utf-8")
 
     spec_recs = [{"code": s["code"], "title": s["title"], "paper": s.get("paper"), "option": s.get("opt"), "area": s.get("area"),
-                  "theme": s.get("theme"), "module": (int(str(s["code"]).split(".")[1]) if cfg.get("moduleFrom") == "section" and str(s["code"]).startswith("3.") else int(str(s["code"])[0])) if str(s["code"])[:1].isdigit() else None, "aLevelOnly": bool(s.get("al")),
+                  "theme": s.get("theme"), "module": int(str(s["code"]).split(".")[0]) if cfg.get("moduleFrom") == "top" and str(s["code"])[:1].isdigit() else (int(str(s["code"]).split(".")[1]) if cfg.get("moduleFrom") == "section" and str(s["code"]).startswith("3.") else int(str(s["code"])[0])) if str(s["code"])[:1].isdigit() else None, "aLevelOnly": bool(s.get("al")),
                   "topic": next((t["slug"] for t in topics_def if any(st["id"] in t.get("statements", []) for st in s["st"])), None),
                   "statements": [{"id": st["id"], "short": st.get("sh") or "", "text": st["t"], "guidance": st.get("g") or "", "level": st.get("lv") or "",
                                   "points": st.get("pts") or [], "page": st.get("pg"),

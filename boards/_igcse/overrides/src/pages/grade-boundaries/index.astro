@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import b from '../../data/boundaries.json';
+import { S, IG } from '../../lib/subject';
+const B: any = b;
+const blocks = [{ key: 'main', title: `${IG.qual} ${S} (${IG.code}), out of ${B.max}`, intro: B.intro || '', ...B }, ...(B.double ? [{ key: 'double', ...B.double }] : [])];
+---
+<Base title={`${IG.short} grade boundaries and grade calculator (${IG.code})`} description={`${IG.full} grade boundaries from ${IG.boardShort}'s published documents, with a calculator that turns your paper marks into a grade.`} context="grade-boundaries" leadLine="Short of the grade you need? A tutor can work out exactly where the marks are.">
+  <h1>Grade boundaries and grade calculator</h1>
+  <p>{IG.boundaryIntro} Boundaries move every series with the difficulty of the papers, so use the last few as a range, not a target. {IG.tierNote}</p>
+  {blocks.map((k: any) => <>
+    <h2>{k.title}</h2>
+    {k.intro && <p>{k.intro}</p>}
+    <div class="calc" id={`calc-${k.key}`}>
+      {k.inputs.map((i: any) => <label>{i.label} (out of {i.max}) <input type="number" min="0" max={i.max} data-w={i.weight || 1} data-calc={k.key} inputmode="numeric" /></label>)}
+      <label>Compare with <select id={`series-${k.key}`}>{k.rows.map((r: any) => <option value={r.series}>{r.series}</option>)}</select></label>
+      <div class="result" id={`result-${k.key}`}>Enter your marks</div>
+      <div class="muted" id={`next-${k.key}`}></div>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>Series (papers)</th>{k.grades.map((g: string) => <th>{g}</th>)}</tr></thead>
+      <tbody>{k.rows.map((r: any) => <tr><td>{r.series}</td>{k.grades.map((g: string) => <td>{r[g]}</td>)}</tr>)}</tbody></table></div>
+    {k.note && <p class="muted">{k.note}</p>}
+  </>)}
+  <p class="muted">{B.source}</p>
+  <p><a href="/exam-dates/">Exam dates</a> · <a href="/mock/">Build a timed mock</a></p>
+  <script define:vars={{ blocks: blocks.map((k: any) => ({ key: k.key, rows: k.rows, grades: k.grades, max: k.max })) }}>
+    for (const { key, rows, grades, max } of blocks) {
+      const inputs = [...document.querySelectorAll(`[data-calc="${key}"]`)], sel = document.getElementById(`series-${key}`);
+      const out = document.getElementById(`result-${key}`), next = document.getElementById(`next-${key}`);
+      const update = () => {
+        const vals = inputs.map((i) => i.value.trim());
+        if (vals.some((v) => v === '')) { out.textContent = vals.every((v) => v === '') ? 'Enter your marks' : `Enter all ${inputs.length} marks`; next.textContent = ''; return; }
+        const total = Math.round(inputs.reduce((a, i) => a + Number(i.value) * Number(i.dataset.w), 0));
+        const row = rows.find((r) => r.series === sel.value);
+        const idx = grades.findIndex((g) => total >= row[g]);
+        const grade = idx === -1 ? 'below ' + grades[grades.length - 1] : grades[idx];
+        out.textContent = `${total}/${max}: grade ${grade} on ${row.series} boundaries`;
+        if (idx === 0) next.textContent = `${total - row[grades[0]]} marks above the top boundary.`;
+        else { const ng = idx === -1 ? grades[grades.length - 1] : grades[idx - 1]; const need = row[ng] - total; next.textContent = `${need} more mark${need === 1 ? '' : 's'} for grade ${ng}.`; }
+      };
+      [...inputs, sel].forEach((el) => el.addEventListener('input', update));
+    }
+  </script>
+</Base>

@@ -5,6 +5,7 @@
   "topics": 28,
   "sepOnly": 5,
   "latest": 2025,
+  "first": 2018,
   "exams": [
    {
     "code": "8461/1H",
@@ -46,6 +47,7 @@
   "topics": 34,
   "sepOnly": 11,
   "latest": 2025,
+  "first": 2018,
   "exams": [
    {
     "code": "8462/1H",
@@ -87,6 +89,7 @@
   "topics": 36,
   "sepOnly": 11,
   "latest": 2025,
+  "first": 2018,
   "exams": [
    {
     "code": "8463/1H",
@@ -115,6 +118,84 @@
    {
     "code": "8464/P/2H",
     "name": "Combined Science: Trilogy, Physics Paper 2",
+    "date": "2027-06-18",
+    "session": "Morning",
+    "length": "1 hour 15 minutes",
+    "marks": 70
+   }
+  ]
+ },
+ "igcse-edexcel/biology": {
+  "parts": 1868,
+  "papers": 48,
+  "topics": 22,
+  "sepOnly": 1,
+  "latest": 2025,
+  "first": 2019,
+  "exams": [
+   {
+    "code": "4BI1 1B",
+    "name": "Biology Paper 1 (also the Biology paper of Science Double Award, 4SD0)",
+    "date": "2027-05-11",
+    "session": "Morning",
+    "length": "2 hours",
+    "marks": 110
+   },
+   {
+    "code": "4BI1 2B",
+    "name": "Biology Paper 2",
+    "date": "2027-06-10",
+    "session": "Morning",
+    "length": "1 hour 15 minutes",
+    "marks": 70
+   }
+  ]
+ },
+ "igcse-edexcel/chemistry": {
+  "parts": 2333,
+  "papers": 48,
+  "topics": 28,
+  "sepOnly": 6,
+  "latest": 2025,
+  "first": 2019,
+  "exams": [
+   {
+    "code": "4CH1 1C",
+    "name": "Chemistry Paper 1 (also the Chemistry paper of Science Double Award, 4SD0)",
+    "date": "2027-05-18",
+    "session": "Afternoon",
+    "length": "2 hours",
+    "marks": 110
+   },
+   {
+    "code": "4CH1 2C",
+    "name": "Chemistry Paper 2",
+    "date": "2027-06-15",
+    "session": "Morning",
+    "length": "1 hour 15 minutes",
+    "marks": 70
+   }
+  ]
+ },
+ "igcse-edexcel/physics": {
+  "parts": 1978,
+  "papers": 48,
+  "topics": 22,
+  "sepOnly": 4,
+  "latest": 2025,
+  "first": 2019,
+  "exams": [
+   {
+    "code": "4PH1 1P",
+    "name": "Physics Paper 1 (also the Physics paper of Science Double Award, 4SD0)",
+    "date": "2027-05-25",
+    "session": "Morning",
+    "length": "2 hours",
+    "marks": 110
+   },
+   {
+    "code": "4PH1 2P",
+    "name": "Physics Paper 2",
     "date": "2027-06-18",
     "session": "Morning",
     "length": "1 hour 15 minutes",

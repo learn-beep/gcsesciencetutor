@@ -1,0 +1,30 @@
+---
+// Board home for an IGCSE section (/igcse-edexcel/, /igcse-cambridge/): links to its three subject sections. Counts come from home.json.
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import home from '../data/home.json';
+const { section, board, short, qual, codes, blurb, structure, double } = Astro.props;
+const H: any = home;
+const subs = [['biology', 'Biology'], ['chemistry', 'Chemistry'], ['physics', 'Physics']].filter(([x]) => H[`${section}/${x}`]);
+const total = subs.reduce((n, [x]) => n + H[`${section}/${x}`].parts, 0);
+const dates = subs.flatMap(([x]) => H[`${section}/${x}`].exams).sort((a: any, b: any) => a.date.localeCompare(b.date));
+const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'long' });
+---
+<Base title={`${short} IGCSE Science past-paper questions by topic: Biology, Chemistry and Physics`} description={`Free ${board} ${qual} Biology, Chemistry and Physics past-paper questions by topic, with mark schemes, examiner comments and an experienced science tutor.`} context={section} leadLine="Not sure where to start? Tell us the year group, the exam board and the target grade and we will arrange a trial lesson with Sam.">
+  <h1>{short} IGCSE science past-paper questions, one topic at a time</h1>
+  <p>{total.toLocaleString()} question parts from {board} {qual} Biology, Chemistry and Physics papers, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <div class="tiles">
+    {subs.map(([x, name]) => { const d = H[`${section}/${x}`]; return <a class="tile-card" href={`/${section}/${x}/`}><Icon name="book" /><strong>{name} ({codes[x]})</strong><span>{d.parts.toLocaleString()} question parts from {d.papers} papers ({d.first} to {d.latest}), in {d.topics} topics.</span></a>; })}
+  </div>
+  <h2>How the course is examined</h2>
+  <p>{blurb}</p>
+  <p>{structure}</p>
+  {double && <p>{double}</p>}
+  <h2>Summer 2027 exam dates</h2>
+  <div class="table-wrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Length</th></tr></thead>
+  <tbody>{dates.map((e: any) => <tr><td>{fmtDate(e.date)}, {e.session.toLowerCase()}</td><td>{e.name} <span class="muted">({e.code})</span></td><td>{e.length}</td></tr>)}</tbody></table></div>
+  <h2>Other courses on this site</h2>
+  <p><a href="/">AQA GCSE Biology, Chemistry and Physics (separate sciences and Combined Science: Trilogy, higher tier)</a><slot /></p>
+  <h2>Your tutor</h2>
+  <div class="tiles"><a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Sam</strong><span>An experienced science teacher. Online one-to-one lessons for GCSE and IGCSE science, any exam board.</span></a></div>
+</Base>

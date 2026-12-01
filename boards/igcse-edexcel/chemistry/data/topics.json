@@ -1,0 +1,1682 @@
+[
+{
+"slug": "states-of-matter",
+"name": "States of matter",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.a",
+"option": null,
+"statements": [
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.5C",
+"1.6C",
+"1.7C"
+],
+"statementText": {
+"1.1": "understand the three states of matter in terms of the arrangement, movement and energy of the particles",
+"1.2": "understand the interconversions between the three states of matter in terms of: the names of the interconversions how they are achieved the changes in arrangement, movement and energy of the particles.",
+"1.3": "understand how the results of experiments involving the dilution of coloured solutions and diffusion of gases can be explained",
+"1.4": "know what is meant by the terms: solvent solute solution saturated solution.",
+"1.5C": "know what is meant by the term solubility in the units g per 100 g of solvent",
+"1.6C": "understand how to plot and interpret solubility curves",
+"1.7C": "practical: investigate the solubility of a solid in water at a specific temperature"
+},
+"statementShort": {
+"1.1": "",
+"1.2": "",
+"1.3": "",
+"1.4": "",
+"1.5C": "",
+"1.6C": "",
+"1.7C": ""
+},
+"asStatements": [
+"1.1",
+"1.2",
+"1.3",
+"1.4"
+],
+"levels": {
+"1.1": null,
+"1.2": null,
+"1.3": null,
+"1.4": null,
+"1.5C": null,
+"1.6C": null,
+"1.7C": null
+},
+"parts": 110,
+"marks": 175,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "elements-compounds-and-mixtures",
+"name": "Elements, compounds and mixtures",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.b",
+"option": null,
+"statements": [
+"1.8",
+"1.9",
+"1.10",
+"1.11",
+"1.12",
+"1.13"
+],
+"statementText": {
+"1.8": "understand how to classify a substance as an element, compound or mixture",
+"1.9": "understand that a pure substance has a fixed melting and boiling point, but that a mixture may melt or boil over a range of temperatures",
+"1.10": "describe these experimental techniques for the separation of mixtures: simple distillation fractional distillation filtration crystallisation paper chromatography.",
+"1.11": "understand how a chromatogram provides information about the composition of a mixture",
+"1.12": "understand how to use the calculation of Rf values to identify the components of a mixture",
+"1.13": "practical: investigate paper chromatography using inks/food colourings"
+},
+"statementShort": {
+"1.8": "",
+"1.9": "",
+"1.10": "",
+"1.11": "",
+"1.12": "",
+"1.13": ""
+},
+"asStatements": [
+"1.8",
+"1.9",
+"1.10",
+"1.11",
+"1.12",
+"1.13"
+],
+"levels": {
+"1.8": null,
+"1.9": null,
+"1.10": null,
+"1.11": null,
+"1.12": null,
+"1.13": null
+},
+"parts": 137,
+"marks": 242,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "atomic-structure",
+"name": "Atomic structure",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.c",
+"option": null,
+"statements": [
+"1.14",
+"1.15",
+"1.16",
+"1.17"
+],
+"statementText": {
+"1.14": "know what is meant by the terms atom and molecule",
+"1.15": "know the structure of an atom in terms of the positions, relative masses and relative charges of sub-atomic particles",
+"1.16": "know what is meant by the terms atomic number, mass number, isotopes and relative atomic mass (Ar)",
+"1.17": "be able to calculate the relative atomic mass of an element (Ar) from isotopic abundances"
+},
+"statementShort": {
+"1.14": "",
+"1.15": "",
+"1.16": "",
+"1.17": ""
+},
+"asStatements": [
+"1.14",
+"1.15",
+"1.16",
+"1.17"
+],
+"levels": {
+"1.14": null,
+"1.15": null,
+"1.16": null,
+"1.17": null
+},
+"parts": 109,
+"marks": 190,
+"essays": 0,
+"mcq": 17,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "the-periodic-table",
+"name": "The Periodic Table",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.d",
+"option": null,
+"statements": [
+"1.18",
+"1.19",
+"1.20",
+"1.21",
+"1.22",
+"1.23",
+"1.24"
+],
+"statementText": {
+"1.18": "understand how elements are arranged in the Periodic Table: in order of atomic number in groups and periods.",
+"1.19": "understand how to deduce the electronic configurations of the first 20 elements from their positions in the Periodic Table",
+"1.20": "understand how to use electrical conductivity and the acid-base character of oxides to classify elements as metals or non-metals",
+"1.21": "identify an element as a metal or a non-metal according to its position in the Periodic Table",
+"1.22": "understand how the electronic configuration of a main group element is related to its position in the Periodic Table",
+"1.23": "understand why elements in the same group of the Periodic Table have similar chemical properties",
+"1.24": "understand why the noble gases (Group 0) do not readily react"
+},
+"statementShort": {
+"1.18": "",
+"1.19": "",
+"1.20": "",
+"1.21": "",
+"1.22": "",
+"1.23": "",
+"1.24": ""
+},
+"asStatements": [
+"1.18",
+"1.19",
+"1.20",
+"1.21",
+"1.22",
+"1.23",
+"1.24"
+],
+"levels": {
+"1.18": null,
+"1.19": null,
+"1.20": null,
+"1.21": null,
+"1.22": null,
+"1.23": null,
+"1.24": null
+},
+"parts": 99,
+"marks": 142,
+"essays": 0,
+"mcq": 12,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "chemical-formulae-equations-and-calculations",
+"name": "Chemical formulae, equations and calculations",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.e",
+"option": null,
+"statements": [
+"1.25",
+"1.26",
+"1.27",
+"1.28",
+"1.29",
+"1.30",
+"1.31",
+"1.32",
+"1.33",
+"1.34C",
+"1.35C",
+"1.36"
+],
+"statementText": {
+"1.25": "write word equations and balanced chemical equations (including state symbols): for reactions studied in this specification for unfamiliar reactions where suitable information is provided.",
+"1.26": "calculate relative formula masses (including relative molecular masses) (Mr) from relative atomic masses (Ar)",
+"1.27": "know that the mole (mol) is the unit for the amount of a substance",
+"1.28": "understand how to carry out calculations involving amount of substance, relative atomic mass (Ar) and relative formula mass (Mr)",
+"1.29": "calculate reacting masses using experimental data and chemical equations",
+"1.30": "calculate percentage yield",
+"1.31": "understand how the formulae of simple compounds can be obtained experimentally, including metal oxides, water and salts containing water of crystallisation",
+"1.32": "know what is meant by the terms empirical formula and molecular formula",
+"1.33": "calculate empirical and molecular formulae from experimental data",
+"1.34C": "understand how to carry out calculations involving amount of substance, volume and concentration (in mol/dm3) of solution",
+"1.35C": "understand how to carry out calculations involving gas volumes and the molar volume of a gas (24 dm3 and 24 000 cm3 at room temperature and pressure (rtp))",
+"1.36": "practical: know how to determine the formula of a metal oxide by combustion (e.g. magnesium oxide) or by reduction (e.g. copper(II) oxide)"
+},
+"statementShort": {
+"1.25": "",
+"1.26": "",
+"1.27": "",
+"1.28": "",
+"1.29": "",
+"1.30": "",
+"1.31": "",
+"1.32": "",
+"1.33": "",
+"1.34C": "",
+"1.35C": "",
+"1.36": ""
+},
+"asStatements": [
+"1.25",
+"1.26",
+"1.27",
+"1.28",
+"1.29",
+"1.30",
+"1.31",
+"1.32",
+"1.33",
+"1.36"
+],
+"levels": {
+"1.25": null,
+"1.26": null,
+"1.27": null,
+"1.28": null,
+"1.29": null,
+"1.30": null,
+"1.31": null,
+"1.32": null,
+"1.33": null,
+"1.34C": null,
+"1.35C": null,
+"1.36": null
+},
+"parts": 394,
+"marks": 806,
+"essays": 0,
+"mcq": 4,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "ionic-bonding",
+"name": "Ionic bonding",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.f",
+"option": null,
+"statements": [
+"1.37",
+"1.38",
+"1.39",
+"1.40",
+"1.41",
+"1.42",
+"1.43"
+],
+"statementText": {
+"1.37": "understand how ions are formed by electron loss or gain",
+"1.38": "know the charges of these ions: metals in Groups 1, 2 and 3 non-metals in Groups 5, 6 and 7 Ag+, Cu2+, Fe2+, Fe3+, Pb2+, Zn2+ hydrogen (H+), hydroxide (OH–), ammonium (NH4+), carbonate (CO32–), nitrate (NO3-), sulfate (SO42–).",
+"1.39": "write formulae for compounds formed between the ions listed above",
+"1.40": "draw dot-and-cross diagrams to show the formation of ionic compounds by electron transfer, limited to combinations of elements from Groups 1, 2, 3 and 5, 6, 7 only outer electrons need be shown",
+"1.41": "understand ionic bonding in terms of electrostatic attractions",
+"1.42": "understand why compounds with giant ionic lattices have high melting and boiling points",
+"1.43": "know that ionic compounds do not conduct electricity when solid, but do conduct electricity when molten and in aqueous solution"
+},
+"statementShort": {
+"1.37": "",
+"1.38": "",
+"1.39": "",
+"1.40": "",
+"1.41": "",
+"1.42": "",
+"1.43": ""
+},
+"asStatements": [
+"1.37",
+"1.38",
+"1.39",
+"1.40",
+"1.41",
+"1.42",
+"1.43"
+],
+"levels": {
+"1.37": null,
+"1.38": null,
+"1.39": null,
+"1.40": null,
+"1.41": null,
+"1.42": null,
+"1.43": null
+},
+"parts": 99,
+"marks": 208,
+"essays": 0,
+"mcq": 9,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "covalent-bonding",
+"name": "Covalent bonding",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.g",
+"option": null,
+"statements": [
+"1.44",
+"1.45",
+"1.46",
+"1.47",
+"1.48",
+"1.49",
+"1.50",
+"1.51"
+],
+"statementText": {
+"1.44": "know that a covalent bond is formed between atoms by the sharing of a pair of electrons",
+"1.45": "understand covalent bonds in terms of electrostatic attractions",
+"1.46": "understand how to use dot-and-cross diagrams to represent covalent bonds in: diatomic molecules, including hydrogen, oxygen, nitrogen, halogens and hydrogen halides inorganic molecules including water, ammonia and carbon dioxide organic molecules containing up to two carbon atoms, including methane, ethane, ethene and those containing halogen atoms.",
+"1.47": "explain why substances with a simple molecular structures are gases or liquids, or solids with low melting and boiling points the term intermolecular forces of attraction can be used to represent all forces between molecules",
+"1.48": "explain why the melting and boiling points of substances with simple molecular structures increase, in general, with increasing relative molecular mass",
+"1.49": "explain why substances with giant covalent structures are solids with high melting and boiling points",
+"1.50": "explain how the structures of diamond, graphite and C60 fullerene influence their physical properties, including electrical conductivity and hardness",
+"1.51": "know that covalent compounds do not usually conduct electricity"
+},
+"statementShort": {
+"1.44": "",
+"1.45": "",
+"1.46": "",
+"1.47": "",
+"1.48": "",
+"1.49": "",
+"1.50": "",
+"1.51": ""
+},
+"asStatements": [
+"1.44",
+"1.45",
+"1.46",
+"1.47",
+"1.48",
+"1.49",
+"1.50",
+"1.51"
+],
+"levels": {
+"1.44": null,
+"1.45": null,
+"1.46": null,
+"1.47": null,
+"1.48": null,
+"1.49": null,
+"1.50": null,
+"1.51": null
+},
+"parts": 97,
+"marks": 256,
+"essays": 0,
+"mcq": 2,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "metallic-bonding",
+"name": "Metallic bonding",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.h",
+"option": null,
+"statements": [
+"1.52C",
+"1.53C",
+"1.54C"
+],
+"statementText": {
+"1.52C": "know how to represent a metallic lattice by a 2-D diagram",
+"1.53C": "understand metallic bonding in terms of electrostatic attractions",
+"1.54C": "explain typical physical properties of metals, including electrical conductivity and malleability"
+},
+"statementShort": {
+"1.52C": "",
+"1.53C": "",
+"1.54C": ""
+},
+"asStatements": [],
+"levels": {
+"1.52C": null,
+"1.53C": null,
+"1.54C": null
+},
+"parts": 24,
+"marks": 57,
+"essays": 0,
+"mcq": 2,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "electrolysis",
+"name": "Electrolysis",
+"group": "Principles of chemistry",
+"strand": "Principles of chemistry",
+"paper": "Principles of chemistry",
+"code": "1.i",
+"option": null,
+"statements": [
+"1.55C",
+"1.56C",
+"1.57C",
+"1.58C",
+"1.59C",
+"1.60C"
+],
+"statementText": {
+"1.55C": "understand why covalent compounds do not conduct electricity",
+"1.56C": "understand why ionic compounds conduct electricity only when molten or in aqueous solution",
+"1.57C": "know that anion and cation are terms used to refer to negative and positive ions respectively",
+"1.58C": "describe experiments to investigate electrolysis, using inert electrodes, of molten compounds (including lead(II) bromide) and aqueous solutions (including sodium chloride, dilute sulfuric acid and copper(II) sulfate) and to predict the products",
+"1.59C": "write ionic half-equations representing the reactions at the electrodes during electrolysis and understand why these reactions are classified as oxidation or reduction",
+"1.60C": "practical: investigate the electrolysis of aqueous solutions"
+},
+"statementShort": {
+"1.55C": "",
+"1.56C": "",
+"1.57C": "",
+"1.58C": "",
+"1.59C": "",
+"1.60C": ""
+},
+"asStatements": [],
+"levels": {
+"1.55C": null,
+"1.56C": null,
+"1.57C": null,
+"1.58C": null,
+"1.59C": null,
+"1.60C": null
+},
+"parts": 81,
+"marks": 131,
+"essays": 0,
+"mcq": 2,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "group-1-alkali-metals-lithium-sodium-and-potassium",
+"name": "Group 1 (alkali metals) – lithium, sodium and potassium",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.a",
+"option": null,
+"statements": [
+"2.1",
+"2.2",
+"2.3",
+"2.4C"
+],
+"statementText": {
+"2.1": "understand how the similarities in the reactions of these elements with water provide evidence for their recognition as a family of elements",
+"2.2": "understand how the differences between the reactions of these elements with air and water provide evidence for the trend in reactivity in Group 1",
+"2.3": "use knowledge of trends in Group 1 to predict the properties of other alkali metals",
+"2.4C": "explain the trend in reactivity in Group 1 in terms of electronic configurations"
+},
+"statementShort": {
+"2.1": "",
+"2.2": "",
+"2.3": "",
+"2.4C": ""
+},
+"asStatements": [
+"2.1",
+"2.2",
+"2.3"
+],
+"levels": {
+"2.1": null,
+"2.2": null,
+"2.3": null,
+"2.4C": null
+},
+"parts": 44,
+"marks": 88,
+"essays": 0,
+"mcq": 3,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "group-7-halogens-chlorine-bromine-and-iodine",
+"name": "Group 7 (halogens) – chlorine, bromine and iodine",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.b",
+"option": null,
+"statements": [
+"2.5",
+"2.6",
+"2.7",
+"2.8C"
+],
+"statementText": {
+"2.5": "know the colours, physical states (at room temperature) and trends in physical properties of these elements",
+"2.6": "use knowledge of trends in Group 7 to predict the properties of other halogens",
+"2.7": "understand how displacement reactions involving halogens and halides provide evidence for the trend in reactivity in Group 7",
+"2.8C": "explain the trend in reactivity in Group 7 in terms of electronic configurations"
+},
+"statementShort": {
+"2.5": "",
+"2.6": "",
+"2.7": "",
+"2.8C": ""
+},
+"asStatements": [
+"2.5",
+"2.6",
+"2.7"
+],
+"levels": {
+"2.5": null,
+"2.6": null,
+"2.7": null,
+"2.8C": null
+},
+"parts": 49,
+"marks": 96,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "gases-in-the-atmosphere",
+"name": "Gases in the atmosphere",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.c",
+"option": null,
+"statements": [
+"2.9",
+"2.10",
+"2.11",
+"2.12",
+"2.13",
+"2.14"
+],
+"statementText": {
+"2.9": "know the approximate percentages by volume of the four most abundant gases in dry air",
+"2.10": "understand how to determine the percentage by volume of oxygen in air using experiments involving the reactions of metals (e.g. iron) and non-metals (e.g. phosphorus) with air",
+"2.11": "describe the combustion of elements in oxygen, including magnesium, hydrogen and sulfur",
+"2.12": "describe the formation of carbon dioxide from the thermal decomposition of metal carbonates, including copper(II) carbonate",
+"2.13": "know that carbon dioxide is a greenhouse gas and that increasing amounts in the atmosphere may contribute to climate change",
+"2.14": "practical: determine the approximate percentage by volume of oxygen in air using a metal or a non-metal"
+},
+"statementShort": {
+"2.9": "",
+"2.10": "",
+"2.11": "",
+"2.12": "",
+"2.13": "",
+"2.14": ""
+},
+"asStatements": [
+"2.9",
+"2.10",
+"2.11",
+"2.12",
+"2.13",
+"2.14"
+],
+"levels": {
+"2.9": null,
+"2.10": null,
+"2.11": null,
+"2.12": null,
+"2.13": null,
+"2.14": null
+},
+"parts": 109,
+"marks": 155,
+"essays": 0,
+"mcq": 12,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "reactivity-series",
+"name": "Reactivity series",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.d",
+"option": null,
+"statements": [
+"2.15",
+"2.16",
+"2.17",
+"2.18",
+"2.19",
+"2.20",
+"2.21"
+],
+"statementText": {
+"2.15": "understand how metals can be arranged in a reactivity series based on their reactions with: water dilute hydrochloric or sulfuric acid.",
+"2.16": "understand how metals can be arranged in a reactivity series based on their displacement reactions between: metals and metal oxides metals and aqueous solutions of metal salts.",
+"2.17": "know the order of reactivity of these metals: potassium, sodium, lithium, calcium, magnesium, aluminium, zinc, iron, copper, silver, gold",
+"2.18": "know the conditions under which iron rusts",
+"2.19": "understand how the rusting of iron may be prevented by: barrier methods galvanising sacrificial protection.",
+"2.20": "understand the terms: oxidation reduction redox oxidising agent reducing agent in terms of gain or loss of oxygen and loss or gain of electrons.",
+"2.21": "practical: investigate reactions between dilute hydrochloric and sulfuric acids and metals (e.g. magnesium, zinc and iron)"
+},
+"statementShort": {
+"2.15": "",
+"2.16": "",
+"2.17": "",
+"2.18": "",
+"2.19": "",
+"2.20": "",
+"2.21": ""
+},
+"asStatements": [
+"2.15",
+"2.16",
+"2.17",
+"2.18",
+"2.19",
+"2.20",
+"2.21"
+],
+"levels": {
+"2.15": null,
+"2.16": null,
+"2.17": null,
+"2.18": null,
+"2.19": null,
+"2.20": null,
+"2.21": null
+},
+"parts": 147,
+"marks": 210,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "extraction-and-uses-of-metals",
+"name": "Extraction and uses of metals",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.e",
+"option": null,
+"statements": [
+"2.22C",
+"2.23C",
+"2.24C",
+"2.25C",
+"2.26C",
+"2.27C"
+],
+"statementText": {
+"2.22C": "know that most metals are extracted from ores found in the Earth’s crust and that unreactive metals are often found as the uncombined element",
+"2.23C": "explain how the method of extraction of a metal is related to its position in the reactivity series, illustrated by carbon extraction for iron and electrolysis for aluminium",
+"2.24C": "be able to comment on a metal extraction process, given appropriate information detailed knowledge of the processes used in the extraction of a specific metal is not required",
+"2.25C": "explain the uses of aluminium, copper, iron and steel in terms of their properties the types of steel will be limited to low-carbon (mild), high-carbon and stainless",
+"2.26C": "know that an alloy is a mixture of a metal and one or more elements, usually other metals or carbon",
+"2.27C": "explain why alloys are harder than pure metals"
+},
+"statementShort": {
+"2.22C": "",
+"2.23C": "",
+"2.24C": "",
+"2.25C": "",
+"2.26C": "",
+"2.27C": ""
+},
+"asStatements": [],
+"levels": {
+"2.22C": null,
+"2.23C": null,
+"2.24C": null,
+"2.25C": null,
+"2.26C": null,
+"2.27C": null
+},
+"parts": 27,
+"marks": 53,
+"essays": 0,
+"mcq": 0,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "acids-alkalis-and-titrations",
+"name": "Acids, alkalis and titrations",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.f",
+"option": null,
+"statements": [
+"2.28",
+"2.29",
+"2.30",
+"2.31",
+"2.32",
+"2.33C"
+],
+"statementText": {
+"2.28": "describe the use of litmus, phenolphthalein and methyl orange to distinguish between acidic and alkaline solutions",
+"2.29": "understand how to use the pH scale, from 0–14, can be used to classify solutions as strongly acidic (0–3), weakly acidic (4–6), neutral (7), weakly alkaline (8–10) and strongly alkaline (11–14)",
+"2.30": "describe the use of universal indicator to measure the approximate pH value of an aqueous solution",
+"2.31": "know that acids in aqueous solution are a source of hydrogen ions and alkalis in a aqueous solution are a source of hydroxide ions",
+"2.32": "know that alkalis can neutralise acids",
+"2.33C": "describe how to carry out an acid-alkali titration"
+},
+"statementShort": {
+"2.28": "",
+"2.29": "",
+"2.30": "",
+"2.31": "",
+"2.32": "",
+"2.33C": ""
+},
+"asStatements": [
+"2.28",
+"2.29",
+"2.30",
+"2.31",
+"2.32"
+],
+"levels": {
+"2.28": null,
+"2.29": null,
+"2.30": null,
+"2.31": null,
+"2.32": null,
+"2.33C": null
+},
+"parts": 104,
+"marks": 176,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "acids-bases-and-salt-preparations",
+"name": "Acids, bases and salt preparations",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.g",
+"option": null,
+"statements": [
+"2.34",
+"2.35",
+"2.36",
+"2.37",
+"2.38",
+"2.39",
+"2.40C",
+"2.41C",
+"2.42",
+"2.43C"
+],
+"statementText": {
+"2.34": "know the general rules for predicting the solubility of ionic compounds in water: common sodium, potassium and ammonium compounds are soluble all nitrates are soluble common chlorides are soluble, except those of silver and lead(II) common sulfates are soluble, except for those of barium, calcium and lead(II) common carbonates are insoluble, except for those of sodium, potassium and ammonium common hydroxides are insoluble except for those of sodium, potassium and calcium (calcium hydroxide is slightly soluble).",
+"2.35": "understand acids and bases in terms of proton transfer",
+"2.36": "understand that an acid is a proton donor and a base is a proton acceptor",
+"2.37": "describe the reactions of hydrochloric acid, sulfuric acid and nitric acid with metals, bases and metal carbonates (excluding the reactions between nitric acid and metals) to form salts",
+"2.38": "know that metal oxides, metal hydroxides and ammonia can act as bases, and that alkalis are bases that are soluble in water",
+"2.39": "describe an experiment to prepare a pure, dry sample of a soluble salt, starting from an insoluble reactant",
+"2.40C": "describe an experiment to prepare a pure, dry sample of a soluble salt, starting from an acid and alkali",
+"2.41C": "describe an experiment to prepare a pure, dry sample of an insoluble salt, starting from two soluble reactants",
+"2.42": "practical: prepare a sample of pure, dry hydrated copper(II) sulfate crystals starting from copper(II) oxide",
+"2.43C": "practical: prepare a sample of pure, dry lead(II) sulfate"
+},
+"statementShort": {
+"2.34": "",
+"2.35": "",
+"2.36": "",
+"2.37": "",
+"2.38": "",
+"2.39": "",
+"2.40C": "",
+"2.41C": "",
+"2.42": "",
+"2.43C": ""
+},
+"asStatements": [
+"2.34",
+"2.35",
+"2.36",
+"2.37",
+"2.38",
+"2.39",
+"2.42"
+],
+"levels": {
+"2.34": null,
+"2.35": null,
+"2.36": null,
+"2.37": null,
+"2.38": null,
+"2.39": null,
+"2.40C": null,
+"2.41C": null,
+"2.42": null,
+"2.43C": null
+},
+"parts": 87,
+"marks": 188,
+"essays": 0,
+"mcq": 8,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "chemical-tests",
+"name": "Chemical tests",
+"group": "Inorganic chemistry",
+"strand": "Inorganic chemistry",
+"paper": "Inorganic chemistry",
+"code": "2.h",
+"option": null,
+"statements": [
+"2.44",
+"2.45",
+"2.46",
+"2.47",
+"2.48",
+"2.49",
+"2.50"
+],
+"statementText": {
+"2.44": "describe tests for these gases: hydrogen oxygen carbon dioxide ammonia chlorine.",
+"2.45": "describe how to carry out a flame test",
+"2.46": "know the colours formed in flame tests for these cations: Li+ is red Na+ is yellow K+ is lilac Ca2+ is orange-red Cu2+ is blue-green.",
+"2.47": "describe tests for these cations: NH4+ using sodium hydroxide solution and identifying the gas evolved Cu2+, Fe2+ and Fe3+ using sodium hydroxide solution.",
+"2.48": "describe tests for these anions: Cl–, Br– and I– using acidified silver nitrate solution SO42– using acidified barium chloride solution CO32– using hydrochloric acid and identifying the gas evolved.",
+"2.49": "describe a test for the presence of water using anhydrous copper(II) sulfate",
+"2.50": "describe a physical test to show whether a sample of water is pure"
+},
+"statementShort": {
+"2.44": "",
+"2.45": "",
+"2.46": "",
+"2.47": "",
+"2.48": "",
+"2.49": "",
+"2.50": ""
+},
+"asStatements": [
+"2.44",
+"2.45",
+"2.46",
+"2.47",
+"2.48",
+"2.49",
+"2.50"
+],
+"levels": {
+"2.44": null,
+"2.45": null,
+"2.46": null,
+"2.47": null,
+"2.48": null,
+"2.49": null,
+"2.50": null
+},
+"parts": 96,
+"marks": 204,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "energetics",
+"name": "Energetics",
+"group": "Physical chemistry",
+"strand": "Physical chemistry",
+"paper": "Physical chemistry",
+"code": "3.a",
+"option": null,
+"statements": [
+"3.1",
+"3.2",
+"3.3",
+"3.4",
+"3.5C",
+"3.6C",
+"3.7C",
+"3.8"
+],
+"statementText": {
+"3.1": "know that chemical reactions in which heat energy is given out are described as exothermic, and those in which heat energy is taken in are described as endothermic",
+"3.2": "describe simple calorimetry experiments for reactions such as combustion, displacement, dissolving and neutralisation",
+"3.3": "calculate the heat energy change from a measured temperature change using the expression Q = mcΔT",
+"3.4": "calculate the molar enthalpy change (ΔH) from the heat energy change, Q",
+"3.5C": "draw and explain energy level diagrams to represent exothermic and endothermic reactions",
+"3.6C": "know that bond-breaking is an endothermic process and that bond-making is an exothermic process",
+"3.7C": "use bond energies to calculate the enthalpy change during a chemical reaction",
+"3.8": "practical: investigate temperature changes accompanying some of the following types of change: salts dissolving in water neutralisation reactions displacement reactions combustion reactions."
+},
+"statementShort": {
+"3.1": "",
+"3.2": "",
+"3.3": "",
+"3.4": "",
+"3.5C": "",
+"3.6C": "",
+"3.7C": "",
+"3.8": ""
+},
+"asStatements": [
+"3.1",
+"3.2",
+"3.3",
+"3.4",
+"3.8"
+],
+"levels": {
+"3.1": null,
+"3.2": null,
+"3.3": null,
+"3.4": null,
+"3.5C": null,
+"3.6C": null,
+"3.7C": null,
+"3.8": null
+},
+"parts": 174,
+"marks": 398,
+"essays": 0,
+"mcq": 0,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "rates-of-reaction",
+"name": "Rates of reaction",
+"group": "Physical chemistry",
+"strand": "Physical chemistry",
+"paper": "Physical chemistry",
+"code": "3.b",
+"option": null,
+"statements": [
+"3.9",
+"3.10",
+"3.11",
+"3.12",
+"3.13",
+"3.14C",
+"3.15",
+"3.16"
+],
+"statementText": {
+"3.9": "describe experiments to investigate the effects of changes in surface area of a solid, concentration of a solution, temperature and the use of a catalyst on the rate of a reaction",
+"3.10": "describe the effects of changes in surface area of a solid, concentration of a solution, pressure of a gas, temperature and the use of a catalyst on the rate of a reaction",
+"3.11": "explain the effects of changes in surface area of a solid, concentration of a solution, pressure of a gas and temperature on the rate of a reaction in terms of particle collision theory",
+"3.12": "know that a catalyst is a substance that increases the rate of a reaction, but is chemically unchanged at the end of the reaction",
+"3.13": "know that a catalyst works by providing an alternative pathway with lower activation energy",
+"3.14C": "draw and explain reaction profile diagrams showing ΔH and activation energy",
+"3.15": "practical: investigate the effect of changing the surface area of marble chips and of changing the concentration of hydrochloric acid on the rate of reaction between marble chips and dilute hydrochloric acid",
+"3.16": "practical: investigate the effect of different solids on the catalytic decomposition of hydrogen peroxide solution"
+},
+"statementShort": {
+"3.9": "",
+"3.10": "",
+"3.11": "",
+"3.12": "",
+"3.13": "",
+"3.14C": "",
+"3.15": "",
+"3.16": ""
+},
+"asStatements": [
+"3.9",
+"3.10",
+"3.11",
+"3.12",
+"3.13",
+"3.15",
+"3.16"
+],
+"levels": {
+"3.9": null,
+"3.10": null,
+"3.11": null,
+"3.12": null,
+"3.13": null,
+"3.14C": null,
+"3.15": null,
+"3.16": null
+},
+"parts": 149,
+"marks": 311,
+"essays": 0,
+"mcq": 1,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "reversible-reactions-and-equilibria",
+"name": "Reversible reactions and equilibria",
+"group": "Physical chemistry",
+"strand": "Physical chemistry",
+"paper": "Physical chemistry",
+"code": "3.c",
+"option": null,
+"statements": [
+"3.17",
+"3.18",
+"3.19C",
+"3.20C",
+"3.21C",
+"3.22C"
+],
+"statementText": {
+"3.17": "know that some reactions are reversible and this is indicated by the symbol ⇌ in equations",
+"3.18": "describe reversible reactions such as the dehydration of hydrated copper(II) sulfate and the effect of heat on ammonium chloride",
+"3.19C": "know that a reversible reaction can reach dynamic equilibrium in a sealed container",
+"3.20C": "know that the characteristics of a reaction at dynamic equilibrium are: the forward and reverse reactions occur at the same rate the concentrations of reactants and products remain constant.",
+"3.21C": "understand why a catalyst does not affect the position of equilibrium in a reversible reaction",
+"3.22C": "know the effect of changing either temperature or pressure on the position of equilibrium in a reversible reaction: an increase (or decrease) in temperature shifts the position of equilibrium in the direction of the endothermic (or exothermic) reaction an increase (or decrease) in pressure shifts the position of equilibrium in the direction that produces fewer (or more) moles of gas References to Le Chatelier's principle are not required"
+},
+"statementShort": {
+"3.17": "",
+"3.18": "",
+"3.19C": "",
+"3.20C": "",
+"3.21C": "",
+"3.22C": ""
+},
+"asStatements": [
+"3.17",
+"3.18"
+],
+"levels": {
+"3.17": null,
+"3.18": null,
+"3.19C": null,
+"3.20C": null,
+"3.21C": null,
+"3.22C": null
+},
+"parts": 42,
+"marks": 71,
+"essays": 0,
+"mcq": 0,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "introduction-to-organic-chemistry",
+"name": "Introduction to organic chemistry",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.a",
+"option": null,
+"statements": [
+"4.1",
+"4.2",
+"4.3",
+"4.4",
+"4.5",
+"4.6"
+],
+"statementText": {
+"4.1": "know that a hydrocarbon is a compound of hydrogen and carbon only",
+"4.2": "understand how to represent organic molecules using empirical formulae, molecular formulae, general formulae, structural formulae and displayed formulae",
+"4.3": "know what is meant by the terms homologous series, functional group and isomerism",
+"4.4": "understand how to name compounds relevant to this specification using the rules of International Union of Pure and Applied Chemistry (IUPAC) nomenclature students will be expected to name compounds containing up to six carbon atoms",
+"4.5": "understand how to write the possible structural and displayed formulae of an organic molecule given its molecular formula",
+"4.6": "understand how to classify reactions of organic compounds as substitution, addition and combustion knowledge of reaction mechanisms is not required"
+},
+"statementShort": {
+"4.1": "",
+"4.2": "",
+"4.3": "",
+"4.4": "",
+"4.5": "",
+"4.6": ""
+},
+"asStatements": [
+"4.1",
+"4.2",
+"4.3",
+"4.4",
+"4.5",
+"4.6"
+],
+"levels": {
+"4.1": null,
+"4.2": null,
+"4.3": null,
+"4.4": null,
+"4.5": null,
+"4.6": null
+},
+"parts": 112,
+"marks": 183,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "crude-oil",
+"name": "Crude oil",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.b",
+"option": null,
+"statements": [
+"4.7",
+"4.8",
+"4.9",
+"4.10",
+"4.11",
+"4.12",
+"4.13",
+"4.14",
+"4.15",
+"4.16",
+"4.17",
+"4.18"
+],
+"statementText": {
+"4.7": "know that crude oil is a mixture of hydrocarbons",
+"4.8": "describe how the industrial process of fractional distillation separates crude oil into fractions",
+"4.9": "know the names and uses of the main fractions obtained from crude oil: refinery gases, gasoline, kerosene, diesel, fuel oil and bitumen",
+"4.10": "know the trend in colour, boiling point and viscosity of the main fractions",
+"4.11": "know that a fuel is a substance that, when burned, releases heat energy",
+"4.12": "know the possible products of complete and incomplete combustion of hydrocarbons with oxygen in the air",
+"4.13": "understand why carbon monoxide is poisonous, in terms of its effect on the capacity of blood to transport oxygen references to haemoglobin are not required",
+"4.14": "know that, in car engines, the temperature reached is high enough to allow nitrogen and oxygen from air to react, forming oxides of nitrogen",
+"4.15": "explain how the combustion of some impurities in hydrocarbon fuels results in the formation of sulfur dioxide",
+"4.16": "understand how sulfur dioxide and oxides of nitrogen contribute to acid rain",
+"4.17": "describe how long-chain alkanes are converted to alkenes and shorter-chain alkanes by catalytic cracking (using silica or alumina as the catalyst and a temperature in the range of 600–700 ºC)",
+"4.18": "explain why cracking is necessary, in terms of the balance between supply and demand for different fractions"
+},
+"statementShort": {
+"4.7": "",
+"4.8": "",
+"4.9": "",
+"4.10": "",
+"4.11": "",
+"4.12": "",
+"4.13": "",
+"4.14": "",
+"4.15": "",
+"4.16": "",
+"4.17": "",
+"4.18": ""
+},
+"asStatements": [
+"4.7",
+"4.8",
+"4.9",
+"4.10",
+"4.11",
+"4.12",
+"4.13",
+"4.14",
+"4.15",
+"4.16",
+"4.17",
+"4.18"
+],
+"levels": {
+"4.7": null,
+"4.8": null,
+"4.9": null,
+"4.10": null,
+"4.11": null,
+"4.12": null,
+"4.13": null,
+"4.14": null,
+"4.15": null,
+"4.16": null,
+"4.17": null,
+"4.18": null
+},
+"parts": 145,
+"marks": 262,
+"essays": 0,
+"mcq": 1,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "alkanes",
+"name": "Alkanes",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.c",
+"option": null,
+"statements": [
+"4.19",
+"4.20",
+"4.21",
+"4.22"
+],
+"statementText": {
+"4.19": "know the general formula for alkanes",
+"4.20": "explain why alkanes are classified as saturated hydrocarbons",
+"4.21": "understand how to draw the structural and displayed formulae for alkanes with up to five carbon atoms in the molecule, and to name the unbranched-chain isomers",
+"4.22": "describe the reactions of alkanes with halogens in the presence of ultraviolet radiation, limited to mono-substitution knowledge of reaction mechanisms is not required"
+},
+"statementShort": {
+"4.19": "",
+"4.20": "",
+"4.21": "",
+"4.22": ""
+},
+"asStatements": [
+"4.19",
+"4.20",
+"4.21",
+"4.22"
+],
+"levels": {
+"4.19": null,
+"4.20": null,
+"4.21": null,
+"4.22": null
+},
+"parts": 57,
+"marks": 90,
+"essays": 0,
+"mcq": 4,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "alkenes",
+"name": "Alkenes",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.d",
+"option": null,
+"statements": [
+"4.23",
+"4.24",
+"4.25",
+"4.26",
+"4.27",
+"4.28"
+],
+"statementText": {
+"4.23": "know that alkenes contain the functional group >C=C<",
+"4.24": "know the general formula for alkenes",
+"4.25": "explain why alkenes are classified as unsaturated hydrocarbons",
+"4.26": "understand how to draw the structural and displayed formulae for alkenes with up to four carbon atoms in the molecule, and name the unbranched-chain isomers knowledge of cis/trans or E/Z notation is not required",
+"4.27": "describe the reactions of alkenes with bromine to produce dibromoalkanes",
+"4.28": "describe how bromine water can be used to distinguish between an alkane and an alkene"
+},
+"statementShort": {
+"4.23": "",
+"4.24": "",
+"4.25": "",
+"4.26": "",
+"4.27": "",
+"4.28": ""
+},
+"asStatements": [
+"4.23",
+"4.24",
+"4.25",
+"4.26",
+"4.27",
+"4.28"
+],
+"levels": {
+"4.23": null,
+"4.24": null,
+"4.25": null,
+"4.26": null,
+"4.27": null,
+"4.28": null
+},
+"parts": 44,
+"marks": 82,
+"essays": 0,
+"mcq": 4,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+},
+{
+"slug": "alcohols",
+"name": "Alcohols",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.e",
+"option": null,
+"statements": [
+"4.29C",
+"4.30C",
+"4.31C",
+"4.32C",
+"4.33C"
+],
+"statementText": {
+"4.29C": "know that alcohols contain the functional group −OH",
+"4.30C": "understand how to draw structural and displayed formulae for methanol, ethanol, propanol (propan-1-ol only) and butanol (butan-1-ol only), and name each compound the names propanol and butanol are acceptable",
+"4.31C": "know that ethanol can be oxidised by: burning in air or oxygen (complete combustion) reaction with oxygen in the air to form ethanoic acid (microbial oxidation) heating with potassium dichromate(VI) in dilute sulfuric acid to form ethanoic acid",
+"4.32C": "know that ethanol can be manufactured by: reacting ethene with steam in the presence of a phosphoric acid catalyst at a temperature of about 300 ºC and a pressure of about 60–70 atm the fermentation of glucose, in the absence of air, at an optimum temperature of about 30 ºC and using the enzymes in yeast",
+"4.33C": "understand the reasons for fermentation, in the absence of air, and at an optimum temperature"
+},
+"statementShort": {
+"4.29C": "",
+"4.30C": "",
+"4.31C": "",
+"4.32C": "",
+"4.33C": ""
+},
+"asStatements": [],
+"levels": {
+"4.29C": null,
+"4.30C": null,
+"4.31C": null,
+"4.32C": null,
+"4.33C": null
+},
+"parts": 56,
+"marks": 92,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "carboxylic-acids",
+"name": "Carboxylic acids",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.f",
+"option": null,
+"statements": [
+"4.34C",
+"4.35C",
+"4.36C",
+"4.37C"
+],
+"statementText": {
+"4.34C": "know that carboxylic acids contain the functional group -COOH (drawn in the specification)",
+"4.35C": "understand how to draw structural and displayed formulae for unbranched-chain carboxylic acids with up to four carbon atoms in the molecule, and name each compound",
+"4.36C": "describe the reactions of aqueous solutions of carboxylic acids with metals and metal carbonates",
+"4.37C": "know that vinegar is an aqueous solution containing ethanoic acid"
+},
+"statementShort": {
+"4.34C": "",
+"4.35C": "",
+"4.36C": "",
+"4.37C": ""
+},
+"asStatements": [],
+"levels": {
+"4.34C": null,
+"4.35C": null,
+"4.36C": null,
+"4.37C": null
+},
+"parts": 29,
+"marks": 53,
+"essays": 0,
+"mcq": 0,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "esters",
+"name": "Esters",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.g",
+"option": null,
+"statements": [
+"4.38C",
+"4.39C",
+"4.40C",
+"4.41C",
+"4.42C",
+"4.43C"
+],
+"statementText": {
+"4.38C": "know that esters contain the functional group -COO- (drawn in the specification)",
+"4.39C": "know that ethyl ethanoate is the ester produced when ethanol and ethanoic acid react in the presence of an acid catalyst",
+"4.40C": "understand how to write the structural and displayed formulae of ethyl ethanoate",
+"4.41C": "understand how to write the structural and displayed formulae of an ester, given the name or formula of the alcohol and carboxylic acid from which it is formed and vice versa",
+"4.42C": "know that esters are volatile compounds with distinctive smells and are used as food flavourings and in perfumes",
+"4.43C": "practical: prepare a sample of an ester such as ethyl ethanoate"
+},
+"statementShort": {
+"4.38C": "",
+"4.39C": "",
+"4.40C": "",
+"4.41C": "",
+"4.42C": "",
+"4.43C": ""
+},
+"asStatements": [],
+"levels": {
+"4.38C": null,
+"4.39C": null,
+"4.40C": null,
+"4.41C": null,
+"4.42C": null,
+"4.43C": null
+},
+"parts": 46,
+"marks": 58,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry only"
+},
+{
+"slug": "synthetic-polymers",
+"name": "Synthetic polymers",
+"group": "Organic chemistry",
+"strand": "Organic chemistry",
+"paper": "Organic chemistry",
+"code": "4.h",
+"option": null,
+"statements": [
+"4.44",
+"4.45",
+"4.46",
+"4.47",
+"4.48C",
+"4.49C",
+"4.50C"
+],
+"statementText": {
+"4.44": "know that an addition polymer is formed by joining up many small molecules called monomers",
+"4.45": "understand how to draw the repeat unit of an addition polymer, including poly(ethene), poly(propene), poly(chloroethene) and (poly)tetrafluoroethene",
+"4.46": "understand how to deduce the structure of a monomer from the repeat unit of an addition polymer and vice versa",
+"4.47": "explain problems in the disposal of addition polymers, including: their inertness and inability to biodegrade the production of toxic gases when they are burned.",
+"4.48C": "know that condensation polymerisation, in which a dicarboxylic acid reacts with a diol, produces a polyester and water",
+"4.49C": "understand how to write the structural and displayed formula of a polyester, showing the repeat unit, given the formulae of the monomers from which it is formed including the reaction of ethanedioic acid and ethanediol (equation drawn in the specification)",
+"4.50C": "know that some polyesters, known as biopolyesters, are biodegradable"
+},
+"statementShort": {
+"4.44": "",
+"4.45": "",
+"4.46": "",
+"4.47": "",
+"4.48C": "",
+"4.49C": "",
+"4.50C": ""
+},
+"asStatements": [
+"4.44",
+"4.45",
+"4.46",
+"4.47"
+],
+"levels": {
+"4.44": null,
+"4.45": null,
+"4.46": null,
+"4.47": null,
+"4.48C": null,
+"4.49C": null,
+"4.50C": null
+},
+"parts": 49,
+"marks": 92,
+"essays": 0,
+"mcq": 1,
+"papers": [
+"Paper 1C",
+"Paper 1CR",
+"Paper 2C",
+"Paper 2CR"
+],
+"asOrA": "Chemistry and Double Award"
+}
+]

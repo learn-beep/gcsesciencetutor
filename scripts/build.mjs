@@ -13,6 +13,10 @@ const DIST = path.join(root, 'dist');
 const BUILD = path.join(root, '.build');
 const DOMAIN = 'https://www.sciencegcsetutor.com';
 const SUBJECTS = ['biology', 'chemistry', 'physics'];
+// IGCSE board sections sit under /igcse-edexcel/<subject>/ and /igcse-cambridge/<subject>/; a section is built once its data is exported.
+const IGCSE = ['igcse-edexcel', 'igcse-cambridge'];
+const hasData = (dir) => fs.existsSync(path.join(root, 'boards', dir, 'data', 'questions.json'));
+const SECTIONS = [...SUBJECTS, ...IGCSE.flatMap((b) => SUBJECTS.map((x) => `${b}/${x}`).filter(hasData))];
 const SHARED = ['404.html', 'tutors', 'about', 'privacy', 'terms', 'thank-you', 'report'];
 const HOME_PAGES = ['index.astro', 'tutors', 'about.astro', 'privacy.astro', 'terms.astro', 'report.astro', '404.astro', 'thank-you.astro'];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
@@ -36,15 +40,15 @@ run('node scripts/home_data.mjs', root);
 {
   const work = workCopy('home', path.join(root, 'public'), DIST);
   const pages = path.join(work, 'src', 'pages');
-  for (const e of fs.readdirSync(pages)) if (!HOME_PAGES.includes(e)) fs.rmSync(path.join(pages, e), { recursive: true, force: true });
+  for (const e of fs.readdirSync(pages)) if (!HOME_PAGES.includes(e) && !(IGCSE.includes(e) && SECTIONS.some((x) => x.startsWith(e + '/')))) fs.rmSync(path.join(pages, e), { recursive: true, force: true });
   run('npx astro build', work);
   for (const f of ['content-assets.mjs', 'content-modules.mjs']) fs.rmSync(path.join(DIST, f), { force: true });
 }
 
 // 2. The subjects
-for (const sub of SUBJECTS) {
+for (const sub of SECTIONS) {
   const B = path.join(root, 'boards', sub);
-  const work = workCopy(sub, './public-empty', './out');
+  const work = workCopy(sub.replace('/', '-'), './public-empty', './out');
   fs.mkdirSync(path.join(work, 'public-empty'));
   const data = path.join(work, 'src', 'data');
   for (const f of fs.readdirSync(path.join(B, 'data'))) fs.copyFileSync(path.join(B, 'data', f), path.join(data, f));
@@ -52,6 +56,9 @@ for (const sub of SUBJECTS) {
   const dk = path.join(B, 'decks');
   if (fs.existsSync(dk)) for (const f of fs.readdirSync(dk)) fs.copyFileSync(path.join(dk, f), path.join(data, 'decks', f));
   const cfg = JSON.parse(fs.readFileSync(path.join(B, 'site.config.json'), 'utf8'));
+  // page and library overrides (the IGCSE sections share boards/_igcse/overrides); copied before the replacements so those apply to them too
+  const ov = cfg.overrides ? path.resolve(B, cfg.overrides) : path.join(B, 'overrides');
+  if (fs.existsSync(ov)) fs.cpSync(ov, work, { recursive: true });
   fs.writeFileSync(path.join(data, 'site.json'), JSON.stringify(cfg.site, null, 2));
   const rep = JSON.parse(fs.readFileSync(path.join(B, 'replace.json'), 'utf8'));
   for (const f of walk(path.join(work, 'src'))) {
@@ -62,9 +69,8 @@ for (const sub of SUBJECTS) {
     if (t !== s) fs.writeFileSync(f, t);
   }
   for (const rel of rep.delete || []) fs.rmSync(path.join(work, rel), { recursive: true, force: true });
+  for (const b of IGCSE) fs.rmSync(path.join(work, 'src', 'pages', b), { recursive: true, force: true });
   for (const rel of SHARED) for (const p of [rel.replace('.html', ''), rel.replace('.html', '') + '.astro']) fs.rmSync(path.join(work, 'src', 'pages', p), { recursive: true, force: true });
-  const ov = path.join(B, 'overrides');
-  if (fs.existsSync(ov)) fs.cpSync(ov, work, { recursive: true });
   run('npx astro build', work);
   // move under /<sub>/, prefixing internal links to this subject's routes
   const out = path.join(work, 'out');

@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allPapers } from '../../lib/data';
+import { S, IG, AQA_SEP } from '../../lib/subject';
+const MONTH: Record<string, number> = { January: 1, March: 3, June: 6, November: 11 };
+const key = (x: string) => Number(x.split(' ')[1]) * 100 + (MONTH[x.split(' ')[0]] || 0);
+const specs = [...new Set(allPapers.map((p) => p.spec))].sort((a, b) => (a === IG.code ? -1 : b === IG.code ? 1 : a.localeCompare(b)));
+const tables = specs.map((spec) => {
+  const ps = allPapers.filter((p) => p.spec === spec);
+  const series = [...new Set(ps.map((p) => p.series))].sort((a, b) => key(b) - key(a));
+  const cols = [...new Set(ps.map((p) => p.paperNo))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  return { spec, ps, series, cols, name: ps[0].paper.replace(/Paper .*$/, '').trim() };
+});
+---
+<Base title={`${IG.short} past papers (${IG.code}), question by question with mark schemes`} description={`Every ${IG.full} paper in our bank, question by question with topics, mark schemes and examiners' comments.`} context="past-papers">
+  <h1>{IG.short} past papers</h1>
+  <p>Each paper page lists every question with its topic, marks and type, and shows the questions with their mark schemes and examiner's comments.</p>
+  <p><a class="btn" href={AQA_SEP} rel="noopener">{IG.boardShort}'s own page for {S}</a></p>
+  {tables.map((t) => <>
+    {tables.length > 1 && <h2>{t.spec === IG.code ? `${S} (${t.spec})` : `${t.name} (${t.spec}): the ${S.toLowerCase()} questions`}</h2>}
+    <div class="table-wrap"><table>
+      <thead><tr><th>Series</th>{t.cols.map((c) => <th>{c}</th>)}</tr></thead>
+      <tbody>{t.series.map((sr) => <tr><td>{sr}</td>{t.cols.map((c) => { const p = t.ps.find((x) => x.series === sr && x.paperNo === c); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{c}</a> : '—'}</td>; })}</tr>)}</tbody>
+    </table></div>
+  </>)}
+  <p class="muted">{IG.papers.map((p: any) => `${p.k} (${p.codes}): ${p.time}, ${p.marks} marks.`).join(' ')} {IG.variantNote} {IG.latestNote}</p>
+</Base>
