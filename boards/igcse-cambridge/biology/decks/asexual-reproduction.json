@@ -1,0 +1,23 @@
+{
+ "topic": "asexual-reproduction",
+ "name": "Asexual reproduction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Asexual reproduction",
+   "definition": "A process resulting in the production of genetically identical offspring from one parent.",
+   "examiner": "No gametes and no fertilisation."
+  },
+  {
+   "term": "Advantages of asexual reproduction",
+   "definition": "Only one parent is needed, it is fast, and all offspring have the parent's successful features.",
+   "examiner": "Disadvantage: no genetic variation, so a disease or change in conditions can affect them all."
+  },
+  {
+   "term": "Examples of asexual reproduction",
+   "definition": "Bacteria dividing in two, runners in strawberry plants, tubers in potatoes and cuttings taken by growers.",
+   "examiner": "The offspring are clones of the parent."
+  }
+ ]
+}

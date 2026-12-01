@@ -1,0 +1,33 @@
+{
+ "topic": "energy-resources-and-electricity-generation",
+ "name": "Energy resources and electricity generation",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Renewable resource",
+   "definition": "An energy resource that is being (or can be) replenished as it is used, such as solar, wind, hydroelectricity, tides, waves, geothermal and bio-fuel.",
+   "examiner": "Some are unreliable: wind and solar depend on weather."
+  },
+  {
+   "term": "Non-renewable resource",
+   "definition": "A resource that will run out, such as fossil fuels (coal, oil, gas) and nuclear fuel.",
+   "examiner": "Reliable, but fossil fuels release carbon dioxide."
+  },
+  {
+   "term": "Renewable energy resource",
+   "definition": "A resource that is replaced as fast as it is used, such as wind, waves, tides, hydroelectric, geothermal, solar and biofuels.",
+   "examiner": "Fossil fuels and nuclear fuels are non-renewable."
+  },
+  {
+   "term": "Generating electricity",
+   "definition": "In most power stations a fuel heats water to make steam, which turns a turbine that drives a generator.",
+   "examiner": "Wind, wave, tidal and hydroelectric schemes turn the turbine directly."
+  },
+  {
+   "term": "Advantages and disadvantages of energy resources",
+   "definition": "Compare them by reliability, cost, pollution and greenhouse gas emissions, and whether they are renewable.",
+   "examiner": "Wind and solar are unreliable; fossil fuels release carbon dioxide; nuclear leaves radioactive waste."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "density",
+ "name": "Density",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Density",
+   "definition": "Mass per unit volume: ρ = m ÷ V, in kg/m³ or g/cm³.",
+   "examiner": "An object floats in a liquid if its density is lower than the liquid's."
+  },
+  {
+   "term": "Finding the density of an irregular solid",
+   "definition": "Measure the mass on a balance and the volume by the displacement of water in a measuring cylinder; then ρ = m ÷ V.",
+   "examiner": "Volume = final reading − initial reading."
+  },
+  {
+   "term": "Floating and sinking",
+   "definition": "An object sinks in a liquid if its density is greater than the density of the liquid.",
+   "examiner": "Oil floats on water because it is less dense and they do not mix."
+  }
+ ]
+}

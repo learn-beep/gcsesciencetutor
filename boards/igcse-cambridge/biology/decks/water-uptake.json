@@ -1,0 +1,23 @@
+{
+ "topic": "water-uptake",
+ "name": "Water uptake",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Root hair cell",
+   "definition": "A cell with a long extension that gives a large surface area for the uptake of water by osmosis and mineral ions by active transport.",
+   "examiner": "Water then moves through the root cortex to the xylem."
+  },
+  {
+   "term": "Water uptake pathway",
+   "definition": "Water enters root hair cells by osmosis, then passes through the root cortex cells into the xylem, and up to the mesophyll cells of the leaf.",
+   "examiner": "Root hair, cortex, xylem, mesophyll: in that order."
+  },
+  {
+   "term": "Osmosis in root hairs",
+   "definition": "Water moves into a root hair cell from the soil because the soil water has a higher water potential than the cell contents.",
+   "examiner": "A partially permeable membrane is needed for osmosis."
+  }
+ ]
+}

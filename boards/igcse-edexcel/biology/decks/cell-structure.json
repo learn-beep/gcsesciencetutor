@@ -1,0 +1,23 @@
+{
+ "topic": "cell-structure",
+ "name": "Cell structure",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Differentiation",
+   "definition": "The process by which a cell becomes specialised for a particular job.",
+   "examiner": "Most animal cells differentiate early on; many plant cells can differentiate throughout life."
+  },
+  {
+   "term": "Mitochondria",
+   "definition": "The structures in the cytoplasm where aerobic respiration takes place.",
+   "examiner": "Cells with a high rate of metabolism, such as muscle cells, have many mitochondria."
+  },
+  {
+   "term": "Ribosome",
+   "definition": "The structure in the cytoplasm where proteins are made (protein synthesis).",
+   "examiner": "Found in both prokaryotic and eukaryotic cells."
+  }
+ ]
+}

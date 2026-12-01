@@ -1,5 +1,5 @@
 {
- "source": "Cambridge's published grade threshold table for IGCSE Biology (0610), June 2026: syllabus thresholds for the Extended combinations.",
+ "source": "Cambridge's published grade threshold tables for IGCSE 0610: syllabus thresholds for the Extended combinations, June 2026, and the practical-test combinations for June 2024 and June 2023.",
  "grades": [
   "A*",
   "A",
@@ -101,6 +101,78 @@
    "E": 73,
    "F": 62,
    "G": 51
+  },
+  {
+   "series": "June 2024 (21, 41, 51)",
+   "max": 200,
+   "A*": 162,
+   "A": 134,
+   "B": 106,
+   "C": 79,
+   "D": 69,
+   "E": 59,
+   "F": 49,
+   "G": 39
+  },
+  {
+   "series": "June 2024 (22, 42, 52)",
+   "max": 200,
+   "A*": 173,
+   "A": 146,
+   "B": 119,
+   "C": 92,
+   "D": 78,
+   "E": 64,
+   "F": 51,
+   "G": 38
+  },
+  {
+   "series": "June 2024 (23, 43, 53)",
+   "max": 200,
+   "A*": 157,
+   "A": 132,
+   "B": 107,
+   "C": 83,
+   "D": 72,
+   "E": 62,
+   "F": 50,
+   "G": 38
+  },
+  {
+   "series": "June 2023 (21, 41, 51)",
+   "max": 200,
+   "A*": 165,
+   "A": 137,
+   "B": 109,
+   "C": 82,
+   "D": 69,
+   "E": 57,
+   "F": 46,
+   "G": 35
+  },
+  {
+   "series": "June 2023 (22, 42, 52)",
+   "max": 200,
+   "A*": 164,
+   "A": 140,
+   "B": 116,
+   "C": 93,
+   "D": 79,
+   "E": 65,
+   "F": 51,
+   "G": 37
+  },
+  {
+   "series": "June 2023 (23, 43, 53)",
+   "max": 200,
+   "A*": 164,
+   "A": 137,
+   "B": 110,
+   "C": 84,
+   "D": 71,
+   "E": 59,
+   "F": 48,
+   "G": 37
   }
  ]
 }

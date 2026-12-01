@@ -1,0 +1,23 @@
+{
+ "topic": "biotechnology-and-genetic-modification",
+ "name": "Biotechnology and genetic modification",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Recombinant DNA",
+   "definition": "DNA made by joining DNA from two different sources, such as a human gene in a bacterial plasmid.",
+   "examiner": "Bacteria are useful because they reproduce quickly and can make complex molecules."
+  },
+  {
+   "term": "Why bacteria are used in biotechnology",
+   "definition": "They reproduce rapidly, can make complex molecules, have plasmids that are easy to transfer, and raise few ethical concerns.",
+   "examiner": "Their genetic code is shared with all other organisms."
+  },
+  {
+   "term": "Biotechnology",
+   "definition": "The use of organisms, especially microorganisms, or their enzymes to make useful products.",
+   "examiner": "Examples: bread, biofuels (ethanol), insulin, penicillin."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "fuels",
+ "name": "Fuels",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Viscosity",
+   "definition": "How thick (resistant to flow) a liquid is; it increases with the size of the molecule.",
+   "examiner": "Larger molecules: higher boiling point, more viscous, less flammable."
+  },
+  {
+   "term": "Fractional distillation of crude oil",
+   "definition": "Crude oil is heated and its vapours rise up a column that is hot at the bottom and cooler at the top; fractions condense at different heights according to their boiling points.",
+   "examiner": "Longer chains: higher boiling point, more viscous, darker, less flammable."
+  },
+  {
+   "term": "Fractions of crude oil",
+   "definition": "Refinery gas, gasoline (petrol), naphtha, kerosene, diesel (gas oil), fuel oil and bitumen.",
+   "examiner": "Know one use of each: kerosene is jet fuel, bitumen makes roads."
+  },
+  {
+   "term": "Fossil fuels",
+   "definition": "Coal, natural gas and petroleum (crude oil). Methane is the main constituent of natural gas.",
+   "examiner": "Burning them releases carbon dioxide."
+  }
+ ]
+}

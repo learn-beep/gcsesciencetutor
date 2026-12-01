@@ -1,0 +1,28 @@
+{
+ "topic": "chemical-digestion",
+ "name": "Chemical digestion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Chemical digestion",
+   "definition": "The breakdown of large insoluble molecules into small soluble molecules by enzymes.",
+   "examiner": "Small soluble molecules can be absorbed into the blood."
+  },
+  {
+   "term": "Amylase",
+   "definition": "An enzyme that breaks down starch to maltose (simpler sugars). Made in the salivary glands and pancreas.",
+   "examiner": "Maltase then breaks maltose down to glucose."
+  },
+  {
+   "term": "Protease",
+   "definition": "An enzyme that breaks down protein to amino acids. Pepsin works in the stomach, trypsin in the small intestine.",
+   "examiner": "Pepsin's optimum pH is acidic."
+  },
+  {
+   "term": "Lipase",
+   "definition": "An enzyme that breaks down fats and oils to fatty acids and glycerol.",
+   "examiner": "Made in the pancreas, works in the small intestine."
+  }
+ ]
+}

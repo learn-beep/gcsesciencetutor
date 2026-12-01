@@ -1,0 +1,28 @@
+{
+ "topic": "the-periodic-table",
+ "name": "The Periodic Table",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Group",
+   "definition": "A vertical column of the Periodic Table. Elements in a group have the same number of outer shell electrons and similar chemical properties.",
+   "examiner": "Group number = number of outer electrons (for Groups I to VII)."
+  },
+  {
+   "term": "Period",
+   "definition": "A horizontal row of the Periodic Table. The period number is the number of occupied electron shells.",
+   "examiner": "Metallic character decreases across a period."
+  },
+  {
+   "term": "Noble gases",
+   "definition": "The elements of Group 0 (Group VIII). They are unreactive, monatomic gases because their atoms have a full outer shell of electrons.",
+   "examiner": "Do not say 'they have eight electrons' for helium: it has two."
+  },
+  {
+   "term": "Metals and non-metals in the Periodic Table",
+   "definition": "Metals are on the left and in the centre; non-metals are on the right.",
+   "examiner": "Elements are arranged in order of proton (atomic) number."
+  }
+ ]
+}

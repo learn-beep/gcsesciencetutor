@@ -1,0 +1,23 @@
+{
+ "topic": "energy-flow",
+ "name": "Energy flow",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Trophic level",
+   "definition": "The position of an organism in a food chain, food web or ecological pyramid.",
+   "examiner": "Producers are the first trophic level."
+  },
+  {
+   "term": "Energy transfer between trophic levels",
+   "definition": "Only about 10% of the energy at one trophic level is transferred to the next. The rest is lost in respiration, in movement, as heat, and in undigested and excreted material.",
+   "examiner": "This is why food chains rarely have more than five trophic levels."
+  },
+  {
+   "term": "Why food chains are short",
+   "definition": "So much energy is lost at each trophic level that there is too little left to support another level.",
+   "examiner": "It is more efficient for humans to eat crop plants than animals fed on them."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "sexually-transmitted-infections",
+ "name": "Sexually transmitted infections",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Sexually transmitted infection (STI)",
+   "definition": "An infection transmitted through sexual contact.",
+   "examiner": "HIV is an STI that can lead to AIDS."
+  },
+  {
+   "term": "HIV",
+   "definition": "Human immunodeficiency virus: a pathogen that causes an STI and may lead to AIDS. It is spread by sexual contact, by blood and from mother to baby.",
+   "examiner": "Spread is controlled by condoms, testing, and not sharing needles."
+  },
+  {
+   "term": "Controlling the spread of STIs",
+   "definition": "Using condoms, limiting the number of sexual partners, testing and treatment, and not sharing needles.",
+   "examiner": "Give methods that match how the infection is transmitted."
+  }
+ ]
+}

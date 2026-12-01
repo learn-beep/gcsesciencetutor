@@ -1,0 +1,38 @@
+{
+ "topic": "the-organism-in-the-environment",
+ "name": "The organism in the environment",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Biotic factor",
+   "definition": "A living factor such as food availability, new predators, new pathogens or competition.",
+   "examiner": "One species out-competing another can reduce its numbers."
+  },
+  {
+   "term": "Biodiversity",
+   "definition": "The variety of all the different species of organisms on Earth, or within an ecosystem.",
+   "examiner": "High biodiversity makes ecosystems more stable."
+  },
+  {
+   "term": "Population",
+   "definition": "A group of organisms of one species, living in the same area, at the same time.",
+   "examiner": "A community is all the populations of different species in an ecosystem."
+  },
+  {
+   "term": "Community",
+   "definition": "All of the populations of different species in an ecosystem.",
+   "examiner": "An ecosystem is the community and its environment interacting together."
+  },
+  {
+   "term": "Ecosystem",
+   "definition": "A unit containing the community of organisms and their environment, interacting together.",
+   "examiner": "A habitat is the place where an organism lives."
+  },
+  {
+   "term": "Quadrat",
+   "definition": "A square frame used to sample the number or distribution of organisms in a habitat.",
+   "examiner": "Place quadrats at random and use many of them to estimate population size."
+  }
+ ]
+}

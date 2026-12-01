@@ -1,0 +1,33 @@
+{
+ "topic": "characteristics-of-living-organisms",
+ "name": "Characteristics of living organisms",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Nutrition",
+   "definition": "Taking in materials for energy, growth and development. Plants need light, carbon dioxide, water and ions; animals need organic compounds, ions and usually water.",
+   "examiner": "One of the characteristics shared by all living organisms."
+  },
+  {
+   "term": "Excretion",
+   "definition": "The removal of the waste products of metabolism and substances in excess of requirements.",
+   "examiner": "Not the same as egestion, which is the removal of undigested food as faeces."
+  },
+  {
+   "term": "Sensitivity",
+   "definition": "The ability to detect and respond to changes in the internal or external environment.",
+   "examiner": "'Respond to their surroundings' means the same thing."
+  },
+  {
+   "term": "Respiration",
+   "definition": "The chemical reactions in cells that break down nutrient molecules and release energy for metabolism.",
+   "examiner": "It is not breathing, and energy is released, never 'made' or 'produced'."
+  },
+  {
+   "term": "Growth",
+   "definition": "A permanent increase in size and dry mass.",
+   "examiner": "Dry mass is used because water content varies."
+  }
+ ]
+}

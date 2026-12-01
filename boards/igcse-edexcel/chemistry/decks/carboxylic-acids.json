@@ -1,0 +1,28 @@
+{
+ "topic": "carboxylic-acids",
+ "name": "Carboxylic acids",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Carboxylic acid",
+   "definition": "Contains the –COOH functional group; methanoic, ethanoic, propanoic, butanoic acid.",
+   "examiner": ""
+  },
+  {
+   "term": "Carboxylic acids",
+   "definition": "A homologous series containing the –COOH functional group, with names ending in -oic acid. They are weak acids.",
+   "examiner": "They react with metals, bases and carbonates like other acids, but more slowly."
+  },
+  {
+   "term": "Ethanoic acid",
+   "definition": "CH₃COOH, the acid in vinegar, made by oxidising ethanol.",
+   "examiner": "Oxidised by acidified potassium manganate(VII), or by bacteria in air (acetobacter)."
+  },
+  {
+   "term": "Reactions of carboxylic acids",
+   "definition": "With metals: salt + hydrogen. With carbonates: salt + water + carbon dioxide. With bases: salt + water.",
+   "examiner": "Salts of ethanoic acid are ethanoates."
+  }
+ ]
+}

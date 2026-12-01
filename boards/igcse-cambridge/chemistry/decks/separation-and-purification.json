@@ -1,0 +1,23 @@
+{
+ "topic": "separation-and-purification",
+ "name": "Separation and purification",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Fractional distillation",
+   "definition": "Separating a mixture of liquids with different boiling points by heating and condensing the fractions at different temperatures.",
+   "examiner": "Simple distillation separates a solvent from a solution."
+  },
+  {
+   "term": "Crystallisation",
+   "definition": "Obtaining a soluble solid from its solution: heat to evaporate some water until crystals start to form, leave to cool, filter and dry the crystals.",
+   "examiner": "Do not heat to dryness."
+  },
+  {
+   "term": "Filtration",
+   "definition": "Separating an insoluble solid from a liquid. The solid left on the paper is the residue; the liquid that passes through is the filtrate.",
+   "examiner": "Used after adding excess insoluble base when making a salt."
+  }
+ ]
+}

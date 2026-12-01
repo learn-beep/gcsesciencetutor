@@ -1,0 +1,23 @@
+{
+ "topic": "adaptive-features",
+ "name": "Adaptive features",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Adaptive feature",
+   "definition": "An inherited feature that helps an organism to survive and reproduce in its environment.",
+   "examiner": "Read the features off the picture and link each one to survival."
+  },
+  {
+   "term": "Xerophyte",
+   "definition": "A plant adapted to live in dry conditions, for example with thick cuticles, sunken stomata, rolled leaves or leaves reduced to spines.",
+   "examiner": "Hydrophytes are adapted to live in water."
+  },
+  {
+   "term": "Hydrophyte",
+   "definition": "A plant adapted to live in water, for example with large air spaces in its leaves and stomata on the upper surface.",
+   "examiner": "Xerophytes are the opposite: adapted to dry places."
+  }
+ ]
+}

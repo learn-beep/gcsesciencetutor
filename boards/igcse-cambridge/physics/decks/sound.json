@@ -1,0 +1,33 @@
+{
+ "topic": "sound",
+ "name": "Sound",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Sound waves",
+   "definition": "Longitudinal waves that travel through solids, liquids and gases; the human range is about 20 Hz to 20 kHz.",
+   "examiner": ""
+  },
+  {
+   "term": "Sound wave",
+   "definition": "A longitudinal wave produced by a vibrating source, needing a medium to travel through.",
+   "examiner": "Sound cannot travel through a vacuum."
+  },
+  {
+   "term": "Pitch and loudness",
+   "definition": "A higher frequency gives a higher pitch; a larger amplitude gives a louder sound.",
+   "examiner": "Human hearing range is about 20 Hz to 20 000 Hz."
+  },
+  {
+   "term": "Echo",
+   "definition": "A reflection of a sound wave.",
+   "examiner": "Speed = total distance ÷ time: the sound travels there and back."
+  },
+  {
+   "term": "Ultrasound",
+   "definition": "Sound with a frequency above 20 kHz. It is used for medical scanning, testing materials and sonar.",
+   "examiner": "Depth = speed × time ÷ 2."
+  }
+ ]
+}

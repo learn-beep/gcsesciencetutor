@@ -15,7 +15,8 @@ Free AQA GCSE science revision site (higher tier) with Sam as the tutor. Static 
 - They share the page and library overrides in `boards/_igcse/overrides/src/` (copied over `src/` for those sections only, before the replacements). The AQA pages are not affected by them.
 - A section is built only when `boards/<section>/<subject>/data/questions.json` exists.
 - Export: `python3 scripts/make_topics_igcse.py --bank "<Question Bank>" --out boards/<section>/<subject>/topics.json`, then `python3 scripts/export.py --bank "<Question Bank>" --topics boards/<section>/<subject>/topics.json --config boards/<section>/<subject>/site.config.json --out boards/<section>/<subject>/data`, then `python3 scripts/webp_all.py "<Question Bank>"`.
-- Not yet written for the IGCSE sections: flashcard decks, calculations/equations pages. Questions, mark schemes and examiner reports there are © Pearson Education Ltd or © Cambridge University Press & Assessment.
+- IGCSE flashcard decks: `python3 scripts/adapt_decks.py` writes `boards/<section>/<subject>/decks/*.json` from the hand-written cards in `scripts/igcse_cards/<subject>.py` (each card names its Edexcel and Cambridge topic code) plus the AQA cards whose term is named in that board's specification text (wrong matches are listed in `DROP`). Edit the cards there, not the JSON. All decks are `checked: false`.
+- IGCSE calculations (`/calculations/`, physics `/equations/`): `boards/_igcse/overrides/src/lib/calcs.ts`. Questions, mark schemes and examiner reports there are © Pearson Education Ltd or © Cambridge University Press & Assessment.
 
 ## Build
 

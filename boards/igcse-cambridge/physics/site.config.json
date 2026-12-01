@@ -106,7 +106,8 @@
    "tierNote": "These are the Extended papers, which give access to grades A* to G. Core candidates sit Papers 1 and 3 instead; those are not on this site.",
    "boundaryTile": "Grade thresholds with a calculator for each paper combination, and the June 2027 exam dates",
    "boundaryIntro": "Cambridge weights the papers before adding them: Paper 2 counts for 30%, Paper 4 for 50% and Paper 5 or 6 for 20%, giving a weighted total out of 200. Each combination of variants has its own thresholds. The calculator applies the weighting for you (Paper 2 mark × 1.5, Paper 4 mark × 1.25).",
-   "longNote": "Cambridge IGCSE science answers are marked point by point: each mark in the mark scheme is one creditworthy point, often with more acceptable points listed than there are marks. Planning questions on Papers 5 and 6 give marks for apparatus, method, measurements, control variables and how the results are processed. Write one clear point per mark and use the syllabus terms."
+   "longNote": "Cambridge IGCSE science answers are marked point by point: each mark in the mark scheme is one creditworthy point, often with more acceptable points listed than there are marks. Planning questions on Papers 5 and 6 give marks for apparatus, method, measurements, control variables and how the results are processed. Write one clear point per mark and use the syllabus terms.",
+   "calcNote": "Cambridge gives no equation sheet: every equation here has to be recalled. Equations marked Supplement are needed by Extended candidates only."
   }
  },
  "overrides": "../../_igcse/overrides",

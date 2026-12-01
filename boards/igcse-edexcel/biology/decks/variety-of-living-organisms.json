@@ -1,0 +1,53 @@
+{
+ "topic": "variety-of-living-organisms",
+ "name": "Variety of living organisms",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Chloroplast",
+   "definition": "Where photosynthesis takes place; contains chlorophyll, which absorbs light.",
+   "examiner": "Root hair cells have no chloroplasts: there is no light underground."
+  },
+  {
+   "term": "Cell wall",
+   "definition": "Made of cellulose in plants and algae; strengthens the cell and supports it.",
+   "examiner": "Do not confuse with the cell membrane, which controls what enters and leaves."
+  },
+  {
+   "term": "Malaria",
+   "definition": "A disease caused by a protist and spread by mosquitoes; recurrent fever.",
+   "examiner": "Prevented by stopping mosquitoes breeding and using mosquito nets."
+  },
+  {
+   "term": "Tobacco mosaic virus",
+   "definition": "A virus that causes a mosaic pattern of discolouration on leaves, reducing photosynthesis and growth.",
+   "examiner": "A plant disease caused by a virus."
+  },
+  {
+   "term": "Prokaryote",
+   "definition": "An organism, such as a bacterium, whose cells have no nucleus: the DNA is a circular chromosome in the cytoplasm, often with plasmids.",
+   "examiner": "Bacteria have a cell wall but no chloroplasts or mitochondria."
+  },
+  {
+   "term": "Fungi",
+   "definition": "Organisms such as moulds and yeast whose cells have walls of chitin and no chloroplasts; they feed by secreting enzymes onto food and absorbing the products (saprotrophic nutrition).",
+   "examiner": "The body of a mould is a mycelium made of thread-like hyphae."
+  },
+  {
+   "term": "Virus",
+   "definition": "A particle, not a cell, made of a protein coat around genetic material (DNA or RNA). It can reproduce only inside living cells.",
+   "examiner": "Viruses are parasitic and are much smaller than bacteria."
+  },
+  {
+   "term": "Protoctist",
+   "definition": "A microscopic, mostly single-celled organism with a nucleus, such as Amoeba (animal-like) or Chlorella (plant-like, with chloroplasts).",
+   "examiner": "Plasmodium, which causes malaria, is a protoctist."
+  },
+  {
+   "term": "Pathogen",
+   "definition": "A disease-causing organism.",
+   "examiner": "Pathogens can be fungi, bacteria, protoctists or viruses."
+  }
+ ]
+}

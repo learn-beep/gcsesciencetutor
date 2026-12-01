@@ -1,0 +1,38 @@
+{
+ "topic": "gas-exchange",
+ "name": "Gas exchange",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Alveoli",
+   "definition": "The air sacs of the lungs, where gas exchange takes place. They have a large surface area, thin walls, a good blood supply and good ventilation.",
+   "examiner": "Each feature keeps diffusion fast."
+  },
+  {
+   "term": "Diaphragm",
+   "definition": "The sheet of muscle below the lungs. It contracts and flattens during breathing in, increasing the volume of the thorax.",
+   "examiner": "Volume up, pressure down, air moves in."
+  },
+  {
+   "term": "Intercostal muscles",
+   "definition": "The muscles between the ribs. The external intercostals contract to move the ribs up and out when breathing in.",
+   "examiner": "Internal intercostals contract during forced breathing out."
+  },
+  {
+   "term": "Cilia",
+   "definition": "Tiny hairs on the cells lining the airways that sweep mucus, with trapped dust and pathogens, away from the lungs.",
+   "examiner": "Goblet cells make the mucus."
+  },
+  {
+   "term": "Stomata and gas exchange",
+   "definition": "Carbon dioxide diffuses into the leaf and oxygen out through the stomata in the light; at night only respiration occurs, so the net exchange reverses.",
+   "examiner": "Hydrogen-carbonate indicator: yellow with more carbon dioxide, purple with less."
+  },
+  {
+   "term": "Hydrogen-carbonate indicator",
+   "definition": "An indicator that is orange-red in normal air, yellow when carbon dioxide rises and purple when it falls.",
+   "examiner": "Used to show the net gas exchange of a leaf in light and dark."
+  }
+ ]
+}

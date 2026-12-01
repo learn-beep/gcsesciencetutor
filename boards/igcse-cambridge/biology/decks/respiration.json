@@ -1,0 +1,18 @@
+{
+ "topic": "respiration",
+ "name": "Respiration",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Uses of energy from respiration",
+   "definition": "Muscle contraction, protein synthesis, cell division, active transport, growth, the passage of nerve impulses and keeping a constant body temperature.",
+   "examiner": "Give uses, not 'for living'."
+  },
+  {
+   "term": "Enzymes in respiration",
+   "definition": "Respiration is a series of chemical reactions controlled by enzymes in cells, so its rate changes with temperature.",
+   "examiner": "Investigated with yeast: the rate of carbon dioxide production rises with temperature up to the optimum."
+  }
+ ]
+}

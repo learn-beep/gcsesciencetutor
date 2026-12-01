@@ -28,7 +28,8 @@ const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-
     <a href="/past-papers/"><Icon name="file" />Past papers</a>
     <a href="/practicals/"><Icon name="checklist" />Practicals</a>
     <a href="/maths-skills/"><Icon name="calculator" />Maths skills</a>
-    <a href="/mock/"><Icon name="timer" />Mock</a>
+    <a href="/flashcards/"><Icon name="layers" />Flashcards</a>
+    <a href={SUB === 'physics' ? '/equations/' : '/calculations/'}><Icon name="calculator" />{SUB === 'physics' ? 'Equations' : 'Calculations'}</a>
     <a href="/specification/"><Icon name="checklist" />Checklist</a>
   </nav>
 
@@ -51,6 +52,8 @@ const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-
     <a class="tile-card" href="/past-papers/"><Icon name="file" /><strong>Past papers</strong><span>Every {IG.code} paper from {years[0]} to {latest}, question by question, with mark schemes and examiners' comments</span></a>
     <a class="tile-card" href="/practice/"><Icon name="target" /><strong>Practice</strong><span>Real questions one at a time, filtered by topic, paper and question type, marked against the mark scheme</span></a>
     <a class="tile-card" href="/practicals/"><Icon name="checklist" /><strong>Practical questions</strong><span>Every question on planning, measurements, results, graphs and evaluation, sorted by skill</span></a>
+    <a class="tile-card" href="/flashcards/"><Icon name="layers" /><strong>Flashcards</strong><span>The key terms for every topic as flip cards with spaced repetition</span></a>
+    <a class="tile-card" href={SUB === 'physics' ? '/equations/' : '/calculations/'}><Icon name="calculator" /><strong>{SUB === 'physics' ? 'Equations' : 'Calculations'}</strong><span>Every {SUB === 'physics' ? 'equation' : 'calculation'} you need, with a worked example and the {IG.onlyLabel} ones marked</span></a>
     <a class="tile-card" href="/maths-skills/"><Icon name="calculator" /><strong>Maths skills</strong><span>Every calculation and graph question, by topic</span></a>
     <a class="tile-card" href="/longer-answers/"><Icon name="layers" /><strong>Longer answers</strong><span>Every four- to six-mark written answer, by topic, with a timed practice tool</span></a>
     <a class="tile-card" href="/mock/"><Icon name="timer" /><strong>Mini-mock builder</strong><span>A timed mock from real questions, shaped like each paper</span></a>

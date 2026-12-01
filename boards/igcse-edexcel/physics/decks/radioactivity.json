@@ -1,0 +1,58 @@
+{
+ "topic": "radioactivity",
+ "name": "Radioactivity",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Irradiation",
+   "definition": "Exposing an object to nuclear radiation; the object does not become radioactive.",
+   "examiner": "Shielding reduces irradiation."
+  },
+  {
+   "term": "Activity",
+   "definition": "The rate at which a source of unstable nuclei decays, measured in becquerels (Bq).",
+   "examiner": "1 Bq = 1 decay per second."
+  },
+  {
+   "term": "Nucleus",
+   "definition": "The small, dense, positively charged centre of an atom, containing protons and neutrons.",
+   "examiner": "Evidence: alpha particle scattering by thin metal foil."
+  },
+  {
+   "term": "Isotopes",
+   "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+   "examiner": "Same proton number, different nucleon number."
+  },
+  {
+   "term": "Proton number and nucleon number",
+   "definition": "The proton number Z is the number of protons in the nucleus; the nucleon number A is the number of protons and neutrons together.",
+   "examiner": "Neutrons = A − Z."
+  },
+  {
+   "term": "Alpha particle",
+   "definition": "A helium nucleus: two protons and two neutrons. Strongly ionising, stopped by paper or a few centimetres of air.",
+   "examiner": "Charge +2."
+  },
+  {
+   "term": "Beta particle",
+   "definition": "A fast electron emitted from the nucleus when a neutron changes into a proton. Stopped by a few millimetres of aluminium.",
+   "examiner": "The proton number goes up by one."
+  },
+  {
+   "term": "Gamma ray",
+   "definition": "A high-frequency electromagnetic wave emitted by a nucleus. Weakly ionising and very penetrating; reduced by thick lead.",
+   "examiner": "No change in proton or nucleon number."
+  },
+  {
+   "term": "Half-life",
+   "definition": "The time taken for half the nuclei of a radioactive isotope in a sample to decay (or for the activity to halve).",
+   "examiner": "After two half-lives a quarter remains."
+  },
+  {
+   "term": "Background radiation",
+   "definition": "Ionising radiation that is always present, from radon gas, rocks and buildings, food and drink, and cosmic rays.",
+   "examiner": "Subtract the background count before using count-rate data."
+  }
+ ]
+}

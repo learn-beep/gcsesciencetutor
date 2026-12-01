@@ -1,0 +1,23 @@
+{
+ "topic": "conservation",
+ "name": "Conservation",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Sustainable resource",
+   "definition": "A resource that is produced as rapidly as it is removed from the environment, so that it does not run out.",
+   "examiner": "Forests and fish stocks can be sustained by quotas, replanting, education and protected areas."
+  },
+  {
+   "term": "Endangered species",
+   "definition": "A species at risk of becoming extinct, for example through climate change, habitat destruction, hunting, pollution or introduced species.",
+   "examiner": "Conserved by monitoring, education, captive breeding and seed banks."
+  },
+  {
+   "term": "Biodiversity",
+   "definition": "The number of different species that live in an area.",
+   "examiner": "Deforestation and monoculture reduce it."
+  }
+ ]
+}

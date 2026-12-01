@@ -1,0 +1,28 @@
+{
+ "topic": "thin-lenses",
+ "name": "Thin lenses",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Real image",
+   "definition": "An image that can be projected on a screen, where rays actually meet.",
+   "examiner": ""
+  },
+  {
+   "term": "Principal focus",
+   "definition": "The point on the principal axis of a converging lens through which rays parallel to the axis pass after refraction.",
+   "examiner": "The focal length is the distance from the lens to the principal focus."
+  },
+  {
+   "term": "Real and virtual images",
+   "definition": "A real image is formed where rays actually meet and can be shown on a screen; a virtual image is where rays only appear to come from.",
+   "examiner": "A magnifying glass gives a virtual, upright, enlarged image."
+  },
+  {
+   "term": "Converging and diverging lenses",
+   "definition": "A converging lens is thicker in the middle and brings parallel rays to a focus; a diverging lens is thinner in the middle and spreads them out.",
+   "examiner": "Long sight is corrected with a converging lens, short sight with a diverging lens."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "work-and-power",
+ "name": "Work and power",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Work done",
+   "definition": "Force × distance moved in the direction of the force: W = F d. It equals the energy transferred.",
+   "examiner": "1 J = 1 N m."
+  },
+  {
+   "term": "Power",
+   "definition": "Work done (or energy transferred) per unit time: P = W ÷ t, in watts.",
+   "examiner": "1 W = 1 J/s."
+  },
+  {
+   "term": "Work done and energy transferred",
+   "definition": "Work done is equal to the energy transferred.",
+   "examiner": "Work done against friction ends up as thermal energy."
+  },
+  {
+   "term": "Unit of power",
+   "definition": "The watt: 1 W = 1 J/s.",
+   "examiner": "1 kW = 1000 W."
+  }
+ ]
+}

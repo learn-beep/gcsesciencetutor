@@ -1,0 +1,43 @@
+{
+ "topic": "diseases-and-immunity",
+ "name": "Diseases and immunity",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Toxin",
+   "definition": "A poison made by bacteria that damages tissues and makes us feel ill.",
+   "examiner": "Salmonella and gonorrhoea are bacterial diseases."
+  },
+  {
+   "term": "Vaccination",
+   "definition": "Injecting a small quantity of dead or inactive pathogen, so white blood cells make antibodies; if the real pathogen enters later, antibodies are made quickly.",
+   "examiner": "Herd immunity: when most of a population is vaccinated, the pathogen cannot spread easily."
+  },
+  {
+   "term": "Pathogen",
+   "definition": "A disease-causing organism.",
+   "examiner": "Pathogens can be fungi, bacteria, protoctists or viruses."
+  },
+  {
+   "term": "Antibody",
+   "definition": "A protein made by lymphocytes that binds to a specific antigen, leading to the destruction of the pathogen or marking it for phagocytes.",
+   "examiner": "Each antibody has a shape complementary to one antigen."
+  },
+  {
+   "term": "Antigen",
+   "definition": "A molecule, on the surface of a pathogen for example, that has a specific shape and triggers an immune response.",
+   "examiner": "Each pathogen has its own antigens."
+  },
+  {
+   "term": "Memory cells",
+   "definition": "Cells made after infection or vaccination that give long-term immunity by producing antibodies quickly if the same antigen enters again.",
+   "examiner": "This is why a second infection is dealt with faster and with more antibodies."
+  },
+  {
+   "term": "Active immunity",
+   "definition": "Defence against a pathogen by antibody production in the body, gained after infection or by vaccination.",
+   "examiner": "Passive immunity is short-term: antibodies come from another individual, for example in breast milk, and no memory cells are made."
+  }
+ ]
+}

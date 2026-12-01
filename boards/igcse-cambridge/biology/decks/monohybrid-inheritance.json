@@ -1,0 +1,48 @@
+{
+ "topic": "monohybrid-inheritance",
+ "name": "Monohybrid inheritance",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Dominant",
+   "definition": "An allele that is always expressed, even if only one copy is present.",
+   "examiner": "Shown with a capital letter."
+  },
+  {
+   "term": "Recessive",
+   "definition": "An allele that is only expressed if two copies are present.",
+   "examiner": "Shown with a lower case letter."
+  },
+  {
+   "term": "Sex chromosomes",
+   "definition": "One of the 23 pairs: females are XX, males are XY.",
+   "examiner": "A Punnett square shows a 50% chance of each sex."
+  },
+  {
+   "term": "Genotype",
+   "definition": "The genetic make-up of an organism, in terms of the alleles present.",
+   "examiner": "Written as letters, for example Bb."
+  },
+  {
+   "term": "Phenotype",
+   "definition": "The observable features of an organism.",
+   "examiner": "Phenotype depends on genotype and the environment."
+  },
+  {
+   "term": "Homozygous",
+   "definition": "Having two identical alleles of a particular gene.",
+   "examiner": "Two identical homozygous individuals that breed together are pure-breeding."
+  },
+  {
+   "term": "Heterozygous",
+   "definition": "Having two different alleles of a particular gene.",
+   "examiner": "A heterozygous individual is not pure-breeding."
+  },
+  {
+   "term": "Codominance",
+   "definition": "When both alleles in a heterozygous organism contribute to the phenotype.",
+   "examiner": "ABO blood groups: Iᴬ and Iᴮ are codominant, both dominant to Iᴼ."
+  }
+ ]
+}

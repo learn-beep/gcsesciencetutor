@@ -1,0 +1,23 @@
+{
+ "topic": "radiation",
+ "name": "Radiation",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Thermal radiation",
+   "definition": "The transfer of thermal energy by infrared waves. It needs no medium, so it can travel through a vacuum.",
+   "examiner": "All objects emit infrared radiation."
+  },
+  {
+   "term": "Good and bad emitters",
+   "definition": "Dull black surfaces are the best emitters and absorbers of infrared radiation; shiny white or silver surfaces are the worst, and are good reflectors.",
+   "examiner": "Surface area and surface temperature also affect the rate of emission."
+  },
+  {
+   "term": "Temperature balance",
+   "definition": "An object stays at a constant temperature when it absorbs energy at the same rate as it emits it.",
+   "examiner": "If it absorbs faster than it emits, its temperature rises."
+  }
+ ]
+}

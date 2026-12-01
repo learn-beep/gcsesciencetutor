@@ -1,0 +1,68 @@
+{
+ "topic": "light-and-sound",
+ "name": "Light and sound",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Reflection",
+   "definition": "Waves bounce off a boundary; angle of incidence equals angle of reflection.",
+   "examiner": ""
+  },
+  {
+   "term": "Sound waves",
+   "definition": "Longitudinal waves that travel through solids, liquids and gases; the human range is about 20 Hz to 20 kHz.",
+   "examiner": ""
+  },
+  {
+   "term": "Law of reflection",
+   "definition": "The angle of incidence equals the angle of reflection, both measured from the normal.",
+   "examiner": "The normal is the line at 90° to the surface."
+  },
+  {
+   "term": "Image in a plane mirror",
+   "definition": "Virtual, upright, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted.",
+   "examiner": "Virtual: the rays only appear to come from it."
+  },
+  {
+   "term": "Normal",
+   "definition": "A line drawn at 90° to a surface at the point where a ray meets it. Angles of incidence, reflection and refraction are measured from it.",
+   "examiner": "Draw it dashed."
+  },
+  {
+   "term": "Refraction",
+   "definition": "The change in direction of a wave when it passes from one medium to another because its speed changes.",
+   "examiner": "Light bends towards the normal when it slows down (air to glass)."
+  },
+  {
+   "term": "Refractive index",
+   "definition": "n = sin i ÷ sin r, for light entering the material from air.",
+   "examiner": "Also n = 1 ÷ sin c."
+  },
+  {
+   "term": "Critical angle",
+   "definition": "The angle of incidence in the denser medium for which the angle of refraction is 90°.",
+   "examiner": "sin c = 1 ÷ n."
+  },
+  {
+   "term": "Total internal reflection",
+   "definition": "When light in the denser medium meets the boundary at an angle greater than the critical angle and is all reflected.",
+   "examiner": "Used in optical fibres."
+  },
+  {
+   "term": "Sound wave",
+   "definition": "A longitudinal wave produced by a vibrating source, needing a medium to travel through.",
+   "examiner": "Sound cannot travel through a vacuum."
+  },
+  {
+   "term": "Pitch and loudness",
+   "definition": "A higher frequency gives a higher pitch; a larger amplitude gives a louder sound.",
+   "examiner": "Human hearing range is about 20 Hz to 20 000 Hz."
+  },
+  {
+   "term": "Echo",
+   "definition": "A reflection of a sound wave.",
+   "examiner": "Speed = total distance ÷ time: the sound travels there and back."
+  }
+ ]
+}

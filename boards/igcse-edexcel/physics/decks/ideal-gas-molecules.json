@@ -1,0 +1,38 @@
+{
+ "topic": "ideal-gas-molecules",
+ "name": "Ideal gas molecules",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Brownian motion",
+   "definition": "The random movement of small visible particles, such as smoke particles, caused by collisions with fast-moving, much lighter, invisible molecules.",
+   "examiner": "It is evidence for the kinetic particle model."
+  },
+  {
+   "term": "Gas pressure",
+   "definition": "The force per unit area caused by gas particles colliding with the walls of the container.",
+   "examiner": "Higher temperature: particles move faster and collide harder and more often."
+  },
+  {
+   "term": "Absolute zero",
+   "definition": "The lowest possible temperature, −273 °C (0 K), at which particles have the least kinetic energy.",
+   "examiner": "Temperature in K = temperature in °C + 273."
+  },
+  {
+   "term": "Boyle's law",
+   "definition": "For a fixed mass of gas at constant temperature, pressure × volume is constant: p₁V₁ = p₂V₂.",
+   "examiner": "Halving the volume doubles the pressure."
+  },
+  {
+   "term": "Kelvin scale",
+   "definition": "The temperature scale that starts at absolute zero. The kelvin temperature of a gas is proportional to the average kinetic energy of its molecules.",
+   "examiner": "T (K) = θ (°C) + 273."
+  },
+  {
+   "term": "Pressure law",
+   "definition": "For a fixed mass of gas at constant volume, pressure ÷ kelvin temperature is constant: p₁ ÷ T₁ = p₂ ÷ T₂.",
+   "examiner": "The temperature must be in kelvin."
+  }
+ ]
+}

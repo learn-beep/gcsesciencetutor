@@ -1,0 +1,23 @@
+{
+ "topic": "aerobic-respiration",
+ "name": "Aerobic respiration",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Aerobic respiration",
+   "definition": "The chemical reactions in cells that use oxygen to break down nutrient molecules to release energy: glucose + oxygen → carbon dioxide + water.",
+   "examiner": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O."
+  },
+  {
+   "term": "Word equation for aerobic respiration",
+   "definition": "glucose + oxygen → carbon dioxide + water.",
+   "examiner": "Energy is released; do not write it as a product in the equation."
+  },
+  {
+   "term": "Balanced equation for aerobic respiration",
+   "definition": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
+   "examiner": "The reverse of the photosynthesis equation."
+  }
+ ]
+}

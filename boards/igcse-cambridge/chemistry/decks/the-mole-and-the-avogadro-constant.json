@@ -1,0 +1,38 @@
+{
+ "topic": "the-mole-and-the-avogadro-constant",
+ "name": "The mole and the Avogadro constant",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Avogadro constant",
+   "definition": "6.02 × 10²³ per mole.",
+   "examiner": ""
+  },
+  {
+   "term": "Mole",
+   "definition": "The unit of amount of substance. One mole contains 6.02 × 10²³ particles (the Avogadro constant).",
+   "examiner": "Amount in moles = mass ÷ molar mass."
+  },
+  {
+   "term": "Molar gas volume",
+   "definition": "The volume of one mole of any gas at room temperature and pressure: 24 dm³ (24 000 cm³).",
+   "examiner": "Moles of gas = volume in dm³ ÷ 24."
+  },
+  {
+   "term": "Limiting reactant",
+   "definition": "The reactant that is used up first and so decides how much product is formed.",
+   "examiner": "The other reactant is in excess."
+  },
+  {
+   "term": "Percentage yield",
+   "definition": "(Actual yield ÷ theoretical yield) × 100.",
+   "examiner": "Yield is below 100% because of incomplete reactions, side reactions and losses on transfer."
+  },
+  {
+   "term": "Concentration",
+   "definition": "The amount of solute in a given volume of solution, in g/dm³ or mol/dm³.",
+   "examiner": "Moles = concentration in mol/dm³ × volume in dm³. Divide cm³ by 1000 first."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "coordination-and-response",
+ "name": "Coordination and response",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Reflex",
+   "definition": "An automatic, rapid response that does not involve the conscious part of the brain.",
+   "examiner": "The reflex arc uses sensory, relay and motor neurones."
+  },
+  {
+   "term": "Synapse",
+   "definition": "A junction between two neurones. An impulse triggers the release of a neurotransmitter, which diffuses across the gap and binds to receptors on the next neurone.",
+   "examiner": "Synapses make sure impulses travel in one direction only."
+  },
+  {
+   "term": "Reflex action",
+   "definition": "A rapid, automatic response to a stimulus that does not involve conscious thought.",
+   "examiner": "Receptor, sensory neurone, relay neurone, motor neurone, effector."
+  },
+  {
+   "term": "Effector",
+   "definition": "A muscle or gland that carries out a response.",
+   "examiner": "Muscles contract; glands secrete."
+  }
+ ]
+}

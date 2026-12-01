@@ -1,0 +1,38 @@
+{
+ "topic": "excretion",
+ "name": "Excretion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Urea",
+   "definition": "A waste substance made in the liver from excess amino acids and removed from the blood by the kidneys.",
+   "examiner": "The breakdown of amino acids is called deamination."
+  },
+  {
+   "term": "Nephron",
+   "definition": "The tiny tubule in the kidney where blood is filtered and useful substances are reabsorbed.",
+   "examiner": "Glomerulus, then tubule, then collecting duct."
+  },
+  {
+   "term": "Ultrafiltration",
+   "definition": "Filtering of blood under high pressure in the glomerulus: water, glucose, urea and ions pass out of the blood; blood cells and large proteins stay in.",
+   "examiner": "The filtrate collects in the Bowman's capsule."
+  },
+  {
+   "term": "Selective reabsorption",
+   "definition": "The reabsorption of all the glucose, some ions and most of the water from the filtrate back into the blood.",
+   "examiner": "Glucose is reabsorbed in the first part of the tubule."
+  },
+  {
+   "term": "ADH",
+   "definition": "A hormone released by the pituitary gland that makes the collecting ducts more permeable to water, so more water is reabsorbed and urine is more concentrated.",
+   "examiner": "More ADH, less urine."
+  },
+  {
+   "term": "Osmoregulation",
+   "definition": "The control of the water content of the blood by the kidneys.",
+   "examiner": "The kidneys carry out both excretion and osmoregulation."
+  }
+ ]
+}

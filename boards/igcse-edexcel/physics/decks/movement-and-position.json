@@ -1,0 +1,38 @@
+{
+ "topic": "movement-and-position",
+ "name": "Movement and position",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Distance",
+   "definition": "How far an object moves; a scalar.",
+   "examiner": "Displacement includes direction."
+  },
+  {
+   "term": "Velocity",
+   "definition": "Speed in a given direction.",
+   "examiner": "An object moving in a circle at constant speed has a changing velocity."
+  },
+  {
+   "term": "Speed",
+   "definition": "Distance travelled per unit time: average speed = total distance ÷ total time.",
+   "examiner": "Velocity is speed in a given direction."
+  },
+  {
+   "term": "Acceleration",
+   "definition": "Change in velocity per unit time: a = Δv ÷ Δt, in m/s².",
+   "examiner": "A negative acceleration is a deceleration."
+  },
+  {
+   "term": "Distance–time graph",
+   "definition": "The gradient gives the speed. A horizontal line means the object is at rest.",
+   "examiner": "A curve getting steeper shows acceleration."
+  },
+  {
+   "term": "Velocity–time graph",
+   "definition": "The gradient gives the acceleration and the area under the graph gives the distance travelled.",
+   "examiner": "A horizontal line means constant velocity, not 'stopped'."
+  }
+ ]
+}

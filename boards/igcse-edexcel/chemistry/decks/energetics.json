@@ -1,0 +1,43 @@
+{
+ "topic": "energetics",
+ "name": "Energetics",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Bond breaking",
+   "definition": "Endothermic: energy must be supplied to break bonds.",
+   "examiner": ""
+  },
+  {
+   "term": "Bond making",
+   "definition": "Exothermic: energy is released when bonds form.",
+   "examiner": ""
+  },
+  {
+   "term": "Exothermic reaction",
+   "definition": "A reaction that transfers thermal energy to the surroundings, so the temperature of the surroundings rises.",
+   "examiner": "ΔH is negative; products are lower than reactants on the energy level diagram."
+  },
+  {
+   "term": "Endothermic reaction",
+   "definition": "A reaction that takes in thermal energy from the surroundings, so the temperature of the surroundings falls.",
+   "examiner": "ΔH is positive."
+  },
+  {
+   "term": "Activation energy (Ea)",
+   "definition": "The minimum energy that colliding particles must have in order to react.",
+   "examiner": "Shown as the rise from the reactants to the peak of a reaction pathway diagram."
+  },
+  {
+   "term": "Enthalpy change (ΔH)",
+   "definition": "The transfer of thermal energy during a reaction.",
+   "examiner": "Bond breaking is endothermic; bond making is exothermic. ΔH = energy in to break bonds − energy out making bonds."
+  },
+  {
+   "term": "Specific heat capacity",
+   "definition": "The energy needed to raise the temperature of 1 g of a substance by 1 °C. For water it is 4.2 J/g/°C.",
+   "examiner": "Q = m c ΔT, where m is the mass of the water heated, not of the fuel."
+  }
+ ]
+}

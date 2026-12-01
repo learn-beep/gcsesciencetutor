@@ -1,0 +1,33 @@
+{
+ "topic": "excretion-in-humans",
+ "name": "Excretion in humans",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Filtration",
+   "definition": "Blood is filtered in the kidney: water, glucose, ions and urea leave the blood.",
+   "examiner": "Large molecules such as proteins stay in the blood."
+  },
+  {
+   "term": "Urea",
+   "definition": "A waste substance made in the liver from excess amino acids and removed from the blood by the kidneys.",
+   "examiner": "The breakdown of amino acids is called deamination."
+  },
+  {
+   "term": "Nephron",
+   "definition": "The tiny tubule in the kidney where blood is filtered and useful substances are reabsorbed.",
+   "examiner": "Glomerulus, then tubule, then collecting duct."
+  },
+  {
+   "term": "Ultrafiltration",
+   "definition": "Filtering of blood under high pressure in the glomerulus: water, glucose, urea and ions pass out of the blood; blood cells and large proteins stay in.",
+   "examiner": "The filtrate collects in the Bowman's capsule."
+  },
+  {
+   "term": "Selective reabsorption",
+   "definition": "The reabsorption of all the glucose, some ions and most of the water from the filtrate back into the blood.",
+   "examiner": "Glucose is reabsorbed in the first part of the tubule."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "topic": "introduction-to-organic-chemistry",
+ "name": "Introduction to organic chemistry",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Homologous series",
+   "definition": "A family of compounds with the same functional group and general formula, similar chemical properties and a trend in physical properties.",
+   "examiner": "Each member differs from the next by CH₂."
+  },
+  {
+   "term": "Functional group",
+   "definition": "An atom or group of atoms that determines the chemical properties of a homologous series.",
+   "examiner": "C=C in alkenes, –OH in alcohols, –COOH in carboxylic acids."
+  },
+  {
+   "term": "Structural isomers",
+   "definition": "Compounds with the same molecular formula but different structural formulae.",
+   "examiner": "Butane and methylpropane are both C₄H₁₀."
+  },
+  {
+   "term": "Hydrocarbon",
+   "definition": "A compound that contains hydrogen and carbon only.",
+   "examiner": "The word 'only' is needed for the mark."
+  },
+  {
+   "term": "Saturated and unsaturated",
+   "definition": "Saturated compounds have only single carbon–carbon bonds; unsaturated compounds have one or more carbon–carbon double (or triple) bonds.",
+   "examiner": "Alkanes are saturated; alkenes are unsaturated."
+  },
+  {
+   "term": "Naming organic compounds",
+   "definition": "The stem gives the number of carbon atoms (meth 1, eth 2, prop 3, but 4) and the ending gives the series: -ane, -ene, -anol, -anoic acid.",
+   "examiner": "Number the position of a double bond or –OH group: but-1-ene, propan-2-ol."
+  },
+  {
+   "term": "Displayed formula",
+   "definition": "A formula that shows every atom and every bond in a molecule.",
+   "examiner": "Draw every C–H bond; do not write CH₃."
+  }
+ ]
+}

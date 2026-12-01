@@ -1,0 +1,48 @@
+{
+ "topic": "electromagnetic-effects",
+ "name": "Electromagnetic effects",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Electric motor",
+   "definition": "A coil carrying a current in a magnetic field experiences forces that make it rotate.",
+   "examiner": ""
+  },
+  {
+   "term": "Loudspeaker",
+   "definition": "Uses the motor effect: a varying current in a coil in a magnetic field makes a cone vibrate, producing sound waves.",
+   "examiner": ""
+  },
+  {
+   "term": "Electromagnetic induction",
+   "definition": "An e.m.f. (voltage) is induced in a conductor when it moves across a magnetic field or when the magnetic field through it changes.",
+   "examiner": "Bigger with a faster movement, a stronger magnet or more turns."
+  },
+  {
+   "term": "Transformer",
+   "definition": "Two coils on a soft iron core. An alternating current in the primary coil produces a changing magnetic field, which induces an alternating voltage in the secondary coil.",
+   "examiner": "Vp ÷ Vs = Np ÷ Ns. It works only with a.c."
+  },
+  {
+   "term": "Step-up transformer",
+   "definition": "A transformer with more turns on the secondary coil, which increases the voltage and decreases the current.",
+   "examiner": "Used before transmission to reduce energy lost as heat in the cables."
+  },
+  {
+   "term": "Motor effect",
+   "definition": "A current-carrying conductor in a magnetic field experiences a force.",
+   "examiner": "Reversing the current or the field reverses the force. Use Fleming's left-hand rule."
+  },
+  {
+   "term": "Fleming's left-hand rule",
+   "definition": "First finger: field. Second finger: current. Thumb: force (motion).",
+   "examiner": "Field is north to south; current is positive to negative."
+  },
+  {
+   "term": "Solenoid",
+   "definition": "A coil of wire. When a current flows its magnetic field is like that of a bar magnet; an iron core makes it stronger.",
+   "examiner": "Strength rises with more current or more turns."
+  }
+ ]
+}

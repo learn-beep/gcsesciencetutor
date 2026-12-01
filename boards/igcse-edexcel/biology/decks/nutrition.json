@@ -1,0 +1,118 @@
+{
+ "topic": "nutrition",
+ "name": "Nutrition",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Photosynthesis",
+   "definition": "The process by which plants make carbohydrates from raw materials using energy from light: carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+   "examiner": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "term": "Chlorophyll",
+   "definition": "The green pigment in chloroplasts that transfers energy from light into energy in chemicals, for the synthesis of carbohydrates.",
+   "examiner": "Magnesium ions are needed to make chlorophyll."
+  },
+  {
+   "term": "Limiting factor",
+   "definition": "Something present in the environment in such short supply that it restricts a life process, such as the rate of photosynthesis.",
+   "examiner": "Light intensity, carbon dioxide concentration and temperature can each limit photosynthesis."
+  },
+  {
+   "term": "Palisade mesophyll",
+   "definition": "The layer of tall cells near the upper surface of a leaf, packed with chloroplasts, where most photosynthesis happens.",
+   "examiner": "Near the top of the leaf to absorb the most light."
+  },
+  {
+   "term": "Stomata",
+   "definition": "Pores in the leaf, mostly in the lower epidermis, through which gases diffuse in and out. Guard cells open and close them.",
+   "examiner": "One stoma, several stomata."
+  },
+  {
+   "term": "Spongy mesophyll",
+   "definition": "The layer of loosely packed cells with air spaces between them, giving a large surface for gas exchange inside the leaf.",
+   "examiner": "Air spaces let carbon dioxide diffuse quickly to the palisade cells."
+  },
+  {
+   "term": "Balanced diet",
+   "definition": "A diet containing carbohydrate, protein, lipid, vitamins, minerals, water and dietary fibre in the correct proportions.",
+   "examiner": "Needs vary with age, sex, activity and pregnancy."
+  },
+  {
+   "term": "Vitamin D",
+   "definition": "A vitamin needed for the absorption of calcium, for strong bones and teeth. Lack of it causes rickets.",
+   "examiner": "Vitamin C deficiency causes scurvy."
+  },
+  {
+   "term": "Iron",
+   "definition": "A mineral ion needed to make haemoglobin in red blood cells. Lack of it causes anaemia.",
+   "examiner": "Calcium is the ion for bones and teeth."
+  },
+  {
+   "term": "Ingestion",
+   "definition": "Taking substances, such as food and drink, into the body through the mouth.",
+   "examiner": "Then digestion, absorption, assimilation, egestion."
+  },
+  {
+   "term": "Egestion",
+   "definition": "The passing out of food that has not been digested or absorbed, as faeces, through the anus.",
+   "examiner": "Not excretion: faeces are not a product of metabolism."
+  },
+  {
+   "term": "Assimilation",
+   "definition": "The uptake and use of nutrients by cells.",
+   "examiner": "For example, amino acids used to build proteins."
+  },
+  {
+   "term": "Physical digestion",
+   "definition": "The breakdown of food into smaller pieces without chemical change to the food molecules, increasing the surface area for enzymes.",
+   "examiner": "Chewing, stomach churning and bile emulsifying fats are all physical."
+  },
+  {
+   "term": "Bile",
+   "definition": "An alkaline liquid made in the liver and stored in the gall bladder. It neutralises stomach acid and emulsifies fats.",
+   "examiner": "Bile contains no enzymes."
+  },
+  {
+   "term": "Emulsification",
+   "definition": "Breaking large drops of fat into small droplets, giving a larger surface area for lipase to work on.",
+   "examiner": "A physical change: the fat molecules are not broken down."
+  },
+  {
+   "term": "Chemical digestion",
+   "definition": "The breakdown of large insoluble molecules into small soluble molecules by enzymes.",
+   "examiner": "Small soluble molecules can be absorbed into the blood."
+  },
+  {
+   "term": "Amylase",
+   "definition": "An enzyme that breaks down starch to maltose (simpler sugars). Made in the salivary glands and pancreas.",
+   "examiner": "Maltase then breaks maltose down to glucose."
+  },
+  {
+   "term": "Protease",
+   "definition": "An enzyme that breaks down protein to amino acids. Pepsin works in the stomach, trypsin in the small intestine.",
+   "examiner": "Pepsin's optimum pH is acidic."
+  },
+  {
+   "term": "Lipase",
+   "definition": "An enzyme that breaks down fats and oils to fatty acids and glycerol.",
+   "examiner": "Made in the pancreas, works in the small intestine."
+  },
+  {
+   "term": "Villi",
+   "definition": "Finger-like projections of the wall of the small intestine that increase the surface area for absorption. Each has a capillary network and a lacteal.",
+   "examiner": "Microvilli on the surface cells increase the area further."
+  },
+  {
+   "term": "Absorption",
+   "definition": "The movement of nutrients from the intestines into the blood.",
+   "examiner": "Most happens in the small intestine (ileum); water is also absorbed in the colon."
+  },
+  {
+   "term": "Lacteal",
+   "definition": "The lymph vessel in the centre of a villus that absorbs fatty acids and glycerol.",
+   "examiner": "Glucose and amino acids go into the capillaries."
+  }
+ ]
+}

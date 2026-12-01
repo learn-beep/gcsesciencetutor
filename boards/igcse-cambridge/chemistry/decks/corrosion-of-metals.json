@@ -1,0 +1,23 @@
+{
+ "topic": "corrosion-of-metals",
+ "name": "Corrosion of metals",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Rusting",
+   "definition": "The corrosion of iron, which needs both oxygen and water. Rust is hydrated iron(III) oxide.",
+   "examiner": "Prevented by barrier methods (paint, grease, plastic) and galvanising."
+  },
+  {
+   "term": "Galvanising",
+   "definition": "Coating iron or steel with zinc, which acts as a barrier and gives sacrificial protection.",
+   "examiner": "Zinc is more reactive, so it oxidises (loses electrons) in preference to iron."
+  },
+  {
+   "term": "Sacrificial protection",
+   "definition": "Protecting iron by attaching a more reactive metal, which corrodes instead of the iron.",
+   "examiner": "Works even if the coating is scratched."
+  }
+ ]
+}

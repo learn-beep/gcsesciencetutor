@@ -1,0 +1,33 @@
+{
+ "topic": "electrical-safety",
+ "name": "Electrical safety",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Live wire",
+   "definition": "Brown; carries the alternating potential difference from the supply (about 230 V).",
+   "examiner": "Touching it can cause a fatal shock, even if the switch is off."
+  },
+  {
+   "term": "Neutral wire",
+   "definition": "Blue; completes the circuit, at or close to 0 V.",
+   "examiner": "Current returns through it."
+  },
+  {
+   "term": "Fuse",
+   "definition": "A thin wire that melts and breaks the circuit if the current is too high, protecting the wiring from overheating.",
+   "examiner": "Choose a fuse rating just above the normal working current."
+  },
+  {
+   "term": "Earth wire",
+   "definition": "A wire that connects the metal case of an appliance to earth, so that if the live wire touches the case a large current flows and the fuse melts.",
+   "examiner": "Double-insulated appliances have a plastic case and need no earth wire."
+  },
+  {
+   "term": "Circuit breaker",
+   "definition": "A switch that opens automatically when the current is too high. It works faster than a fuse and can be reset.",
+   "examiner": "Fuses and switches go in the live wire."
+  }
+ ]
+}

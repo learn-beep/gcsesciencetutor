@@ -1,0 +1,38 @@
+{
+ "topic": "feeding-relationships",
+ "name": "Feeding relationships",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Trophic level",
+   "definition": "The position of an organism in a food chain, food web or ecological pyramid.",
+   "examiner": "Producers are the first trophic level."
+  },
+  {
+   "term": "Energy transfer between trophic levels",
+   "definition": "Only about 10% of the energy at one trophic level is transferred to the next. The rest is lost in respiration, in movement, as heat, and in undigested and excreted material.",
+   "examiner": "This is why food chains rarely have more than five trophic levels."
+  },
+  {
+   "term": "Producer",
+   "definition": "An organism that makes its own organic nutrients, usually using energy from sunlight through photosynthesis.",
+   "examiner": "Always at the start of a food chain."
+  },
+  {
+   "term": "Decomposer",
+   "definition": "An organism that gets its energy from dead or waste organic material.",
+   "examiner": "Bacteria and fungi are decomposers."
+  },
+  {
+   "term": "Pyramid of biomass",
+   "definition": "A diagram showing the mass of living material at each trophic level of a food chain.",
+   "examiner": "Unlike a pyramid of numbers it is almost always pyramid shaped."
+  },
+  {
+   "term": "Why food chains are short",
+   "definition": "So much energy is lost at each trophic level that there is too little left to support another level.",
+   "examiner": "It is more efficient for humans to eat crop plants than animals fed on them."
+  }
+ ]
+}

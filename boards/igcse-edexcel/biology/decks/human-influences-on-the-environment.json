@@ -1,0 +1,38 @@
+{
+ "topic": "human-influences-on-the-environment",
+ "name": "Human influences on the environment",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Pollution",
+   "definition": "Harmful substances released into the land, water or air, such as sewage, fertiliser, toxic chemicals, smoke and acidic gases.",
+   "examiner": "Pollution kills plants and animals, reducing biodiversity."
+  },
+  {
+   "term": "Global warming",
+   "definition": "The rise in average global temperature caused by increasing levels of carbon dioxide and methane.",
+   "examiner": "Effects: loss of habitat, species migration, changes in distribution."
+  },
+  {
+   "term": "Deforestation",
+   "definition": "The clearing of forests. It leads to loss of habitats and biodiversity, soil erosion, leaching and flooding, and more carbon dioxide in the atmosphere.",
+   "examiner": "Fewer trees means less photosynthesis and less transpiration."
+  },
+  {
+   "term": "Eutrophication",
+   "definition": "Excess nitrate or phosphate in water causes rapid growth of algae; the algae die, decomposers respire aerobically and multiply, dissolved oxygen falls and fish die.",
+   "examiner": "Tell it as a sequence, in order."
+  },
+  {
+   "term": "Greenhouse gas",
+   "definition": "A gas, such as carbon dioxide or methane, that absorbs heat radiated from the Earth and so contributes to the enhanced greenhouse effect and climate change.",
+   "examiner": "Methane comes from cattle and rice fields."
+  },
+  {
+   "term": "Reasons for habitat destruction",
+   "definition": "Clearing land for crops, livestock and housing; extracting natural resources; and pollution of fresh water and the sea.",
+   "examiner": "Removing habitats alters food webs and food chains."
+  }
+ ]
+}

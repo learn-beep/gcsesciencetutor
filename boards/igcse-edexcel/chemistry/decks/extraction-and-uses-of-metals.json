@@ -1,0 +1,48 @@
+{
+ "topic": "extraction-and-uses-of-metals",
+ "name": "Extraction and uses of metals",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Steel",
+   "definition": "An alloy of iron with carbon and other elements: high carbon steel is strong but brittle, low carbon is softer and easily shaped, stainless steel resists corrosion.",
+   "examiner": ""
+  },
+  {
+   "term": "Ore",
+   "definition": "A rock that contains enough of a metal or its compounds to make extraction worthwhile.",
+   "examiner": "Hematite is the main ore of iron; bauxite of aluminium."
+  },
+  {
+   "term": "Extraction by carbon",
+   "definition": "Metals less reactive than carbon, such as iron, are extracted by heating their oxides with carbon (reduction).",
+   "examiner": "In the blast furnace carbon monoxide reduces iron(III) oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂."
+  },
+  {
+   "term": "Extraction by electrolysis",
+   "definition": "Metals more reactive than carbon, such as aluminium, are extracted by electrolysis of the molten compound.",
+   "examiner": "Aluminium oxide is dissolved in molten cryolite to lower the working temperature."
+  },
+  {
+   "term": "Alloy",
+   "definition": "A mixture of a metal with other elements. Alloys are harder than the pure metal because the different-sized atoms stop the layers sliding over each other.",
+   "examiner": "Brass is copper and zinc; stainless steel is iron with chromium, nickel and carbon."
+  },
+  {
+   "term": "Stainless steel",
+   "definition": "An alloy of iron with other elements such as chromium, nickel and carbon; hard and resistant to rusting, so used for cutlery.",
+   "examiner": "Mild steel is used for car bodies and machinery."
+  },
+  {
+   "term": "Uses of aluminium",
+   "definition": "Aircraft (low density), overhead electrical cables (low density and good electrical conductivity) and food containers (resistant to corrosion).",
+   "examiner": "Link each use to a property."
+  },
+  {
+   "term": "Uses of copper",
+   "definition": "Electrical wiring, because it is a good conductor of electricity and is ductile.",
+   "examiner": "Also used for water pipes and cooking pans."
+  }
+ ]
+}

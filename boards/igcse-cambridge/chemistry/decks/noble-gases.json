@@ -1,0 +1,23 @@
+{
+ "topic": "noble-gases",
+ "name": "Noble gases",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Noble gases",
+   "definition": "The elements of Group 0 (Group VIII). They are unreactive, monatomic gases because their atoms have a full outer shell of electrons.",
+   "examiner": "Do not say 'they have eight electrons' for helium: it has two."
+  },
+  {
+   "term": "Monatomic",
+   "definition": "Made of single atoms that are not bonded to each other, as in the noble gases.",
+   "examiner": "Their full outer shell is why they are unreactive."
+  },
+  {
+   "term": "Full outer shell",
+   "definition": "The electronic configuration of the noble gases, which makes them unreactive.",
+   "examiner": "Atoms of other elements gain, lose or share electrons to reach a noble gas configuration."
+  }
+ ]
+}

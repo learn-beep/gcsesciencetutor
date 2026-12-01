@@ -1,0 +1,38 @@
+{
+ "topic": "electromagnetic-induction",
+ "name": "Electromagnetic induction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Step-down transformer",
+   "definition": "Decreases the p.d. to a safer level for homes.",
+   "examiner": "VₚIₚ = VₛIₛ for a 100% efficient transformer."
+  },
+  {
+   "term": "Electromagnetic induction",
+   "definition": "An e.m.f. (voltage) is induced in a conductor when it moves across a magnetic field or when the magnetic field through it changes.",
+   "examiner": "Bigger with a faster movement, a stronger magnet or more turns."
+  },
+  {
+   "term": "Transformer",
+   "definition": "Two coils on a soft iron core. An alternating current in the primary coil produces a changing magnetic field, which induces an alternating voltage in the secondary coil.",
+   "examiner": "Vp ÷ Vs = Np ÷ Ns. It works only with a.c."
+  },
+  {
+   "term": "Step-up transformer",
+   "definition": "A transformer with more turns on the secondary coil, which increases the voltage and decreases the current.",
+   "examiner": "Used before transmission to reduce energy lost as heat in the cables."
+  },
+  {
+   "term": "Generator",
+   "definition": "A coil rotating in a magnetic field (or a magnet rotating in a coil), in which a voltage is induced.",
+   "examiner": "A faster rotation gives a larger voltage and a higher frequency."
+  },
+  {
+   "term": "Transformer power",
+   "definition": "For a 100% efficient transformer, input power = output power: Vp Ip = Vs Is.",
+   "examiner": "Stepping the voltage up steps the current down."
+  }
+ ]
+}

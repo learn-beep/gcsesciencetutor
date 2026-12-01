@@ -1,0 +1,23 @@
+{
+ "topic": "momentum",
+ "name": "Momentum",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Momentum",
+   "definition": "Mass × velocity: p = m v, in kg m/s.",
+   "examiner": "Momentum is a vector, so direction matters."
+  },
+  {
+   "term": "Impulse",
+   "definition": "Force × time for which the force acts, which equals the change in momentum: F Δt = Δ(m v).",
+   "examiner": "Resultant force = change in momentum per unit time."
+  },
+  {
+   "term": "Conservation of momentum",
+   "definition": "In a collision or explosion the total momentum before equals the total momentum after, provided no external force acts.",
+   "examiner": "Take one direction as positive."
+  }
+ ]
+}

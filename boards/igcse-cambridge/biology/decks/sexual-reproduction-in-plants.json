@@ -1,0 +1,23 @@
+{
+ "topic": "sexual-reproduction-in-plants",
+ "name": "Sexual reproduction in plants",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Pollination",
+   "definition": "The transfer of pollen grains from an anther to a stigma.",
+   "examiner": "Self-pollination is within the same flower or plant; cross-pollination is to a different plant of the same species."
+  },
+  {
+   "term": "Germination",
+   "definition": "The start of growth of a seed, which needs water, oxygen and a suitable temperature.",
+   "examiner": "Light is not needed for germination."
+  },
+  {
+   "term": "Anther and stigma",
+   "definition": "The anther makes pollen grains; the stigma is the part of the carpel that receives pollen.",
+   "examiner": "Wind-pollinated flowers have anthers and feathery stigmas hanging outside the flower."
+  }
+ ]
+}

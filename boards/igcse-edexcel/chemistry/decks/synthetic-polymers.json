@@ -1,0 +1,33 @@
+{
+ "topic": "synthetic-polymers",
+ "name": "Synthetic polymers",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Polymer",
+   "definition": "A very large molecule of atoms linked by strong covalent bonds; intermolecular forces are fairly strong, so polymers are solids at room temperature.",
+   "examiner": "Poly(ethene) is made from ethene."
+  },
+  {
+   "term": "Addition polymerisation",
+   "definition": "Many alkene monomers join to form a long-chain polymer, with no other product.",
+   "examiner": "To draw the repeat unit: change C=C to C–C and add bonds through the brackets."
+  },
+  {
+   "term": "Condensation polymerisation",
+   "definition": "Monomers join to form a polymer and a small molecule, such as water, is also released.",
+   "examiner": "Polyesters and polyamides (nylon) are condensation polymers."
+  },
+  {
+   "term": "Monomer",
+   "definition": "A small molecule that can join with many others to form a polymer.",
+   "examiner": "Ethene is the monomer of poly(ethene)."
+  },
+  {
+   "term": "Problems of plastics",
+   "definition": "Addition polymers are inert and do not biodegrade: they fill landfill sites, build up in the oceans and give toxic gases when burned.",
+   "examiner": "Recycling reduces the problem."
+  }
+ ]
+}

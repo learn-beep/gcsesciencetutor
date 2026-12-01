@@ -1,0 +1,23 @@
+{
+ "topic": "arrangement-of-elements",
+ "name": "Arrangement of elements",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Group",
+   "definition": "A vertical column of the Periodic Table. Elements in a group have the same number of outer shell electrons and similar chemical properties.",
+   "examiner": "Group number = number of outer electrons (for Groups I to VII)."
+  },
+  {
+   "term": "Period",
+   "definition": "A horizontal row of the Periodic Table. The period number is the number of occupied electron shells.",
+   "examiner": "Metallic character decreases across a period."
+  },
+  {
+   "term": "Metals and non-metals in the Periodic Table",
+   "definition": "Metals are on the left and in the centre; non-metals are on the right.",
+   "examiner": "Elements are arranged in order of proton (atomic) number."
+  }
+ ]
+}

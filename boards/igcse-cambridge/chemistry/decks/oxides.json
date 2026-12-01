@@ -1,0 +1,23 @@
+{
+ "topic": "oxides",
+ "name": "Oxides",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Acidic oxide",
+   "definition": "An oxide of a non-metal, such as SO₂ or CO₂, which reacts with bases.",
+   "examiner": "Basic oxides are oxides of metals, such as CuO and CaO."
+  },
+  {
+   "term": "Amphoteric oxide",
+   "definition": "An oxide that reacts with both acids and bases to produce a salt and water: Al₂O₃ and ZnO.",
+   "examiner": "Only these two examples are needed."
+  },
+  {
+   "term": "Basic oxide",
+   "definition": "An oxide of a metal, such as CuO or CaO, which reacts with acids to make a salt and water.",
+   "examiner": "Non-metal oxides are acidic."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "states-of-matter",
+ "name": "States of matter",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "States of matter",
+   "definition": "Solid, liquid and gas; the particle model shows particles as small solid spheres.",
+   "examiner": "Limitations: particles are not solid spheres and there are no forces shown."
+  },
+  {
+   "term": "Solid",
+   "definition": "Particles are close together in a regular arrangement and vibrate about fixed positions.",
+   "examiner": "Describe arrangement, separation and motion: three ideas."
+  },
+  {
+   "term": "Liquid",
+   "definition": "Particles are close together but randomly arranged and move around each other.",
+   "examiner": "Liquids flow because the particles can move past each other."
+  },
+  {
+   "term": "Gas",
+   "definition": "Particles are far apart, randomly arranged and move quickly in all directions.",
+   "examiner": "Gas pressure is caused by particles colliding with the walls of the container."
+  },
+  {
+   "term": "Sublimation",
+   "definition": "The change of state directly from solid to gas.",
+   "examiner": "The reverse change, gas to solid, is deposition."
+  },
+  {
+   "term": "Diffusion",
+   "definition": "The spreading out of particles from a region of higher concentration to a region of lower concentration by their random movement.",
+   "examiner": "Gases with a lower relative molecular mass diffuse faster: ammonia moves further than hydrogen chloride."
+  },
+  {
+   "term": "Saturated solution",
+   "definition": "A solution that contains the maximum amount of solute that will dissolve at that temperature.",
+   "examiner": "Solubility is measured in g of solute per 100 g of solvent."
+  },
+  {
+   "term": "Solute and solvent",
+   "definition": "The solute is the substance that dissolves; the solvent is the liquid it dissolves in; together they form a solution.",
+   "examiner": "Solubility of most solids increases with temperature."
+  }
+ ]
+}

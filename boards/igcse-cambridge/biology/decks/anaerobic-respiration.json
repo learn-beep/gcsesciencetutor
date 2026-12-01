@@ -1,0 +1,33 @@
+{
+ "topic": "anaerobic-respiration",
+ "name": "Anaerobic respiration",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Anaerobic respiration in muscles",
+   "definition": "glucose → lactic acid, when there is not enough oxygen; releases much less energy than aerobic respiration.",
+   "examiner": "The glucose is only partly oxidised."
+  },
+  {
+   "term": "Anaerobic respiration in yeast",
+   "definition": "glucose → ethanol + carbon dioxide; called fermentation.",
+   "examiner": "Used to make bread and alcoholic drinks."
+  },
+  {
+   "term": "Anaerobic respiration",
+   "definition": "The chemical reactions in cells that break down nutrient molecules to release energy without using oxygen. It releases much less energy per glucose molecule.",
+   "examiner": "In muscles: glucose → lactic acid. In yeast: glucose → alcohol (ethanol) + carbon dioxide."
+  },
+  {
+   "term": "Oxygen debt",
+   "definition": "The extra oxygen needed after vigorous exercise to break down the lactic acid that built up in the muscles.",
+   "examiner": "It is why breathing and heart rate stay high after exercise."
+  },
+  {
+   "term": "Lactic acid",
+   "definition": "The product of anaerobic respiration in muscle cells. It builds up during vigorous exercise.",
+   "examiner": "It is carried in the blood to the liver, where it is broken down using oxygen."
+  }
+ ]
+}

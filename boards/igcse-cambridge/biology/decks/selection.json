@@ -1,0 +1,23 @@
+{
+ "topic": "selection",
+ "name": "Selection",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Antibiotic-resistant bacteria",
+   "definition": "Bacteria with a mutation that survives antibiotic treatment, so resistant bacteria reproduce and spread, as with MRSA.",
+   "examiner": "To reduce it: don't prescribe for viral infections, complete the course, restrict use in farming."
+  },
+  {
+   "term": "Natural selection",
+   "definition": "The process in which individuals with features better adapted to the environment are more likely to survive and reproduce, passing on their alleles to the next generation.",
+   "examiner": "Variation, competition (struggle for survival), survival of the best adapted, reproduction, alleles passed on."
+  },
+  {
+   "term": "Selective breeding",
+   "definition": "Humans choosing individuals with desirable features, crossing them, selecting the best offspring and repeating over many generations.",
+   "examiner": "Also called artificial selection."
+  }
+ ]
+}

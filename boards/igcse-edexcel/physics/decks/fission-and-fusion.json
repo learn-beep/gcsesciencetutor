@@ -1,0 +1,33 @@
+{
+ "topic": "fission-and-fusion",
+ "name": "Fission and fusion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Chain reaction",
+   "definition": "The neutrons released go on to cause further fissions.",
+   "examiner": ""
+  },
+  {
+   "term": "Radioactive decay",
+   "definition": "An unstable nucleus gives out radiation to become more stable; it is random.",
+   "examiner": "You cannot predict which nucleus decays next."
+  },
+  {
+   "term": "Nuclear fission",
+   "definition": "The splitting of a large nucleus, such as uranium-235, into two smaller nuclei with the release of energy and neutrons.",
+   "examiner": "The neutrons can cause further fissions: a chain reaction."
+  },
+  {
+   "term": "Nuclear fusion",
+   "definition": "The joining of two small nuclei to form a larger nucleus, with the release of energy. It is the energy source of stars.",
+   "examiner": "It needs very high temperature and pressure because nuclei repel each other."
+  },
+  {
+   "term": "Control rods and moderator",
+   "definition": "In a nuclear reactor the control rods absorb neutrons to control the rate of fission; the moderator slows neutrons down so they are more likely to cause fission.",
+   "examiner": "Shielding absorbs the radiation."
+  }
+ ]
+}

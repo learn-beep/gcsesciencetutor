@@ -1,0 +1,23 @@
+{
+ "topic": "experimental-design",
+ "name": "Experimental design",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Solvent, solute, solution",
+   "definition": "A solvent dissolves a solute; a solution is a mixture of one or more solutes dissolved in a solvent.",
+   "examiner": "A saturated solution holds the maximum concentration of solute at that temperature."
+  },
+  {
+   "term": "Residue and filtrate",
+   "definition": "The residue is the substance left after evaporation, distillation or filtration; the filtrate is the liquid that passes through a filter.",
+   "examiner": "Learn both definitions as written."
+  },
+  {
+   "term": "Measuring volume",
+   "definition": "A burette or volumetric pipette measures volumes of liquid accurately; a measuring cylinder is less accurate; a gas syringe measures gas volumes.",
+   "examiner": "Choose the apparatus that matches the precision needed."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "topic": "the-characteristic-properties-of-acids-and-bases",
+ "name": "The characteristic properties of acids and bases",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Strong acid",
+   "definition": "An acid that is completely ionised in aqueous solution, such as hydrochloric, nitric or sulfuric acid.",
+   "examiner": ""
+  },
+  {
+   "term": "Weak acid",
+   "definition": "An acid only partially ionised in aqueous solution, such as ethanoic, citric or carbonic acid.",
+   "examiner": ""
+  },
+  {
+   "term": "Acid",
+   "definition": "A substance that is a source of hydrogen ions, H⁺, in aqueous solution; a proton donor.",
+   "examiner": "Acids have a pH below 7."
+  },
+  {
+   "term": "Alkali",
+   "definition": "A soluble base; a source of hydroxide ions, OH⁻, in aqueous solution.",
+   "examiner": "Alkalis have a pH above 7."
+  },
+  {
+   "term": "Base",
+   "definition": "A substance that neutralises an acid by accepting protons (H⁺ ions): metal oxides, metal hydroxides and ammonia.",
+   "examiner": "A base that dissolves in water is an alkali."
+  },
+  {
+   "term": "Neutralisation",
+   "definition": "The reaction between an acid and a base. In solution: H⁺(aq) + OH⁻(aq) → H₂O(l).",
+   "examiner": "Acid + alkali → salt + water."
+  },
+  {
+   "term": "Strong and weak acids",
+   "definition": "A strong acid is completely dissociated into ions in aqueous solution; a weak acid is only partially dissociated.",
+   "examiner": "Hydrochloric acid is strong; ethanoic acid is weak."
+  }
+ ]
+}

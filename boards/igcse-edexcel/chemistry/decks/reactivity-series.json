@@ -1,0 +1,58 @@
+{
+ "topic": "reactivity-series",
+ "name": "Reactivity series",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Oxidation",
+   "definition": "Gain of oxygen, or loss of electrons.",
+   "examiner": "OIL RIG: oxidation is loss, reduction is gain, of electrons."
+  },
+  {
+   "term": "Reduction",
+   "definition": "Loss of oxygen, or gain of electrons.",
+   "examiner": "A redox reaction involves both oxidation and reduction."
+  },
+  {
+   "term": "Oxidising agent",
+   "definition": "A substance that oxidises another substance and is itself reduced.",
+   "examiner": "A reducing agent reduces another substance and is itself oxidised."
+  },
+  {
+   "term": "Redox",
+   "definition": "A reaction in which oxidation and reduction happen at the same time.",
+   "examiner": "Displacement reactions are redox reactions."
+  },
+  {
+   "term": "Reactivity series",
+   "definition": "A list of metals in order of their reactivity: potassium, sodium, calcium, magnesium, aluminium, (carbon), zinc, iron, (hydrogen), copper, silver, gold.",
+   "examiner": "Based on reactions with water, dilute acid and displacement."
+  },
+  {
+   "term": "Displacement reaction",
+   "definition": "A reaction in which a more reactive metal takes the place of a less reactive metal in a compound or solution of its ions.",
+   "examiner": "Magnesium + copper(II) sulfate → magnesium sulfate + copper."
+  },
+  {
+   "term": "Rusting",
+   "definition": "The corrosion of iron, which needs both oxygen and water. Rust is hydrated iron(III) oxide.",
+   "examiner": "Prevented by barrier methods (paint, grease, plastic) and galvanising."
+  },
+  {
+   "term": "Galvanising",
+   "definition": "Coating iron or steel with zinc, which acts as a barrier and gives sacrificial protection.",
+   "examiner": "Zinc is more reactive, so it oxidises (loses electrons) in preference to iron."
+  },
+  {
+   "term": "Sacrificial protection",
+   "definition": "Protecting iron by attaching a more reactive metal, which corrodes instead of the iron.",
+   "examiner": "Works even if the coating is scratched."
+  },
+  {
+   "term": "Metal + water or steam",
+   "definition": "Potassium, sodium and calcium react with cold water to give the hydroxide and hydrogen; magnesium reacts with steam to give the oxide and hydrogen.",
+   "examiner": "Copper, silver and gold do not react."
+  }
+ ]
+}

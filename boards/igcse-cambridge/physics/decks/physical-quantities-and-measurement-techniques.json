@@ -1,0 +1,28 @@
+{
+ "topic": "physical-quantities-and-measurement-techniques",
+ "name": "Physical quantities and measurement techniques",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Scalar",
+   "definition": "A quantity that has magnitude (size) only, such as distance, speed, time, mass, energy and temperature.",
+   "examiner": "A vector has both magnitude and direction."
+  },
+  {
+   "term": "Vector",
+   "definition": "A quantity that has both magnitude and direction, such as force, weight, velocity, acceleration and momentum.",
+   "examiner": "Draw vectors as arrows: length for size, direction for direction."
+  },
+  {
+   "term": "Measuring a short time interval",
+   "definition": "Time many oscillations (for example 10 swings of a pendulum) and divide by the number, to reduce the effect of reaction time.",
+   "examiner": "The same idea works for small distances: measure many and divide."
+  },
+  {
+   "term": "Resultant of two vectors at right angles",
+   "definition": "Found by calculation (Pythagoras) or by a scale drawing.",
+   "examiner": "Use a sharp pencil and a sensible scale, and state the scale."
+  }
+ ]
+}

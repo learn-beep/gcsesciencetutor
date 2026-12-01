@@ -1,0 +1,23 @@
+{
+ "topic": "mitosis",
+ "name": "Mitosis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Mitosis",
+   "definition": "Nuclear division giving rise to genetically identical cells. It is used in growth, repair of damaged tissues, replacement of cells and asexual reproduction.",
+   "examiner": "The chromosomes are copied exactly before mitosis."
+  },
+  {
+   "term": "Stem cell",
+   "definition": "An unspecialised cell that divides by mitosis to produce daughter cells that can become specialised for specific functions.",
+   "examiner": "Embryonic stem cells can become any type of cell; adult stem cells only a limited range."
+  },
+  {
+   "term": "Chromosome number in mitosis",
+   "definition": "The daughter cells have the same number of chromosomes as the parent cell, because the chromosomes are copied before division.",
+   "examiner": "In humans, 46."
+  }
+ ]
+}

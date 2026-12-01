@@ -1,0 +1,38 @@
+{
+ "topic": "movement-of-substances-into-and-out-of-cells",
+ "name": "Movement of substances into and out of cells",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Osmosis",
+   "definition": "The diffusion of water from a dilute solution to a concentrated solution through a partially permeable membrane.",
+   "examiner": "Talk about water moving, not the solute."
+  },
+  {
+   "term": "Diffusion",
+   "definition": "The net movement of particles from a region of their higher concentration to a region of their lower concentration, down a concentration gradient, as a result of their random movement.",
+   "examiner": "'Net' and 'down a concentration gradient' are the marking points."
+  },
+  {
+   "term": "Concentration gradient",
+   "definition": "The difference in concentration of a substance between two regions.",
+   "examiner": "The steeper the gradient, the faster the rate of diffusion."
+  },
+  {
+   "term": "Surface area to volume ratio",
+   "definition": "The surface area of an object divided by its volume. Small objects have a large ratio, so substances diffuse in and out quickly.",
+   "examiner": "Large organisms need exchange surfaces and transport systems because their ratio is small."
+  },
+  {
+   "term": "Active transport",
+   "definition": "The movement of particles through a cell membrane from a region of lower concentration to a region of higher concentration, against a concentration gradient, using energy from respiration.",
+   "examiner": "Root hair cells take up mineral ions this way."
+  },
+  {
+   "term": "Protein carrier",
+   "definition": "A protein in the cell membrane that moves molecules or ions across the membrane during active transport.",
+   "examiner": "Carriers need energy released by respiration."
+  }
+ ]
+}

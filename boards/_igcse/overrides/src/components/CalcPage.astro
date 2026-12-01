@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { allQuestions } from '../lib/data';
+import { CALCS } from '../lib/calcs';
+import { S, IG, SUB } from '../lib/subject';
+const blocks = CALCS[`${IG.board}-${SUB}`] || [];
+const phys = SUB === 'physics';
+const n = blocks.reduce((k, b) => k + b.rows.length, 0);
+const calcQ = allQuestions.filter((q) => q.format === 'Calculation').length;
+const tag = (f = '') => f.split(' ').filter(Boolean).map((x) => ({ given: 'Given in the exam', only: IG.onlyLabel, S: 'Supplement' }[x] || x));
+const title = phys ? `${IG.short} equations: every equation you need, with examples` : `${IG.short} calculations: every equation and method you need`;
+---
+<Base title={title} description={`Every ${phys ? 'equation' : 'calculation'} in ${IG.full}, with how to set it out and a short example, and the ${IG.onlyLabel} ones marked.`} context="calculations" leadLine="Losing marks on the calculations? A tutor can show you how to set them out so the method marks are safe.">
+  <h1>{S} {phys ? 'equations' : 'calculations'}</h1>
+  <p>{n} {phys ? 'equations' : 'calculations and methods'} for {IG.full}, each with a short example. {IG.calcNote}</p>
+  <p><a class="btn" href="/questions/type/calculations/">All {calcQ} calculation questions with mark schemes</a> <a class="btn" href="/maths-skills/">Calculation questions by topic</a></p>
+  {blocks.map((b) => <>
+    <h2>{b.title}</h2>
+    <div class="table-wrap"><table><thead><tr><th>Calculation</th><th>Equation or method</th><th>Example or note</th><th></th></tr></thead>
+    <tbody>{b.rows.map((r) => <tr><td>{r[0]}</td><td><strong>{r[1]}</strong></td><td>{r[2]}</td><td>{tag(r[3]).map((t) => <span class="pill pill-hard">{t}</span>)}</td></tr>)}</tbody></table></div>
+  </>)}
+  <h2>Setting out a calculation</h2>
+  <ul>
+    <li>Write the equation, then substitute the numbers, then give the answer with its unit. The mark schemes give marks for a correct method even when the final answer is wrong.</li>
+    <li>Convert units before you substitute: minutes to seconds, cm³ to dm³, g to kg, °C to K where the equation needs it.</li>
+    <li>Round only at the end, to the number of significant figures the question asks for (or the same as the data).</li>
+  </ul>
+  <p class="muted">Written by the site from the {IG.docName} and the mark schemes; being checked by our tutor. If something looks wrong, please <a href="/report/">tell us</a>.</p>
+</Base>

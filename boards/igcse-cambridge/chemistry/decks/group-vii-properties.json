@@ -1,0 +1,28 @@
+{
+ "topic": "group-vii-properties",
+ "name": "Group VII properties",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Displacement",
+   "definition": "A more reactive halogen displaces a less reactive one from a solution of its salt.",
+   "examiner": "Chlorine displaces bromine and iodine."
+  },
+  {
+   "term": "Halogens",
+   "definition": "The Group 7 (Group VII) elements: non-metals made of diatomic molecules. Chlorine is a green gas, bromine a red-brown liquid and iodine a grey solid.",
+   "examiner": "Reactivity decreases down the group; density and melting point increase."
+  },
+  {
+   "term": "Halogen displacement",
+   "definition": "A more reactive halogen displaces a less reactive halogen from a solution of its halide.",
+   "examiner": "Chlorine + potassium bromide → potassium chloride + bromine (solution turns orange)."
+  },
+  {
+   "term": "Halide ion",
+   "definition": "The negative ion formed when a halogen atom gains one electron: Cl⁻, Br⁻, I⁻.",
+   "examiner": "Halogens form 1− ions because they have seven outer electrons."
+  }
+ ]
+}

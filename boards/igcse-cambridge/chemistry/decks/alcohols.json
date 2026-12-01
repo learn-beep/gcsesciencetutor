@@ -1,0 +1,23 @@
+{
+ "topic": "alcohols",
+ "name": "Alcohols",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Fermentation",
+   "definition": "Making ethanol from aqueous glucose using yeast at about 25–35 °C in the absence of oxygen.",
+   "examiner": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Above about 40 °C the enzymes in yeast are denatured."
+  },
+  {
+   "term": "Hydration of ethene",
+   "definition": "Making ethanol by reacting ethene with steam at 300 °C and 60–70 atm (6000 kPa) with a phosphoric acid catalyst.",
+   "examiner": "Fast and continuous with a pure product, but uses a non-renewable raw material."
+  },
+  {
+   "term": "Alcohols",
+   "definition": "A homologous series containing the –OH functional group, with names ending in -ol.",
+   "examiner": "Ethanol is used as a solvent and as a fuel."
+  }
+ ]
+}

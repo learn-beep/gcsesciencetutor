@@ -1,0 +1,23 @@
+{
+ "topic": "properties-of-metals",
+ "name": "Properties of metals",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Malleable",
+   "definition": "Able to be hammered into shape. Metals are malleable because the layers of positive ions can slide over each other.",
+   "examiner": "Ductile means it can be drawn into a wire."
+  },
+  {
+   "term": "Properties of metals",
+   "definition": "Good conductors of heat and electricity, malleable and ductile, with high melting and boiling points.",
+   "examiner": "Most non-metals are poor conductors and brittle when solid."
+  },
+  {
+   "term": "Metal + dilute acid",
+   "definition": "Metal + acid → salt + hydrogen, for metals above hydrogen in the reactivity series.",
+   "examiner": "Copper does not react with dilute hydrochloric acid."
+  }
+ ]
+}

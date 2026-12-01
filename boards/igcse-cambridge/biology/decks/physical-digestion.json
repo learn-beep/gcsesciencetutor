@@ -1,0 +1,23 @@
+{
+ "topic": "physical-digestion",
+ "name": "Physical digestion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Physical digestion",
+   "definition": "The breakdown of food into smaller pieces without chemical change to the food molecules, increasing the surface area for enzymes.",
+   "examiner": "Chewing, stomach churning and bile emulsifying fats are all physical."
+  },
+  {
+   "term": "Bile",
+   "definition": "An alkaline liquid made in the liver and stored in the gall bladder. It neutralises stomach acid and emulsifies fats.",
+   "examiner": "Bile contains no enzymes."
+  },
+  {
+   "term": "Emulsification",
+   "definition": "Breaking large drops of fat into small droplets, giving a larger surface area for lipase to work on.",
+   "examiner": "A physical change: the fat molecules are not broken down."
+  }
+ ]
+}

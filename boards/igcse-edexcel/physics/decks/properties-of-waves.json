@@ -1,0 +1,48 @@
+{
+ "topic": "properties-of-waves",
+ "name": "Properties of waves",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Electromagnetic waves",
+   "definition": "Transverse waves that transfer energy from source to absorber and all travel at the same speed in a vacuum.",
+   "examiner": "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma, in order of decreasing wavelength."
+  },
+  {
+   "term": "Amplitude",
+   "definition": "The maximum displacement of a point on a wave from its undisturbed position.",
+   "examiner": "Measured from the middle, not peak to trough."
+  },
+  {
+   "term": "Wave speed",
+   "definition": "The speed at which energy is transferred through the medium: v = f λ.",
+   "examiner": ""
+  },
+  {
+   "term": "Transverse wave",
+   "definition": "A wave in which the vibrations are at right angles to the direction of travel, such as light and other electromagnetic waves, and water waves.",
+   "examiner": "Sound is longitudinal."
+  },
+  {
+   "term": "Longitudinal wave",
+   "definition": "A wave in which the vibrations are parallel to the direction of travel, such as sound.",
+   "examiner": "It has compressions and rarefactions."
+  },
+  {
+   "term": "Frequency",
+   "definition": "The number of waves passing a point per second (or made per second), in hertz.",
+   "examiner": "Frequency = 1 ÷ period."
+  },
+  {
+   "term": "Wavelength",
+   "definition": "The distance between a point on one wave and the same point on the next, for example crest to crest.",
+   "examiner": "v = f λ."
+  },
+  {
+   "term": "Diffraction",
+   "definition": "The spreading of a wave as it passes through a gap or round an edge.",
+   "examiner": "Most spreading when the gap is about the same size as the wavelength."
+  }
+ ]
+}

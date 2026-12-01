@@ -1,0 +1,23 @@
+{
+ "topic": "drugs",
+ "name": "Drugs",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Antibiotic",
+   "definition": "A medicine, such as penicillin, that kills bacteria inside the body.",
+   "examiner": "Antibiotics cannot kill viruses, because viruses live inside cells."
+  },
+  {
+   "term": "Drug",
+   "definition": "Any substance taken into the body that modifies or affects chemical reactions in the body.",
+   "examiner": "Antibiotics are drugs that kill bacteria; they do not affect viruses."
+  },
+  {
+   "term": "Antibiotic resistance",
+   "definition": "When bacteria are no longer killed by an antibiotic. Using antibiotics only when essential limits the development of resistant bacteria such as MRSA.",
+   "examiner": "Bacteria become resistant, not people."
+  }
+ ]
+}

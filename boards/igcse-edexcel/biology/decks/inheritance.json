@@ -1,0 +1,128 @@
+{
+ "topic": "inheritance",
+ "name": "Inheritance",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Genome",
+   "definition": "The entire genetic material of an organism.",
+   "examiner": "The human genome has been studied to find genes linked to diseases and to trace migration."
+  },
+  {
+   "term": "Protein synthesis",
+   "definition": "A template of the gene is carried to the ribosome, where carrier molecules bring the amino acids in the right order to make the protein.",
+   "examiner": ""
+  },
+  {
+   "term": "Darwin",
+   "definition": "Proposed the theory of evolution by natural selection, published in On the Origin of Species (1859).",
+   "examiner": ""
+  },
+  {
+   "term": "Dominant",
+   "definition": "An allele that is always expressed, even if only one copy is present.",
+   "examiner": "Shown with a capital letter."
+  },
+  {
+   "term": "Recessive",
+   "definition": "An allele that is only expressed if two copies are present.",
+   "examiner": "Shown with a lower case letter."
+  },
+  {
+   "term": "Antibiotic",
+   "definition": "A medicine, such as penicillin, that kills bacteria inside the body.",
+   "examiner": "Antibiotics cannot kill viruses, because viruses live inside cells."
+  },
+  {
+   "term": "Gene",
+   "definition": "A length of DNA that codes for a protein.",
+   "examiner": "An allele is an alternative form of a gene."
+  },
+  {
+   "term": "Chromosome",
+   "definition": "A structure made of DNA, which contains genetic information in the form of genes.",
+   "examiner": "Found in the nucleus."
+  },
+  {
+   "term": "Allele",
+   "definition": "An alternative form of a gene.",
+   "examiner": "You inherit one allele of each gene from each parent."
+  },
+  {
+   "term": "Mitosis",
+   "definition": "Nuclear division giving rise to genetically identical cells. It is used in growth, repair of damaged tissues, replacement of cells and asexual reproduction.",
+   "examiner": "The chromosomes are copied exactly before mitosis."
+  },
+  {
+   "term": "Stem cell",
+   "definition": "An unspecialised cell that divides by mitosis to produce daughter cells that can become specialised for specific functions.",
+   "examiner": "Embryonic stem cells can become any type of cell; adult stem cells only a limited range."
+  },
+  {
+   "term": "Meiosis",
+   "definition": "A reduction division in which the chromosome number is halved from diploid to haploid, producing genetically different cells. It is involved in the production of gametes.",
+   "examiner": "Four haploid cells from one diploid cell."
+  },
+  {
+   "term": "Genotype",
+   "definition": "The genetic make-up of an organism, in terms of the alleles present.",
+   "examiner": "Written as letters, for example Bb."
+  },
+  {
+   "term": "Phenotype",
+   "definition": "The observable features of an organism.",
+   "examiner": "Phenotype depends on genotype and the environment."
+  },
+  {
+   "term": "Homozygous",
+   "definition": "Having two identical alleles of a particular gene.",
+   "examiner": "Two identical homozygous individuals that breed together are pure-breeding."
+  },
+  {
+   "term": "Heterozygous",
+   "definition": "Having two different alleles of a particular gene.",
+   "examiner": "A heterozygous individual is not pure-breeding."
+  },
+  {
+   "term": "Codominance",
+   "definition": "When both alleles in a heterozygous organism contribute to the phenotype.",
+   "examiner": "ABO blood groups: Iᴬ and Iᴮ are codominant, both dominant to Iᴼ."
+  },
+  {
+   "term": "Mutation",
+   "definition": "A rare, random genetic change: a change in the base sequence of DNA. It is the way new alleles are formed.",
+   "examiner": "Ionising radiation and some chemicals increase the rate of mutation."
+  },
+  {
+   "term": "Variation",
+   "definition": "Differences between individuals of the same species. It can be genetic, environmental or both.",
+   "examiner": "Continuous variation gives a range of phenotypes (height); discontinuous gives distinct categories (blood group)."
+  },
+  {
+   "term": "Continuous variation",
+   "definition": "Variation that shows a range of phenotypes between two extremes, such as body length and body mass. It is caused by genes and the environment.",
+   "examiner": "Discontinuous variation has a limited number of phenotypes with no intermediates and is usually caused by genes only."
+  },
+  {
+   "term": "Natural selection",
+   "definition": "The process in which individuals with features better adapted to the environment are more likely to survive and reproduce, passing on their alleles to the next generation.",
+   "examiner": "Variation, competition (struggle for survival), survival of the best adapted, reproduction, alleles passed on."
+  },
+  {
+   "term": "Gametes",
+   "definition": "Sex cells (sperm and egg; pollen and ovule nuclei). They are haploid and are produced by meiosis.",
+   "examiner": "Fusion of two haploid gametes restores the diploid number."
+  },
+  {
+   "term": "Variation from meiosis",
+   "definition": "Meiosis produces genetically different cells, which is a source of genetic variation in offspring.",
+   "examiner": "Random fertilisation adds more variation."
+  },
+  {
+   "term": "Chromosome number in mitosis",
+   "definition": "The daughter cells have the same number of chromosomes as the parent cell, because the chromosomes are copied before division.",
+   "examiner": "In humans, 46."
+  }
+ ]
+}

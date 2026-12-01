@@ -1,0 +1,63 @@
+{
+ "topic": "genetic-modification-genetic-engineering",
+ "name": "Genetic modification (genetic engineering)",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Vector",
+   "definition": "An organism that carries a pathogen from one host to another, such as the mosquito for malaria.",
+   "examiner": "Controlling vectors is a way to reduce the spread of disease."
+  },
+  {
+   "term": "Species",
+   "definition": "Organisms so different that they can no longer interbreed to produce fertile offspring.",
+   "examiner": "Use \"fertile offspring\" in any definition."
+  },
+  {
+   "term": "Genetic engineering",
+   "definition": "Modifying the genome of an organism by introducing a gene from another organism to give a desired characteristic.",
+   "examiner": "Example: bacteria making human insulin; GM crops resistant to pests."
+  },
+  {
+   "term": "Genetic modification",
+   "definition": "Changing the genetic material of an organism by removing, changing or inserting individual genes.",
+   "examiner": "Example: inserting the human insulin gene into bacteria."
+  },
+  {
+   "term": "Restriction enzyme",
+   "definition": "An enzyme used to cut DNA at specific sites, for example to cut out a gene and to cut open a plasmid.",
+   "examiner": "Using the same enzyme on both gives matching sticky ends."
+  },
+  {
+   "term": "DNA ligase",
+   "definition": "The enzyme used to join pieces of DNA together, for example a human gene into a bacterial plasmid.",
+   "examiner": "The result is a recombinant plasmid."
+  },
+  {
+   "term": "Plasmid",
+   "definition": "A small ring of DNA in a bacterium. Plasmids are used as vectors to carry a gene into a bacterial cell.",
+   "examiner": "Viruses can also act as vectors."
+  },
+  {
+   "term": "Recombinant DNA",
+   "definition": "DNA made by joining DNA from two different sources, such as a human gene in a bacterial plasmid.",
+   "examiner": "Bacteria are useful because they reproduce quickly and can make complex molecules."
+  },
+  {
+   "term": "Transgenic",
+   "definition": "Describes an organism that contains genetic material transferred from a different species.",
+   "examiner": "A bacterium carrying the human insulin gene is transgenic."
+  },
+  {
+   "term": "Why bacteria are used in biotechnology",
+   "definition": "They reproduce rapidly, can make complex molecules, have plasmids that are easy to transfer, and raise few ethical concerns.",
+   "examiner": "Their genetic code is shared with all other organisms."
+  },
+  {
+   "term": "Biotechnology",
+   "definition": "The use of organisms, especially microorganisms, or their enzymes to make useful products.",
+   "examiner": "Examples: bread, biofuels (ethanol), insulin, penicillin."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "topic": "electric-circuits",
+ "name": "Electric circuits",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Diode",
+   "definition": "Lets current flow in one direction only; very high resistance in the reverse direction.",
+   "examiner": "LEDs emit light when current flows."
+  },
+  {
+   "term": "Thermistor",
+   "definition": "A resistor whose resistance decreases as the temperature increases.",
+   "examiner": "Used in thermostats."
+  },
+  {
+   "term": "Light dependent resistor",
+   "definition": "A resistor whose resistance decreases as light intensity increases.",
+   "examiner": "Used in automatic night lights."
+  },
+  {
+   "term": "Series circuit",
+   "definition": "A circuit with one path: the current is the same everywhere and the total p.d. is shared between the components. Resistances add.",
+   "examiner": "R = R₁ + R₂."
+  },
+  {
+   "term": "Parallel circuit",
+   "definition": "A circuit with more than one path: the p.d. across each branch is the same and the currents in the branches add up to the total current.",
+   "examiner": "The combined resistance of two resistors in parallel is less than that of either."
+  },
+  {
+   "term": "Thermistor and LDR",
+   "definition": "The resistance of an NTC thermistor falls as temperature rises; the resistance of a light-dependent resistor falls as light intensity rises.",
+   "examiner": "Used in potential dividers as sensors."
+  }
+ ]
+}

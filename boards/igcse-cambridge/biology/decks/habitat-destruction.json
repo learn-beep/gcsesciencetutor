@@ -1,0 +1,23 @@
+{
+ "topic": "habitat-destruction",
+ "name": "Habitat destruction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Extinction",
+   "definition": "When there are no remaining individuals of a species still alive.",
+   "examiner": "Causes include new predators, new diseases, competition and environmental change."
+  },
+  {
+   "term": "Deforestation",
+   "definition": "The clearing of forests. It leads to loss of habitats and biodiversity, soil erosion, leaching and flooding, and more carbon dioxide in the atmosphere.",
+   "examiner": "Fewer trees means less photosynthesis and less transpiration."
+  },
+  {
+   "term": "Reasons for habitat destruction",
+   "definition": "Clearing land for crops, livestock and housing; extracting natural resources; and pollution of fresh water and the sea.",
+   "examiner": "Removing habitats alters food webs and food chains."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "variation",
+ "name": "Variation",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Mutation",
+   "definition": "A rare, random genetic change: a change in the base sequence of DNA. It is the way new alleles are formed.",
+   "examiner": "Ionising radiation and some chemicals increase the rate of mutation."
+  },
+  {
+   "term": "Variation",
+   "definition": "Differences between individuals of the same species. It can be genetic, environmental or both.",
+   "examiner": "Continuous variation gives a range of phenotypes (height); discontinuous gives distinct categories (blood group)."
+  },
+  {
+   "term": "Continuous variation",
+   "definition": "Variation that shows a range of phenotypes between two extremes, such as body length and body mass. It is caused by genes and the environment.",
+   "examiner": "Discontinuous variation has a limited number of phenotypes with no intermediates and is usually caused by genes only."
+  }
+ ]
+}

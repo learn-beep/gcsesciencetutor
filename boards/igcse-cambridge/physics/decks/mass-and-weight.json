@@ -1,0 +1,23 @@
+{
+ "topic": "mass-and-weight",
+ "name": "Mass and weight",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Weight",
+   "definition": "The gravitational force on an object that has mass: W = m g.",
+   "examiner": "Mass is measured in kg, weight in N."
+  },
+  {
+   "term": "Mass",
+   "definition": "A measure of the quantity of matter in an object at rest relative to the observer.",
+   "examiner": "Mass does not change with location; weight does."
+  },
+  {
+   "term": "Gravitational field strength",
+   "definition": "The force per unit mass, g = W ÷ m, in N/kg. Near the Earth's surface it is approximately 9.8 N/kg.",
+   "examiner": "It is equivalent to the acceleration of free fall."
+  }
+ ]
+}

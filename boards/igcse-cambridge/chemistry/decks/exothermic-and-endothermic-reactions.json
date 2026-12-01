@@ -1,0 +1,43 @@
+{
+ "topic": "exothermic-and-endothermic-reactions",
+ "name": "Exothermic and endothermic reactions",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Activation energy",
+   "definition": "The minimum energy that particles must have to react when they collide.",
+   "examiner": "Shown on a reaction profile from reactants up to the peak."
+  },
+  {
+   "term": "Bond breaking",
+   "definition": "Endothermic: energy must be supplied to break bonds.",
+   "examiner": ""
+  },
+  {
+   "term": "Bond making",
+   "definition": "Exothermic: energy is released when bonds form.",
+   "examiner": ""
+  },
+  {
+   "term": "Exothermic reaction",
+   "definition": "A reaction that transfers thermal energy to the surroundings, so the temperature of the surroundings rises.",
+   "examiner": "ΔH is negative; products are lower than reactants on the energy level diagram."
+  },
+  {
+   "term": "Endothermic reaction",
+   "definition": "A reaction that takes in thermal energy from the surroundings, so the temperature of the surroundings falls.",
+   "examiner": "ΔH is positive."
+  },
+  {
+   "term": "Activation energy (Ea)",
+   "definition": "The minimum energy that colliding particles must have in order to react.",
+   "examiner": "Shown as the rise from the reactants to the peak of a reaction pathway diagram."
+  },
+  {
+   "term": "Enthalpy change (ΔH)",
+   "definition": "The transfer of thermal energy during a reaction.",
+   "examiner": "Bond breaking is endothermic; bond making is exothermic. ΔH = energy in to break bonds − energy out making bonds."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "enzymes",
+ "name": "Enzymes",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Enzyme",
+   "definition": "A protein that works as a biological catalyst, speeding up a reaction without being changed by it.",
+   "examiner": "Never say an enzyme is 'killed': it is denatured."
+  },
+  {
+   "term": "Active site",
+   "definition": "The part of an enzyme with a shape complementary to its substrate, where the substrate binds.",
+   "examiner": "Complementary, not 'the same' shape."
+  },
+  {
+   "term": "Denatured",
+   "definition": "When high temperature or extreme pH changes the shape of an enzyme's active site so the substrate no longer fits.",
+   "examiner": "The change is permanent at high temperature."
+  },
+  {
+   "term": "Optimum",
+   "definition": "The temperature or pH at which an enzyme works fastest.",
+   "examiner": "Below the optimum temperature molecules have less kinetic energy, so there are fewer effective collisions."
+  }
+ ]
+}

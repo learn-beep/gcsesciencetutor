@@ -1,0 +1,28 @@
+{
+ "topic": "sense-organs",
+ "name": "Sense organs",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Receptor",
+   "definition": "A cell or group of cells that detects a stimulus, such as light, sound, touch, temperature or chemicals.",
+   "examiner": "Sense organs are groups of receptor cells."
+  },
+  {
+   "term": "Accommodation",
+   "definition": "Changing the shape of the lens to focus on near or distant objects. For a near object the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes fatter.",
+   "examiner": "Distant object: ciliary muscles relax, ligaments tighten, lens thinner."
+  },
+  {
+   "term": "Pupil reflex",
+   "definition": "The automatic change in pupil diameter with light intensity. In bright light the circular muscles of the iris contract and the pupil gets smaller.",
+   "examiner": "In dim light the radial muscles contract and the pupil widens."
+  },
+  {
+   "term": "Rods and cones",
+   "definition": "Light receptor cells in the retina. Rods work in dim light; cones detect colour and are concentrated at the fovea.",
+   "examiner": "There are three types of cone, for red, green and blue light."
+  }
+ ]
+}

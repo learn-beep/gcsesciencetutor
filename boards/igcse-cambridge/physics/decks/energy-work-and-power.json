@@ -1,0 +1,53 @@
+{
+ "topic": "energy-work-and-power",
+ "name": "Energy, work and power",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Energy transferred",
+   "definition": "E = P t or E = Q V.",
+   "examiner": "Time in seconds for joules."
+  },
+  {
+   "term": "Kinetic energy",
+   "definition": "The energy of a moving object: Eₖ = ½ m v².",
+   "examiner": "Doubling the speed quadruples the kinetic energy."
+  },
+  {
+   "term": "Gravitational potential energy",
+   "definition": "The energy stored in an object because of its height: ΔEₚ = m g Δh.",
+   "examiner": "Energy lost as GPE = kinetic energy gained, if no energy is wasted."
+  },
+  {
+   "term": "Efficiency",
+   "definition": "(Useful energy output ÷ total energy input) × 100%, or the same with power.",
+   "examiner": "Efficiency can never be more than 100%."
+  },
+  {
+   "term": "Work done",
+   "definition": "Force × distance moved in the direction of the force: W = F d. It equals the energy transferred.",
+   "examiner": "1 J = 1 N m."
+  },
+  {
+   "term": "Power",
+   "definition": "Work done (or energy transferred) per unit time: P = W ÷ t, in watts.",
+   "examiner": "1 W = 1 J/s."
+  },
+  {
+   "term": "Conservation of energy",
+   "definition": "Energy cannot be created or destroyed; it can only be transferred from one store to another.",
+   "examiner": "In a Sankey diagram the widths of the arrows show the amounts."
+  },
+  {
+   "term": "Renewable energy resource",
+   "definition": "A resource that is replaced as fast as it is used, such as wind, waves, tides, hydroelectric, geothermal, solar and biofuels.",
+   "examiner": "Fossil fuels and nuclear fuels are non-renewable."
+  },
+  {
+   "term": "Generating electricity",
+   "definition": "In most power stations a fuel heats water to make steam, which turns a turbine that drives a generator.",
+   "examiner": "Wind, wave, tidal and hydroelectric schemes turn the turbine directly."
+  }
+ ]
+}

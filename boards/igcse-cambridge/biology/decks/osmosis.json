@@ -1,0 +1,18 @@
+{
+ "topic": "osmosis",
+ "name": "Osmosis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Osmosis",
+   "definition": "The diffusion of water from a dilute solution to a concentrated solution through a partially permeable membrane.",
+   "examiner": "Talk about water moving, not the solute."
+  },
+  {
+   "term": "Partially permeable membrane",
+   "definition": "A membrane that lets small molecules such as water through but not larger ones such as sugar.",
+   "examiner": "Cell membranes are partially permeable."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "alkenes",
+ "name": "Alkenes",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Alkene",
+   "definition": "An unsaturated hydrocarbon with a C=C double bond; general formula CₙH₂ₙ.",
+   "examiner": "More reactive than alkanes."
+  },
+  {
+   "term": "Alkenes",
+   "definition": "Unsaturated hydrocarbons containing a C=C double bond, with the general formula CₙH₂ₙ.",
+   "examiner": "Ethene, propene, butene."
+  },
+  {
+   "term": "Addition reaction",
+   "definition": "A reaction in which two molecules join to form one product. Alkenes react with bromine, hydrogen and steam.",
+   "examiner": "Only one product is formed."
+  },
+  {
+   "term": "Test for unsaturation",
+   "definition": "Shake with aqueous bromine: an alkene turns it from orange to colourless; with an alkane it stays orange.",
+   "examiner": "Say 'colourless', not 'clear'."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "topic": "food-production",
+ "name": "Food production",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Monoculture",
+   "definition": "Growing a large area of a single crop. It can reduce biodiversity and encourage pests and disease.",
+   "examiner": "Intensive farming raises yield but has environmental costs."
+  },
+  {
+   "term": "Fertiliser",
+   "definition": "A substance added to soil to supply mineral ions such as nitrates, increasing crop yield.",
+   "examiner": "Excess fertiliser can be washed into water and cause eutrophication."
+  },
+  {
+   "term": "Pesticide",
+   "definition": "A chemical that kills pests of crops. Insecticides kill insects; herbicides kill weeds.",
+   "examiner": "Biological control uses a natural predator or parasite of the pest instead."
+  },
+  {
+   "term": "Biological control",
+   "definition": "Using a living organism, such as a predator or parasite, to control a pest.",
+   "examiner": "It avoids chemical pollution but is slower and never removes the pest completely."
+  },
+  {
+   "term": "Fermenter",
+   "definition": "A vessel for growing microorganisms on a large scale, with controlled temperature, pH, oxygen and nutrients, and aseptic conditions.",
+   "examiner": "The water jacket removes heat; the paddles mix; sterile air is bubbled in for aerobic respiration."
+  },
+  {
+   "term": "Fish farming",
+   "definition": "Rearing fish in enclosures with controlled water quality, diet and disease, to produce protein.",
+   "examiner": "Problems: disease spreads quickly, waste pollutes, and antibiotics may be needed."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "food-chains-and-food-webs",
+ "name": "Food chains and food webs",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Producer",
+   "definition": "An organism that makes its own organic nutrients, usually using energy from sunlight through photosynthesis.",
+   "examiner": "Always at the start of a food chain."
+  },
+  {
+   "term": "Decomposer",
+   "definition": "An organism that gets its energy from dead or waste organic material.",
+   "examiner": "Bacteria and fungi are decomposers."
+  },
+  {
+   "term": "Pyramid of biomass",
+   "definition": "A diagram showing the mass of living material at each trophic level of a food chain.",
+   "examiner": "Unlike a pyramid of numbers it is almost always pyramid shaped."
+  }
+ ]
+}

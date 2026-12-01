@@ -1,0 +1,43 @@
+{
+ "topic": "cell-structure",
+ "name": "Cell structure",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Chloroplast",
+   "definition": "Where photosynthesis takes place; contains chlorophyll, which absorbs light.",
+   "examiner": "Root hair cells have no chloroplasts: there is no light underground."
+  },
+  {
+   "term": "Cell wall",
+   "definition": "Made of cellulose in plants and algae; strengthens the cell and supports it.",
+   "examiner": "Do not confuse with the cell membrane, which controls what enters and leaves."
+  },
+  {
+   "term": "Tissue",
+   "definition": "A group of cells with similar structures working together to perform a shared function.",
+   "examiner": "Cells, tissues, organs, organ systems: learn the order."
+  },
+  {
+   "term": "Organ",
+   "definition": "A structure made up of a group of tissues working together to perform a specific function.",
+   "examiner": "The leaf, heart and stomach are all organs."
+  },
+  {
+   "term": "Organ system",
+   "definition": "A group of organs with related functions working together to perform a body function.",
+   "examiner": "Examples: the digestive, circulatory and gas exchange systems."
+  },
+  {
+   "term": "Mitochondria",
+   "definition": "The structures in the cytoplasm where aerobic respiration takes place.",
+   "examiner": "Cells with a high rate of metabolism, such as muscle cells, have many mitochondria."
+  },
+  {
+   "term": "Ribosome",
+   "definition": "The structure in the cytoplasm where proteins are made (protein synthesis).",
+   "examiner": "Found in both prokaryotic and eukaryotic cells."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "topic": "gases-in-the-atmosphere",
+ "name": "Gases in the atmosphere",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Climate change",
+   "definition": "Changes to the climate caused by rising global temperature: sea level rise, extreme weather, changes in food production and species distribution.",
+   "examiner": "Peer-reviewed evidence supports the link to human activity."
+  },
+  {
+   "term": "Composition of air",
+   "definition": "Clean, dry air is about 78% nitrogen and 21% oxygen, with small amounts of noble gases (mainly argon) and carbon dioxide.",
+   "examiner": "Argon is about 0.9% and carbon dioxide about 0.04%."
+  },
+  {
+   "term": "Greenhouse gas",
+   "definition": "A gas such as carbon dioxide or methane that absorbs thermal energy radiated from the Earth and so contributes to global warming and climate change.",
+   "examiner": "Carbon dioxide comes from burning fossil fuels."
+  },
+  {
+   "term": "Acid rain",
+   "definition": "Rain made acidic by sulfur dioxide (from burning fossil fuels containing sulfur) and oxides of nitrogen (from car engines).",
+   "examiner": "In engines, nitrogen and oxygen from the air react at high temperature."
+  },
+  {
+   "term": "Thermal decomposition",
+   "definition": "The breaking down of a compound by heating, for example a metal carbonate into a metal oxide and carbon dioxide.",
+   "examiner": "CuCO₃ → CuO + CO₂: green powder turns black."
+  }
+ ]
+}

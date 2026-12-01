@@ -1,0 +1,38 @@
+{
+ "topic": "formulae-functional-groups-and-terminology",
+ "name": "Formulae, functional groups and terminology",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Saturated",
+   "definition": "Contains only single carbon–carbon bonds.",
+   "examiner": "Alkanes are saturated."
+  },
+  {
+   "term": "Homologous series",
+   "definition": "A family of compounds with the same functional group and general formula, similar chemical properties and a trend in physical properties.",
+   "examiner": "Each member differs from the next by CH₂."
+  },
+  {
+   "term": "Functional group",
+   "definition": "An atom or group of atoms that determines the chemical properties of a homologous series.",
+   "examiner": "C=C in alkenes, –OH in alcohols, –COOH in carboxylic acids."
+  },
+  {
+   "term": "Structural isomers",
+   "definition": "Compounds with the same molecular formula but different structural formulae.",
+   "examiner": "Butane and methylpropane are both C₄H₁₀."
+  },
+  {
+   "term": "Hydrocarbon",
+   "definition": "A compound that contains hydrogen and carbon only.",
+   "examiner": "The word 'only' is needed for the mark."
+  },
+  {
+   "term": "Saturated and unsaturated",
+   "definition": "Saturated compounds have only single carbon–carbon bonds; unsaturated compounds have one or more carbon–carbon double (or triple) bonds.",
+   "examiner": "Alkanes are saturated; alkenes are unsaturated."
+  }
+ ]
+}

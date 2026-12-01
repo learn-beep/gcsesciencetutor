@@ -1,0 +1,23 @@
+{
+ "topic": "esters",
+ "name": "Esters",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Ester",
+   "definition": "A compound with the –COO– functional group, made from a carboxylic acid and an alcohol with an acid catalyst. Esters are volatile with fruity smells.",
+   "examiner": "Ethanol + ethanoic acid ⇌ ethyl ethanoate + water. The alcohol part of the name comes first."
+  },
+  {
+   "term": "Esterification",
+   "definition": "The reaction of an alcohol with a carboxylic acid, in the presence of an acid catalyst, to make an ester and water.",
+   "examiner": "Esters are used in food flavourings and perfumes."
+  },
+  {
+   "term": "Ethyl ethanoate",
+   "definition": "The ester made from ethanol and ethanoic acid: CH₃COOCH₂CH₃.",
+   "examiner": "Name: alkyl part from the alcohol, -oate part from the acid."
+  }
+ ]
+}

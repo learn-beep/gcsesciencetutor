@@ -1,0 +1,28 @@
+{
+ "topic": "genetic-modification",
+ "name": "Genetic modification",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Genetic modification",
+   "definition": "Changing the genetic material of an organism by removing, changing or inserting individual genes.",
+   "examiner": "Example: inserting the human insulin gene into bacteria."
+  },
+  {
+   "term": "Restriction enzyme",
+   "definition": "An enzyme used to cut DNA at specific sites, for example to cut out a gene and to cut open a plasmid.",
+   "examiner": "Using the same enzyme on both gives matching sticky ends."
+  },
+  {
+   "term": "DNA ligase",
+   "definition": "The enzyme used to join pieces of DNA together, for example a human gene into a bacterial plasmid.",
+   "examiner": "The result is a recombinant plasmid."
+  },
+  {
+   "term": "Plasmid",
+   "definition": "A small ring of DNA in a bacterium. Plasmids are used as vectors to carry a gene into a bacterial cell.",
+   "examiner": "Viruses can also act as vectors."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "topic": "change-of-state",
+ "name": "Change of state",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Changes of state",
+   "definition": "Melting, freezing, boiling, evaporating, condensing and sublimating; mass is conserved.",
+   "examiner": "Changes of state are physical: the material recovers its original properties."
+  },
+  {
+   "term": "Specific heat capacity",
+   "definition": "The energy required per unit mass per unit temperature increase: c = ΔE ÷ (m Δθ), in J/(kg °C).",
+   "examiner": "Water has a high specific heat capacity."
+  },
+  {
+   "term": "Evaporation",
+   "definition": "The escape of the more energetic particles from the surface of a liquid, at any temperature. It cools the liquid that is left.",
+   "examiner": "Boiling happens throughout the liquid at one temperature."
+  },
+  {
+   "term": "Melting and boiling",
+   "definition": "Changes of state at a fixed temperature: energy is supplied without a change in temperature while the state changes.",
+   "examiner": "For water at standard pressure: 0 °C and 100 °C."
+  },
+  {
+   "term": "Specific latent heat",
+   "definition": "The energy needed to change the state of 1 kg of a substance without a change in temperature.",
+   "examiner": "During a change of state the energy breaks the bonds between particles, so the temperature stays constant."
+  }
+ ]
+}

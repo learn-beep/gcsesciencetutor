@@ -1,0 +1,18 @@
+{
+ "topic": "hydrogen-oxygen-fuel-cells",
+ "name": "Hydrogen–oxygen fuel cells",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Fuel cell",
+   "definition": "A cell supplied with a fuel and oxygen (from air) that oxidises the fuel electrochemically to produce a potential difference.",
+   "examiner": ""
+  },
+  {
+   "term": "Hydrogen–oxygen fuel cell",
+   "definition": "A cell that uses hydrogen and oxygen to produce electricity, with water as the only chemical product.",
+   "examiner": "Advantage over petrol engines: no carbon dioxide released at the point of use. Disadvantage: hydrogen is difficult to store."
+  }
+ ]
+}

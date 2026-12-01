@@ -1,0 +1,28 @@
+{
+ "topic": "metallic-bonding",
+ "name": "Metallic bonding",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Metallic bonding",
+   "definition": "The electrostatic attraction between the positive ions in a giant metallic lattice and a 'sea' of delocalised electrons.",
+   "examiner": "Draw positive ions in a regular lattice with electrons between them."
+  },
+  {
+   "term": "Delocalised electrons",
+   "definition": "Outer shell electrons that are free to move through the whole metallic structure.",
+   "examiner": "They explain why metals conduct electricity."
+  },
+  {
+   "term": "Malleable",
+   "definition": "Able to be hammered into shape. Metals are malleable because the layers of positive ions can slide over each other.",
+   "examiner": "Ductile means it can be drawn into a wire."
+  },
+  {
+   "term": "Electrical conductivity of metals",
+   "definition": "Metals conduct electricity because their delocalised electrons are free to move through the structure.",
+   "examiner": "Do not say the ions move."
+  }
+ ]
+}

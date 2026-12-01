@@ -1,0 +1,28 @@
+{
+ "topic": "acids-bases-and-salt-preparations",
+ "name": "Acids, bases and salt preparations",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Base",
+   "definition": "A substance that neutralises an acid by accepting protons (H⁺ ions): metal oxides, metal hydroxides and ammonia.",
+   "examiner": "A base that dissolves in water is an alkali."
+  },
+  {
+   "term": "Salt",
+   "definition": "A compound formed when the hydrogen of an acid is replaced by a metal (or ammonium) ion.",
+   "examiner": "Hydrochloric acid makes chlorides, sulfuric acid sulfates, nitric acid nitrates."
+  },
+  {
+   "term": "Precipitation",
+   "definition": "Making an insoluble salt by mixing two solutions that each contain one of its ions.",
+   "examiner": "Then filter, wash with distilled water and dry."
+  },
+  {
+   "term": "Water of crystallisation",
+   "definition": "Water molecules that are part of the crystal structure of a hydrated salt, as in CuSO₄•5H₂O.",
+   "examiner": "An anhydrous salt has had its water of crystallisation removed."
+  }
+ ]
+}

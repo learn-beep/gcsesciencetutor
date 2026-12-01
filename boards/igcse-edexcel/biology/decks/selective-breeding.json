@@ -1,0 +1,23 @@
+{
+ "topic": "selective-breeding",
+ "name": "Selective breeding",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Selective breeding",
+   "definition": "Humans choosing individuals with desirable features, crossing them, selecting the best offspring and repeating over many generations.",
+   "examiner": "Also called artificial selection."
+  },
+  {
+   "term": "Selective breeding of plants and animals",
+   "definition": "Breeding from individuals with desired characteristics, for example high yield or disease resistance, over many generations.",
+   "examiner": "Give the steps: select parents, breed, select the best offspring, repeat for many generations."
+  },
+  {
+   "term": "Uses of selective breeding",
+   "definition": "Crop plants with higher yield or disease resistance; animals with more milk or meat.",
+   "examiner": "A reduced gene pool is a risk: inbreeding can bring harmful recessive alleles together."
+  }
+ ]
+}

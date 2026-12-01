@@ -76,7 +76,8 @@
    "hint": "Paper 1C and 1CR questions are also Science (Double Award) questions; Paper 2C and 2CR are Chemistry only.",
    "boundaryTile": "Grade calculators for Chemistry and for Science (Double Award), and the 2027 exam dates",
    "boundaryIntro": "Pearson adds the raw marks from Paper 1 (110) and Paper 2 (70) and sets the grade boundaries on the total out of 180. The R papers have their own boundaries.",
-   "longNote": "Edexcel International GCSE science answers are marked point by point, not by levels: each mark in the mark scheme is one creditworthy point, and the scheme lists more points than there are marks. A six-mark discuss, describe or explain question needs six separate, correct points; design-an-investigation questions give marks for the variable changed, the measurement, the controls, repeats and how the results are used."
+   "longNote": "Edexcel International GCSE science answers are marked point by point, not by levels: each mark in the mark scheme is one creditworthy point, and the scheme lists more points than there are marks. A six-mark discuss, describe or explain question needs six separate, correct points; design-an-investigation questions give marks for the variable changed, the measurement, the controls, repeats and how the results are used.",
+   "calcNote": "You are given a Periodic Table in the exam but no formulae. Calculations marked Chemistry only are needed for Paper 2 only and are not in Science (Double Award)."
   }
  },
  "overrides": "../../_igcse/overrides",

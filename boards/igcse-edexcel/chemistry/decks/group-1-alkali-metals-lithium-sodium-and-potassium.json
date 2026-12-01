@@ -1,0 +1,23 @@
+{
+ "topic": "group-1-alkali-metals-lithium-sodium-and-potassium",
+ "name": "Group 1 (alkali metals) – lithium, sodium and potassium",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Alkali metals",
+   "definition": "The Group 1 (Group I) elements lithium, sodium and potassium: soft metals that react with water to form an alkaline hydroxide and hydrogen.",
+   "examiner": "Reactivity increases down the group; melting point decreases."
+  },
+  {
+   "term": "Trend in Group 1 reactivity",
+   "definition": "Reactivity increases down the group because the outer electron is further from the nucleus and more easily lost.",
+   "examiner": "Lithium fizzes steadily, sodium melts into a ball, potassium burns with a lilac flame."
+  },
+  {
+   "term": "Alkali metal + water",
+   "definition": "Metal + water → metal hydroxide + hydrogen. The solution is alkaline.",
+   "examiner": "2Na + 2H₂O → 2NaOH + H₂."
+  }
+ ]
+}

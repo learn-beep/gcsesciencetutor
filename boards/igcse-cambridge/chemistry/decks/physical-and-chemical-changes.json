@@ -1,0 +1,23 @@
+{
+ "topic": "physical-and-chemical-changes",
+ "name": "Physical and chemical changes",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Physical change",
+   "definition": "A change, such as melting or dissolving, in which no new substance is formed and which is usually easy to reverse.",
+   "examiner": "A chemical change makes new substances and usually has an energy change."
+  },
+  {
+   "term": "Chemical change",
+   "definition": "A change in which one or more new substances are formed.",
+   "examiner": "Signs: a gas given off, a colour change, a precipitate or a temperature change."
+  },
+  {
+   "term": "Signs of a chemical reaction",
+   "definition": "A new substance forms: seen as a colour change, a gas, a precipitate or a temperature change.",
+   "examiner": "Physical changes do not make new substances."
+  }
+ ]
+}

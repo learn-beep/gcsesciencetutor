@@ -1,0 +1,23 @@
+{
+ "topic": "cloning",
+ "name": "Cloning",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Micropropagation",
+   "definition": "Growing many genetically identical plants from small pieces of a plant (explants) on nutrient agar in sterile conditions.",
+   "examiner": "Also called tissue culture."
+  },
+  {
+   "term": "Clone",
+   "definition": "An organism that is genetically identical to its parent.",
+   "examiner": "Dolly the sheep was cloned by putting a diploid body-cell nucleus into an enucleated egg cell."
+  },
+  {
+   "term": "Enucleated egg cell",
+   "definition": "An egg cell that has had its nucleus removed, ready to receive the nucleus of a body cell in cloning.",
+   "examiner": "An electric shock starts the cell dividing; the embryo goes into a surrogate mother."
+  }
+ ]
+}

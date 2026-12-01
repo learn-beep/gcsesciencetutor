@@ -1,0 +1,28 @@
+{
+ "topic": "electric-charge",
+ "name": "Electric charge",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Charging by friction",
+   "definition": "Rubbing two insulators together transfers electrons from one to the other. The one that gains electrons becomes negative; the one that loses them becomes positive.",
+   "examiner": "Only electrons move, never positive charges."
+  },
+  {
+   "term": "Forces between charges",
+   "definition": "Like charges repel; unlike charges attract.",
+   "examiner": "Same rule as for magnetic poles."
+  },
+  {
+   "term": "Electric field",
+   "definition": "A region in which an electric charge experiences a force. The field direction is the direction of the force on a positive charge.",
+   "examiner": "Field lines point away from positive and towards negative."
+  },
+  {
+   "term": "Conductors and insulators",
+   "definition": "Conductors, such as metals, have free electrons that can move; insulators, such as plastics, do not.",
+   "examiner": "Charge is measured in coulombs."
+  }
+ ]
+}

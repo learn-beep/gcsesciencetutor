@@ -1,0 +1,38 @@
+{
+ "topic": "magnetism",
+ "name": "Magnetism",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Permanent magnet",
+   "definition": "Produces its own magnetic field.",
+   "examiner": "An induced magnet only becomes a magnet when placed in a field, and only attracts."
+  },
+  {
+   "term": "Magnetic field",
+   "definition": "A region in which a magnetic pole experiences a force. Field lines run from north to south.",
+   "examiner": "Closer lines mean a stronger field."
+  },
+  {
+   "term": "Induced magnetism",
+   "definition": "A magnetic material becomes a magnet when placed in a magnetic field, and is attracted to the magnet.",
+   "examiner": "Induced magnetism is always attractive."
+  },
+  {
+   "term": "Magnetically hard and soft",
+   "definition": "Soft materials such as soft iron are easily magnetised and lose their magnetism easily; hard materials such as steel keep it.",
+   "examiner": "Soft iron for electromagnet cores; steel for permanent magnets."
+  },
+  {
+   "term": "Uniform magnetic field",
+   "definition": "A field with the same strength and direction everywhere, shown by parallel, equally spaced field lines, as between two flat opposite poles.",
+   "examiner": "Shown by parallel, evenly spaced lines."
+  },
+  {
+   "term": "Plotting a magnetic field",
+   "definition": "Place a plotting compass near the magnet, mark the direction it points, move it on and join the marks into field lines.",
+   "examiner": "Iron filings show the pattern but not the direction."
+  }
+ ]
+}

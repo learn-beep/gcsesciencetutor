@@ -1,0 +1,53 @@
+{
+ "topic": "forces",
+ "name": "Forces",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Extension",
+   "definition": "The increase in length of a spring from its original length.",
+   "examiner": "Measure extension, not total length."
+  },
+  {
+   "term": "Limit of proportionality",
+   "definition": "The point beyond which extension is no longer proportional to force.",
+   "examiner": "The force–extension graph stops being straight."
+  },
+  {
+   "term": "Principle of moments",
+   "definition": "For an object in balance, the total clockwise moment about a pivot equals the total anticlockwise moment.",
+   "examiner": ""
+  },
+  {
+   "term": "Resultant force",
+   "definition": "The single force that has the same effect as all the forces acting on an object. It changes the velocity of the object: F = m a.",
+   "examiner": "No resultant force means no change in velocity."
+  },
+  {
+   "term": "Friction",
+   "definition": "A force between two surfaces that opposes motion and results in heating. Drag is friction in a liquid or gas; air resistance is drag in air.",
+   "examiner": "Friction acts in the opposite direction to the motion."
+  },
+  {
+   "term": "Hooke's law",
+   "definition": "The extension of a spring is directly proportional to the force applied, up to the limit of proportionality.",
+   "examiner": "Spring constant k = F ÷ x, the force per unit extension."
+  },
+  {
+   "term": "Moment",
+   "definition": "The turning effect of a force: moment = force × perpendicular distance from the pivot, in N m.",
+   "examiner": "For equilibrium, sum of clockwise moments = sum of anticlockwise moments, and there is no resultant force."
+  },
+  {
+   "term": "Centre of gravity",
+   "definition": "The point through which all of an object's weight can be considered to act.",
+   "examiner": "A lower centre of gravity and a wider base make an object more stable."
+  },
+  {
+   "term": "Terminal velocity",
+   "definition": "The constant velocity reached by a falling object when air resistance equals its weight, so the resultant force is zero.",
+   "examiner": "Explain it in steps: weight greater at first, speed rises, resistance rises, forces balance."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "solids-liquids-and-gases",
+ "name": "Solids, liquids and gases",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Solid",
+   "definition": "Particles are close together in a regular arrangement and vibrate about fixed positions.",
+   "examiner": "Describe arrangement, separation and motion: three ideas."
+  },
+  {
+   "term": "Liquid",
+   "definition": "Particles are close together but randomly arranged and move around each other.",
+   "examiner": "Liquids flow because the particles can move past each other."
+  },
+  {
+   "term": "Gas",
+   "definition": "Particles are far apart, randomly arranged and move quickly in all directions.",
+   "examiner": "Gas pressure is caused by particles colliding with the walls of the container."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "size-of-specimens",
+ "name": "Size of specimens",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Magnification",
+   "definition": "Image size ÷ actual size.",
+   "examiner": "Convert both sizes to the same unit first: 1 mm = 1000 µm."
+  },
+  {
+   "term": "Micrometre (µm)",
+   "definition": "One thousandth of a millimetre: 1 mm = 1000 µm.",
+   "examiner": "To change mm to µm multiply by 1000."
+  },
+  {
+   "term": "Calculating actual size",
+   "definition": "Actual size = image size ÷ magnification.",
+   "examiner": "Measure the image in mm with a ruler, then convert if the answer is wanted in µm."
+  }
+ ]
+}

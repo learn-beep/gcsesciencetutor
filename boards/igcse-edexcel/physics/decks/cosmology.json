@@ -1,0 +1,28 @@
+{
+ "topic": "cosmology",
+ "name": "Cosmology",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Red-shift",
+   "definition": "An increase in the observed wavelength of light from galaxies moving away from us.",
+   "examiner": ""
+  },
+  {
+   "term": "Redshift",
+   "definition": "The increase in the observed wavelength of light from a galaxy that is moving away from us.",
+   "examiner": "The further away the galaxy, the greater the redshift: evidence that the Universe is expanding."
+  },
+  {
+   "term": "Big Bang theory",
+   "definition": "The theory that the Universe began from a single very hot, dense point and has been expanding ever since.",
+   "examiner": "Evidence: redshift of galaxies and cosmic microwave background radiation (CMBR)."
+  },
+  {
+   "term": "Cosmic microwave background radiation",
+   "definition": "Microwave radiation of a specific frequency observed at all points in space, produced shortly after the Universe was formed.",
+   "examiner": "It has been stretched into the microwave region as the Universe expanded."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "photosynthesis",
+ "name": "Photosynthesis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Photosynthesis",
+   "definition": "The process by which plants make carbohydrates from raw materials using energy from light: carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+   "examiner": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "term": "Chlorophyll",
+   "definition": "The green pigment in chloroplasts that transfers energy from light into energy in chemicals, for the synthesis of carbohydrates.",
+   "examiner": "Magnesium ions are needed to make chlorophyll."
+  },
+  {
+   "term": "Limiting factor",
+   "definition": "Something present in the environment in such short supply that it restricts a life process, such as the rate of photosynthesis.",
+   "examiner": "Light intensity, carbon dioxide concentration and temperature can each limit photosynthesis."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "leaf-structure",
+ "name": "Leaf structure",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Guard cells",
+   "definition": "A pair of cells around each stoma that control its size.",
+   "examiner": "Stomata close in the dark or when the plant is short of water."
+  },
+  {
+   "term": "Palisade mesophyll",
+   "definition": "The layer of tall cells near the upper surface of a leaf, packed with chloroplasts, where most photosynthesis happens.",
+   "examiner": "Near the top of the leaf to absorb the most light."
+  },
+  {
+   "term": "Stomata",
+   "definition": "Pores in the leaf, mostly in the lower epidermis, through which gases diffuse in and out. Guard cells open and close them.",
+   "examiner": "One stoma, several stomata."
+  },
+  {
+   "term": "Spongy mesophyll",
+   "definition": "The layer of loosely packed cells with air spaces between them, giving a large surface for gas exchange inside the leaf.",
+   "examiner": "Air spaces let carbon dioxide diffuse quickly to the palisade cells."
+  }
+ ]
+}

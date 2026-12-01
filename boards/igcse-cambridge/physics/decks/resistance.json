@@ -1,0 +1,23 @@
+{
+ "topic": "resistance",
+ "name": "Resistance",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Filament lamp",
+   "definition": "Its resistance increases as the temperature of the filament increases.",
+   "examiner": "The I–V graph curves."
+  },
+  {
+   "term": "Resistance",
+   "definition": "Potential difference ÷ current: R = V ÷ I, in ohms.",
+   "examiner": "For a metal wire, resistance is proportional to length and inversely proportional to cross-sectional area."
+  },
+  {
+   "term": "Filament lamp characteristic",
+   "definition": "The current–voltage graph is a curve that gets less steep, because the filament gets hotter and its resistance increases.",
+   "examiner": "A resistor at constant temperature gives a straight line through the origin."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "electrical-energy-and-electrical-power",
+ "name": "Electrical energy and electrical power",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Electrical power",
+   "definition": "P = I V, in watts.",
+   "examiner": "Energy transferred E = I V t."
+  },
+  {
+   "term": "Kilowatt-hour",
+   "definition": "The energy transferred by a 1 kW appliance in 1 hour. Energy in kWh = power in kW × time in hours.",
+   "examiner": "Cost = number of kWh × price per kWh."
+  },
+  {
+   "term": "Electrical energy transferred",
+   "definition": "E = I V t: current × potential difference × time.",
+   "examiner": "Time must be in seconds to get joules."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "water",
+ "name": "Water",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Test for water",
+   "definition": "Anhydrous cobalt(II) chloride turns from blue to pink; anhydrous copper(II) sulfate turns from white to blue.",
+   "examiner": "To test purity, check the melting point is 0 °C and the boiling point 100 °C."
+  },
+  {
+   "term": "Water treatment",
+   "definition": "Sedimentation and filtration remove solids, carbon removes tastes and odours, and chlorination kills microbes.",
+   "examiner": "Distilled water is used in practical chemistry because it contains fewer chemical impurities."
+  },
+  {
+   "term": "Substances in natural water",
+   "definition": "Dissolved oxygen, metal compounds, plastics, sewage, harmful microbes, nitrates and phosphates.",
+   "examiner": "Some are beneficial (dissolved oxygen for aquatic life), some harmful (toxic metal compounds)."
+  }
+ ]
+}

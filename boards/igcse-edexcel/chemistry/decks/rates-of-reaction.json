@@ -1,0 +1,33 @@
+{
+ "topic": "rates-of-reaction",
+ "name": "Rates of reaction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Activation energy",
+   "definition": "The minimum energy that particles must have to react when they collide.",
+   "examiner": "Shown on a reaction profile from reactants up to the peak."
+  },
+  {
+   "term": "Reaction profile",
+   "definition": "A diagram showing the relative energies of reactants and products, the activation energy and the overall energy change.",
+   "examiner": "Exothermic: products lower than reactants."
+  },
+  {
+   "term": "Rate of reaction",
+   "definition": "How fast reactants are used up or products are formed: the change in amount of reactant or product per unit time.",
+   "examiner": "On a graph, a steeper line means a faster rate."
+  },
+  {
+   "term": "Catalyst",
+   "definition": "A substance that increases the rate of a reaction and is unchanged at the end of the reaction.",
+   "examiner": "It provides an alternative pathway with a lower activation energy."
+  },
+  {
+   "term": "Collision theory",
+   "definition": "Particles must collide, with energy equal to or greater than the activation energy, in order to react. The rate depends on the frequency of successful collisions.",
+   "examiner": "Say 'more frequent collisions', not just 'more collisions'."
+  }
+ ]
+}

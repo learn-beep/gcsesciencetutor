@@ -1,0 +1,23 @@
+{
+ "topic": "diet",
+ "name": "Diet",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Balanced diet",
+   "definition": "A diet containing carbohydrate, protein, lipid, vitamins, minerals, water and dietary fibre in the correct proportions.",
+   "examiner": "Needs vary with age, sex, activity and pregnancy."
+  },
+  {
+   "term": "Vitamin D",
+   "definition": "A vitamin needed for the absorption of calcium, for strong bones and teeth. Lack of it causes rickets.",
+   "examiner": "Vitamin C deficiency causes scurvy."
+  },
+  {
+   "term": "Iron",
+   "definition": "A mineral ion needed to make haemoglobin in red blood cells. Lack of it causes anaemia.",
+   "examiner": "Calcium is the ion for bones and teeth."
+  }
+ ]
+}

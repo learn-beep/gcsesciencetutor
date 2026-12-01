@@ -1,0 +1,28 @@
+{
+ "topic": "biotechnology",
+ "name": "Biotechnology",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Mycoprotein",
+   "definition": "A protein-rich food made from the fungus Fusarium, grown in fermenters on glucose syrup.",
+   "examiner": "Biotechnology to feed a growing population."
+  },
+  {
+   "term": "Fermenter",
+   "definition": "A vessel for growing microorganisms on a large scale, with controlled temperature, pH, oxygen and nutrients, and aseptic conditions.",
+   "examiner": "The water jacket removes heat; the paddles mix; sterile air is bubbled in for aerobic respiration."
+  },
+  {
+   "term": "Pectinase",
+   "definition": "An enzyme used in fruit juice production to break down pectin, releasing more juice and making it clearer.",
+   "examiner": "Biological washing powders contain protease and lipase to remove stains."
+  },
+  {
+   "term": "Lactase",
+   "definition": "An enzyme used to produce lactose-free milk by breaking down lactose.",
+   "examiner": "An example of using enzymes from microorganisms."
+  }
+ ]
+}

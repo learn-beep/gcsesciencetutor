@@ -1,0 +1,58 @@
+{
+ "topic": "air-quality-and-climate",
+ "name": "Air quality and climate",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Incomplete combustion",
+   "definition": "Burning with insufficient oxygen, producing carbon monoxide and soot (carbon particulates).",
+   "examiner": "Carbon monoxide is toxic: it reduces the blood's capacity to carry oxygen, and is colourless and odourless."
+  },
+  {
+   "term": "Oxides of nitrogen",
+   "definition": "Formed when nitrogen and oxygen from the air react at the high temperatures in engines; cause respiratory problems and acid rain.",
+   "examiner": "The nitrogen comes from the air, not the fuel."
+  },
+  {
+   "term": "Particulates",
+   "definition": "Solid particles such as soot; cause global dimming and health problems.",
+   "examiner": "Global dimming: particles reflect sunlight."
+  },
+  {
+   "term": "Greenhouse gases",
+   "definition": "Carbon dioxide, water vapour and methane: they absorb long-wavelength (infrared) radiation re-emitted by the Earth and keep it warm.",
+   "examiner": "Short-wavelength radiation from the Sun passes through."
+  },
+  {
+   "term": "Climate change",
+   "definition": "Changes to the climate caused by rising global temperature: sea level rise, extreme weather, changes in food production and species distribution.",
+   "examiner": "Peer-reviewed evidence supports the link to human activity."
+  },
+  {
+   "term": "Composition of air",
+   "definition": "Clean, dry air is about 78% nitrogen and 21% oxygen, with small amounts of noble gases (mainly argon) and carbon dioxide.",
+   "examiner": "Argon is about 0.9% and carbon dioxide about 0.04%."
+  },
+  {
+   "term": "Greenhouse gas",
+   "definition": "A gas such as carbon dioxide or methane that absorbs thermal energy radiated from the Earth and so contributes to global warming and climate change.",
+   "examiner": "Carbon dioxide comes from burning fossil fuels."
+  },
+  {
+   "term": "Acid rain",
+   "definition": "Rain made acidic by sulfur dioxide (from burning fossil fuels containing sulfur) and oxides of nitrogen (from car engines).",
+   "examiner": "In engines, nitrogen and oxygen from the air react at high temperature."
+  },
+  {
+   "term": "Catalytic converter",
+   "definition": "A device in a car exhaust that removes oxides of nitrogen: 2CO + 2NO → 2CO₂ + N₂.",
+   "examiner": "It also oxidises carbon monoxide and unburned hydrocarbons."
+  },
+  {
+   "term": "Photosynthesis",
+   "definition": "The reaction between carbon dioxide and water to produce glucose and oxygen in the presence of chlorophyll, using energy from light.",
+   "examiner": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  }
+ ]
+}

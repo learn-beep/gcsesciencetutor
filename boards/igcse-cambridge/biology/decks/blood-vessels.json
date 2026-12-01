@@ -1,0 +1,23 @@
+{
+ "topic": "blood-vessels",
+ "name": "Blood vessels",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Artery",
+   "definition": "A vessel that carries blood away from the heart at high pressure. It has a thick muscular and elastic wall and a narrow lumen.",
+   "examiner": "Arteries have no valves (except leaving the heart)."
+  },
+  {
+   "term": "Vein",
+   "definition": "A vessel that carries blood towards the heart at low pressure. It has a thin wall, a wide lumen and valves to prevent backflow.",
+   "examiner": "Valves are needed because the pressure is low."
+  },
+  {
+   "term": "Capillary",
+   "definition": "A very narrow vessel with a wall one cell thick, where substances are exchanged between the blood and the tissues.",
+   "examiner": "Thin walls give a short diffusion distance."
+  }
+ ]
+}

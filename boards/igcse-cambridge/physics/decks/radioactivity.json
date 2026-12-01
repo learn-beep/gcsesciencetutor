@@ -1,0 +1,38 @@
+{
+ "topic": "radioactivity",
+ "name": "Radioactivity",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Radioactive decay",
+   "definition": "An unstable nucleus gives out radiation to become more stable; it is random.",
+   "examiner": "You cannot predict which nucleus decays next."
+  },
+  {
+   "term": "Alpha particle",
+   "definition": "A helium nucleus: two protons and two neutrons. Strongly ionising, stopped by paper or a few centimetres of air.",
+   "examiner": "Charge +2."
+  },
+  {
+   "term": "Beta particle",
+   "definition": "A fast electron emitted from the nucleus when a neutron changes into a proton. Stopped by a few millimetres of aluminium.",
+   "examiner": "The proton number goes up by one."
+  },
+  {
+   "term": "Gamma ray",
+   "definition": "A high-frequency electromagnetic wave emitted by a nucleus. Weakly ionising and very penetrating; reduced by thick lead.",
+   "examiner": "No change in proton or nucleon number."
+  },
+  {
+   "term": "Half-life",
+   "definition": "The time taken for half the nuclei of a radioactive isotope in a sample to decay (or for the activity to halve).",
+   "examiner": "After two half-lives a quarter remains."
+  },
+  {
+   "term": "Background radiation",
+   "definition": "Ionising radiation that is always present, from radon gas, rocks and buildings, food and drink, and cosmic rays.",
+   "examiner": "Subtract the background count before using count-rate data."
+  }
+ ]
+}

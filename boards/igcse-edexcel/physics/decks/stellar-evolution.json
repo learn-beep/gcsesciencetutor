@@ -1,0 +1,33 @@
+{
+ "topic": "stellar-evolution",
+ "name": "Stellar evolution",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Life cycle of a star like the Sun",
+   "definition": "Nebula, protostar, main sequence star, red giant, white dwarf.",
+   "examiner": "More massive stars become red supergiants, then a supernova leaves a neutron star or black hole."
+  },
+  {
+   "term": "Main sequence star",
+   "definition": "A stable star in which the inward force of gravity is balanced by the outward pressure from nuclear fusion of hydrogen into helium.",
+   "examiner": "The Sun is a main sequence star."
+  },
+  {
+   "term": "Supernova",
+   "definition": "The explosion of a red supergiant at the end of its life, leaving a neutron star or a black hole and forming a nebula containing heavier elements.",
+   "examiner": "New stars and planets can form from the nebula."
+  },
+  {
+   "term": "Colour of a star",
+   "definition": "The colour of a star is related to its surface temperature: red stars are cooler, blue stars are hotter.",
+   "examiner": "Edexcel also asks how stars are classified by colour."
+  },
+  {
+   "term": "Absolute magnitude",
+   "definition": "A measure of the brightness of a star as it would appear from a standard distance, so that stars can be compared fairly.",
+   "examiner": "Used on the Hertzsprung–Russell diagram with temperature."
+  }
+ ]
+}

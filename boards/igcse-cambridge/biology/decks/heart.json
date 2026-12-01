@@ -1,0 +1,33 @@
+{
+ "topic": "heart",
+ "name": "Heart",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Coronary heart disease",
+   "definition": "A disease in which layers of fatty material build up in the coronary arteries, narrowing them and reducing the flow of blood, so less oxygen reaches the heart muscle.",
+   "examiner": "Treated with stents, statins or, for faulty valves, a valve replacement."
+  },
+  {
+   "term": "Risk factor",
+   "definition": "Something linked to a greater chance of a disease, such as smoking, obesity or alcohol.",
+   "examiner": "A correlation does not prove the factor causes the disease."
+  },
+  {
+   "term": "Coronary artery",
+   "definition": "An artery that supplies the heart muscle with oxygenated blood. Blockage by fatty deposits causes coronary heart disease.",
+   "examiner": "Risk factors: diet, lack of exercise, stress, smoking, genetic predisposition, age and sex."
+  },
+  {
+   "term": "Atrioventricular valve",
+   "definition": "A valve between an atrium and a ventricle that stops blood flowing back into the atrium when the ventricle contracts.",
+   "examiner": "Semilunar valves stop backflow from the arteries into the ventricles."
+  },
+  {
+   "term": "Septum",
+   "definition": "The wall that separates the left and right sides of the heart, keeping oxygenated and deoxygenated blood apart.",
+   "examiner": "The left ventricle wall is thicker because it pumps blood all round the body."
+  }
+ ]
+}

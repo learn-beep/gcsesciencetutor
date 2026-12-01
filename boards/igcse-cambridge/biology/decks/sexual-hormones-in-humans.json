@@ -1,0 +1,23 @@
+{
+ "topic": "sexual-hormones-in-humans",
+ "name": "Sexual hormones in humans",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Oestrogen",
+   "definition": "A hormone from the ovaries that causes the lining of the uterus to thicken and brings about female secondary sexual characteristics.",
+   "examiner": "Progesterone maintains the lining."
+  },
+  {
+   "term": "Testosterone",
+   "definition": "The hormone from the testes that brings about male secondary sexual characteristics at puberty.",
+   "examiner": "Made in the testes."
+  },
+  {
+   "term": "Progesterone",
+   "definition": "A hormone that maintains the lining of the uterus during the second half of the menstrual cycle and during pregnancy.",
+   "examiner": "A fall in progesterone leads to menstruation."
+  }
+ ]
+}

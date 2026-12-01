@@ -1,0 +1,38 @@
+{
+ "topic": "density-and-pressure",
+ "name": "Density and pressure",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Density",
+   "definition": "Mass per unit volume: ρ = m ÷ V, in kg/m³ or g/cm³.",
+   "examiner": "An object floats in a liquid if its density is lower than the liquid's."
+  },
+  {
+   "term": "Finding the density of an irregular solid",
+   "definition": "Measure the mass on a balance and the volume by the displacement of water in a measuring cylinder; then ρ = m ÷ V.",
+   "examiner": "Volume = final reading − initial reading."
+  },
+  {
+   "term": "Floating and sinking",
+   "definition": "An object sinks in a liquid if its density is greater than the density of the liquid.",
+   "examiner": "Oil floats on water because it is less dense and they do not mix."
+  },
+  {
+   "term": "Pressure",
+   "definition": "Force per unit area: p = F ÷ A, in pascals (N/m²).",
+   "examiner": "A larger area gives a smaller pressure for the same force."
+  },
+  {
+   "term": "Pressure in a liquid",
+   "definition": "Pressure increases with depth and with the density of the liquid: Δp = ρ g Δh.",
+   "examiner": "At a given depth it acts equally in all directions."
+  },
+  {
+   "term": "Pascal",
+   "definition": "The unit of pressure: 1 Pa = 1 N/m².",
+   "examiner": "Convert cm² to m² before calculating: 1 m² = 10 000 cm²."
+  }
+ ]
+}

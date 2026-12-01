@@ -1,0 +1,23 @@
+{
+ "topic": "populations",
+ "name": "Populations",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Population",
+   "definition": "A group of organisms of one species, living in the same area, at the same time.",
+   "examiner": "A community is all the populations of different species in an ecosystem."
+  },
+  {
+   "term": "Community",
+   "definition": "All of the populations of different species in an ecosystem.",
+   "examiner": "An ecosystem is the community and its environment interacting together."
+  },
+  {
+   "term": "Ecosystem",
+   "definition": "A unit containing the community of organisms and their environment, interacting together.",
+   "examiner": "A habitat is the place where an organism lives."
+  }
+ ]
+}

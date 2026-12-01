@@ -1,0 +1,58 @@
+{
+ "topic": "elements-compounds-and-mixtures",
+ "name": "Elements, compounds and mixtures",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Pure substance",
+   "definition": "In chemistry, a single element or compound, not mixed with any other substance.",
+   "examiner": "In everyday language \"pure\" means nothing added."
+  },
+  {
+   "term": "Element",
+   "definition": "A substance made of atoms that all have the same number of protons; it cannot be split into anything simpler by chemical means.",
+   "examiner": "About 118 are known, arranged in the Periodic Table."
+  },
+  {
+   "term": "Compound",
+   "definition": "A substance made of two or more elements chemically combined in fixed proportions.",
+   "examiner": "It can only be separated into its elements by chemical reactions."
+  },
+  {
+   "term": "Mixture",
+   "definition": "Two or more substances not chemically combined, which can be separated by physical methods.",
+   "examiner": "A pure substance melts and boils at fixed temperatures; a mixture does so over a range."
+  },
+  {
+   "term": "Chromatography",
+   "definition": "A method of separating a mixture of soluble substances, such as dyes, using a solvent moving up paper.",
+   "examiner": "Draw the baseline in pencil, with the solvent level below it."
+  },
+  {
+   "term": "Rf value",
+   "definition": "Distance travelled by the substance ÷ distance travelled by the solvent.",
+   "examiner": "Always less than 1, with no unit."
+  },
+  {
+   "term": "Fractional distillation",
+   "definition": "Separating a mixture of liquids with different boiling points by heating and condensing the fractions at different temperatures.",
+   "examiner": "Simple distillation separates a solvent from a solution."
+  },
+  {
+   "term": "Crystallisation",
+   "definition": "Obtaining a soluble solid from its solution: heat to evaporate some water until crystals start to form, leave to cool, filter and dry the crystals.",
+   "examiner": "Do not heat to dryness."
+  },
+  {
+   "term": "Filtration",
+   "definition": "Separating an insoluble solid from a liquid. The solid left on the paper is the residue; the liquid that passes through is the filtrate.",
+   "examiner": "Used after adding excess insoluble base when making a salt."
+  },
+  {
+   "term": "Locating agent",
+   "definition": "A substance sprayed onto a chromatogram to make colourless spots visible.",
+   "examiner": "Used for colourless substances such as amino acids."
+  }
+ ]
+}

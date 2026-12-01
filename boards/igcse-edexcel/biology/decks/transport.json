@@ -1,0 +1,143 @@
+{
+ "topic": "transport",
+ "name": "Transport",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Red blood cell",
+   "definition": "Carries oxygen: contains haemoglobin, has no nucleus and is a biconcave disc for a large surface area.",
+   "examiner": "Haemoglobin binds oxygen in the lungs to form oxyhaemoglobin."
+  },
+  {
+   "term": "Platelet",
+   "definition": "A fragment of a cell that helps blood to clot at a wound.",
+   "examiner": "Clotting stops blood loss and keeps microorganisms out."
+  },
+  {
+   "term": "Vaccination",
+   "definition": "Injecting a small quantity of dead or inactive pathogen, so white blood cells make antibodies; if the real pathogen enters later, antibodies are made quickly.",
+   "examiner": "Herd immunity: when most of a population is vaccinated, the pathogen cannot spread easily."
+  },
+  {
+   "term": "Xylem",
+   "definition": "The tissue that transports water and mineral ions from the roots to the leaves and supports the plant.",
+   "examiner": "Xylem vessels have thick walls strengthened with lignin and no cell contents."
+  },
+  {
+   "term": "Phloem",
+   "definition": "The tissue that transports sucrose and amino acids around the plant.",
+   "examiner": "Movement in phloem can be up or down the plant."
+  },
+  {
+   "term": "Root hair cell",
+   "definition": "A cell with a long extension that gives a large surface area for the uptake of water by osmosis and mineral ions by active transport.",
+   "examiner": "Water then moves through the root cortex to the xylem."
+  },
+  {
+   "term": "Transpiration",
+   "definition": "The loss of water vapour from leaves: water evaporates from the surfaces of mesophyll cells into the air spaces, then diffuses out through the stomata.",
+   "examiner": "Evaporation first, then diffusion: two steps, two marks."
+  },
+  {
+   "term": "Transpiration pull",
+   "definition": "The upward pull on the columns of water in the xylem created as water is lost from the leaves; water molecules are held together by forces of attraction.",
+   "examiner": "Explains how water reaches the top of tall trees."
+  },
+  {
+   "term": "Wilting",
+   "definition": "What happens when a plant loses water faster than it takes it up: cells lose turgor and become flaccid, so leaves and stems droop.",
+   "examiner": "Temperature, wind speed and humidity change the rate of water loss."
+  },
+  {
+   "term": "Translocation",
+   "definition": "The movement of sucrose and amino acids in the phloem from sources to sinks.",
+   "examiner": "A source releases sucrose (a leaf); a sink uses or stores it (a root, fruit or growing tip)."
+  },
+  {
+   "term": "Source and sink",
+   "definition": "A source is a part of the plant that releases sucrose or amino acids; a sink is a part that uses or stores them.",
+   "examiner": "A storage organ can be a sink in summer and a source in spring."
+  },
+  {
+   "term": "Double circulation",
+   "definition": "A system in which blood passes through the heart twice for each complete circuit of the body: once to the lungs and once to the rest of the body.",
+   "examiner": "It keeps the pressure high in the body circuit and lower in the lungs."
+  },
+  {
+   "term": "Coronary artery",
+   "definition": "An artery that supplies the heart muscle with oxygenated blood. Blockage by fatty deposits causes coronary heart disease.",
+   "examiner": "Risk factors: diet, lack of exercise, stress, smoking, genetic predisposition, age and sex."
+  },
+  {
+   "term": "Atrioventricular valve",
+   "definition": "A valve between an atrium and a ventricle that stops blood flowing back into the atrium when the ventricle contracts.",
+   "examiner": "Semilunar valves stop backflow from the arteries into the ventricles."
+  },
+  {
+   "term": "Septum",
+   "definition": "The wall that separates the left and right sides of the heart, keeping oxygenated and deoxygenated blood apart.",
+   "examiner": "The left ventricle wall is thicker because it pumps blood all round the body."
+  },
+  {
+   "term": "Artery",
+   "definition": "A vessel that carries blood away from the heart at high pressure. It has a thick muscular and elastic wall and a narrow lumen.",
+   "examiner": "Arteries have no valves (except leaving the heart)."
+  },
+  {
+   "term": "Vein",
+   "definition": "A vessel that carries blood towards the heart at low pressure. It has a thin wall, a wide lumen and valves to prevent backflow.",
+   "examiner": "Valves are needed because the pressure is low."
+  },
+  {
+   "term": "Capillary",
+   "definition": "A very narrow vessel with a wall one cell thick, where substances are exchanged between the blood and the tissues.",
+   "examiner": "Thin walls give a short diffusion distance."
+  },
+  {
+   "term": "Phagocyte",
+   "definition": "A white blood cell that engulfs and digests pathogens (phagocytosis).",
+   "examiner": "Phagocytes have a lobed nucleus."
+  },
+  {
+   "term": "Lymphocyte",
+   "definition": "A white blood cell that produces antibodies.",
+   "examiner": "Lymphocytes have a large round nucleus."
+  },
+  {
+   "term": "Platelets",
+   "definition": "Cell fragments that help the blood to clot, preventing blood loss and the entry of pathogens.",
+   "examiner": "Clotting turns soluble fibrinogen into insoluble fibrin, which forms a mesh."
+  },
+  {
+   "term": "Plasma",
+   "definition": "The liquid part of blood, which transports blood cells, ions, nutrients, urea, hormones and carbon dioxide.",
+   "examiner": "Mostly water."
+  },
+  {
+   "term": "Antibody",
+   "definition": "A protein made by lymphocytes that binds to a specific antigen, leading to the destruction of the pathogen or marking it for phagocytes.",
+   "examiner": "Each antibody has a shape complementary to one antigen."
+  },
+  {
+   "term": "Antigen",
+   "definition": "A molecule, on the surface of a pathogen for example, that has a specific shape and triggers an immune response.",
+   "examiner": "Each pathogen has its own antigens."
+  },
+  {
+   "term": "Memory cells",
+   "definition": "Cells made after infection or vaccination that give long-term immunity by producing antibodies quickly if the same antigen enters again.",
+   "examiner": "This is why a second infection is dealt with faster and with more antibodies."
+  },
+  {
+   "term": "Water uptake pathway",
+   "definition": "Water enters root hair cells by osmosis, then passes through the root cortex cells into the xylem, and up to the mesophyll cells of the leaf.",
+   "examiner": "Root hair, cortex, xylem, mesophyll: in that order."
+  },
+  {
+   "term": "Osmosis in root hairs",
+   "definition": "Water moves into a root hair cell from the soil because the soil water has a higher water potential than the cell contents.",
+   "examiner": "A partially permeable membrane is needed for osmosis."
+  }
+ ]
+}

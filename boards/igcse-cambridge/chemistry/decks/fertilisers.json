@@ -1,0 +1,23 @@
+{
+ "topic": "fertilisers",
+ "name": "Fertilisers",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "NPK fertiliser",
+   "definition": "A fertiliser supplying nitrogen, phosphorus and potassium to improve plant growth.",
+   "examiner": "Ammonium salts and nitrates are used as fertilisers."
+  },
+  {
+   "term": "Ammonium salts as fertilisers",
+   "definition": "Ammonium salts and nitrates supply the nitrogen that plants need.",
+   "examiner": "Made by neutralising ammonia with an acid."
+  },
+  {
+   "term": "Elements in fertilisers",
+   "definition": "Nitrogen, phosphorus and potassium: the three elements in NPK fertilisers.",
+   "examiner": "Each is needed for improved plant growth."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "alkanes",
+ "name": "Alkanes",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Alkane",
+   "definition": "A saturated hydrocarbon with the general formula CₙH₂ₙ₊₂.",
+   "examiner": "Methane, ethane, propane, butane."
+  },
+  {
+   "term": "Alkanes",
+   "definition": "Saturated hydrocarbons with the general formula CₙH₂ₙ₊₂. They are generally unreactive except for combustion and substitution by chlorine.",
+   "examiner": "Methane, ethane, propane, butane."
+  },
+  {
+   "term": "Substitution reaction",
+   "definition": "A reaction in which one atom is replaced by another. Alkanes react with halogens such as bromine in the presence of ultraviolet radiation.",
+   "examiner": "CH₄ + Br₂ → CH₃Br + HBr."
+  },
+  {
+   "term": "Complete combustion",
+   "definition": "Burning in a plentiful supply of oxygen: a hydrocarbon forms carbon dioxide and water.",
+   "examiner": "CH₄ + 2O₂ → CO₂ + 2H₂O."
+  }
+ ]
+}

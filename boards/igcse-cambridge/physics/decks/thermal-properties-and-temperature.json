@@ -1,0 +1,33 @@
+{
+ "topic": "thermal-properties-and-temperature",
+ "name": "Thermal properties and temperature",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Internal energy",
+   "definition": "The total kinetic energy and potential energy of all the particles in a system.",
+   "examiner": "Heating increases internal energy."
+  },
+  {
+   "term": "Specific heat capacity",
+   "definition": "The energy required per unit mass per unit temperature increase: c = ΔE ÷ (m Δθ), in J/(kg °C).",
+   "examiner": "Water has a high specific heat capacity."
+  },
+  {
+   "term": "Evaporation",
+   "definition": "The escape of the more energetic particles from the surface of a liquid, at any temperature. It cools the liquid that is left.",
+   "examiner": "Boiling happens throughout the liquid at one temperature."
+  },
+  {
+   "term": "Melting and boiling",
+   "definition": "Changes of state at a fixed temperature: energy is supplied without a change in temperature while the state changes.",
+   "examiner": "For water at standard pressure: 0 °C and 100 °C."
+  },
+  {
+   "term": "Thermal expansion",
+   "definition": "The increase in size of a solid, liquid or gas when its temperature rises, because its particles move further apart.",
+   "examiner": "Gases expand most, solids least."
+  }
+ ]
+}

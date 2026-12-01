@@ -14,7 +14,8 @@ import { SUBJECTS, SUB, IG, S } from '../lib/subject';
       <a href="/past-papers/"><Icon name="file" />Past papers</a>
       <a href="/practice/"><Icon name="target" />Practice</a>
       <a href="/practicals/"><Icon name="checklist" />Practicals</a>
-      <a href="/maths-skills/"><Icon name="calculator" />Maths skills</a>
+      {SUB === 'physics' ? <a href="/equations/"><Icon name="book" />Equations</a> : <a href="/calculations/"><Icon name="calculator" />Calculations</a>}
+      <a href="/flashcards/"><Icon name="layers" />Flashcards</a>
       <a href="/tutors/"><Icon name="users" />Tutor</a>
     </nav>
     <button class="search-toggle" type="button" id="search-toggle" aria-expanded="false" aria-controls="search-panel"><Icon name="target" />Search</button>

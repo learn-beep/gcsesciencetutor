@@ -1,0 +1,28 @@
+{
+ "topic": "alloys-and-their-properties",
+ "name": "Alloys and their properties",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Steel",
+   "definition": "An alloy of iron with carbon and other elements: high carbon steel is strong but brittle, low carbon is softer and easily shaped, stainless steel resists corrosion.",
+   "examiner": ""
+  },
+  {
+   "term": "Alloy",
+   "definition": "A mixture of a metal with other elements. Alloys are harder than the pure metal because the different-sized atoms stop the layers sliding over each other.",
+   "examiner": "Brass is copper and zinc; stainless steel is iron with chromium, nickel and carbon."
+  },
+  {
+   "term": "Stainless steel",
+   "definition": "An alloy of iron with other elements such as chromium, nickel and carbon; hard and resistant to rusting, so used for cutlery.",
+   "examiner": "Mild steel is used for car bodies and machinery."
+  },
+  {
+   "term": "Brass",
+   "definition": "An alloy of copper and zinc.",
+   "examiner": "Alloys are mixtures, not compounds."
+  }
+ ]
+}

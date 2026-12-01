@@ -1,0 +1,23 @@
+{
+ "topic": "translocation",
+ "name": "Translocation",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Translocation",
+   "definition": "The movement of sucrose and amino acids in the phloem from sources to sinks.",
+   "examiner": "A source releases sucrose (a leaf); a sink uses or stores it (a root, fruit or growing tip)."
+  },
+  {
+   "term": "Source and sink",
+   "definition": "A source is a part of the plant that releases sucrose or amino acids; a sink is a part that uses or stores them.",
+   "examiner": "A storage organ can be a sink in summer and a source in spring."
+  },
+  {
+   "term": "Sucrose",
+   "definition": "The sugar transported in the phloem.",
+   "examiner": "Glucose is made in photosynthesis and converted to sucrose for transport."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "chromatography",
+ "name": "Chromatography",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Chromatography",
+   "definition": "A method of separating a mixture of soluble substances, such as dyes, using a solvent moving up paper.",
+   "examiner": "Draw the baseline in pencil, with the solvent level below it."
+  },
+  {
+   "term": "Rf value",
+   "definition": "Distance travelled by the substance ÷ distance travelled by the solvent.",
+   "examiner": "Always less than 1, with no unit."
+  },
+  {
+   "term": "Locating agent",
+   "definition": "A substance sprayed onto a chromatogram to make colourless spots visible.",
+   "examiner": "Used for colourless substances such as amino acids."
+  }
+ ]
+}

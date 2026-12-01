@@ -1,0 +1,23 @@
+{
+ "topic": "giant-covalent-structures",
+ "name": "Giant covalent structures",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Giant covalent structure",
+   "definition": "A structure in which a very large number of atoms are joined by strong covalent bonds, as in diamond, graphite and silicon(IV) oxide.",
+   "examiner": "Very high melting point: many strong covalent bonds must be broken."
+  },
+  {
+   "term": "Diamond",
+   "definition": "A form of carbon in which each atom forms four covalent bonds in a giant tetrahedral structure. Very hard; does not conduct electricity.",
+   "examiner": "Used in cutting tools."
+  },
+  {
+   "term": "Graphite",
+   "definition": "A form of carbon in which each atom forms three covalent bonds, making layers of hexagons with weak forces between the layers and delocalised electrons.",
+   "examiner": "Soft and slippery (lubricant) because layers slide; conducts electricity (electrodes) because the delocalised electrons can move."
+  }
+ ]
+}

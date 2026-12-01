@@ -1,0 +1,23 @@
+{
+ "topic": "digestive-system",
+ "name": "Digestive system",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Ingestion",
+   "definition": "Taking substances, such as food and drink, into the body through the mouth.",
+   "examiner": "Then digestion, absorption, assimilation, egestion."
+  },
+  {
+   "term": "Egestion",
+   "definition": "The passing out of food that has not been digested or absorbed, as faeces, through the anus.",
+   "examiner": "Not excretion: faeces are not a product of metabolism."
+  },
+  {
+   "term": "Assimilation",
+   "definition": "The uptake and use of nutrients by cells.",
+   "examiner": "For example, amino acids used to build proteins."
+  }
+ ]
+}

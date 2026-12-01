@@ -1,0 +1,38 @@
+{
+ "topic": "the-nuclear-model-of-the-atom",
+ "name": "The nuclear model of the atom",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Ion",
+   "definition": "An atom that has lost (or gained) outer electrons and so has a charge.",
+   "examiner": "Electrons move to a higher level if they absorb radiation."
+  },
+  {
+   "term": "Nucleus",
+   "definition": "The small, dense, positively charged centre of an atom, containing protons and neutrons.",
+   "examiner": "Evidence: alpha particle scattering by thin metal foil."
+  },
+  {
+   "term": "Isotopes",
+   "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+   "examiner": "Same proton number, different nucleon number."
+  },
+  {
+   "term": "Proton number and nucleon number",
+   "definition": "The proton number Z is the number of protons in the nucleus; the nucleon number A is the number of protons and neutrons together.",
+   "examiner": "Neutrons = A − Z."
+  },
+  {
+   "term": "Nuclear fission",
+   "definition": "The splitting of a large nucleus, such as uranium-235, into two smaller nuclei with the release of energy and neutrons.",
+   "examiner": "The neutrons can cause further fissions: a chain reaction."
+  },
+  {
+   "term": "Nuclear fusion",
+   "definition": "The joining of two small nuclei to form a larger nucleus, with the release of energy. It is the energy source of stars.",
+   "examiner": "It needs very high temperature and pressure because nuclei repel each other."
+  }
+ ]
+}

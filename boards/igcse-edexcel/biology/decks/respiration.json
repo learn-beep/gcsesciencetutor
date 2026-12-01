@@ -1,0 +1,48 @@
+{
+ "topic": "respiration",
+ "name": "Respiration",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "ATP",
+   "definition": "The molecule that provides energy for cells; it is produced in respiration.",
+   "examiner": "Respiration releases energy and uses it to make ATP."
+  },
+  {
+   "term": "Aerobic respiration",
+   "definition": "The chemical reactions in cells that use oxygen to break down nutrient molecules to release energy: glucose + oxygen → carbon dioxide + water.",
+   "examiner": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O."
+  },
+  {
+   "term": "Anaerobic respiration",
+   "definition": "The chemical reactions in cells that break down nutrient molecules to release energy without using oxygen. It releases much less energy per glucose molecule.",
+   "examiner": "In muscles: glucose → lactic acid. In yeast: glucose → alcohol (ethanol) + carbon dioxide."
+  },
+  {
+   "term": "Oxygen debt",
+   "definition": "The extra oxygen needed after vigorous exercise to break down the lactic acid that built up in the muscles.",
+   "examiner": "It is why breathing and heart rate stay high after exercise."
+  },
+  {
+   "term": "Lactic acid",
+   "definition": "The product of anaerobic respiration in muscle cells. It builds up during vigorous exercise.",
+   "examiner": "It is carried in the blood to the liver, where it is broken down using oxygen."
+  },
+  {
+   "term": "Respiration investigation",
+   "definition": "Respiring seeds or small organisms release carbon dioxide and heat; a vacuum flask and thermometer show the temperature rise.",
+   "examiner": "Use dead (boiled) seeds as the control."
+  },
+  {
+   "term": "Uses of energy from respiration",
+   "definition": "Muscle contraction, protein synthesis, cell division, active transport, growth, the passage of nerve impulses and keeping a constant body temperature.",
+   "examiner": "Give uses, not 'for living'."
+  },
+  {
+   "term": "Word equation for aerobic respiration",
+   "definition": "glucose + oxygen → carbon dioxide + water.",
+   "examiner": "Energy is released; do not write it as a product in the equation."
+  }
+ ]
+}

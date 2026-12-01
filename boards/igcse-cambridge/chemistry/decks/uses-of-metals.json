@@ -1,0 +1,23 @@
+{
+ "topic": "uses-of-metals",
+ "name": "Uses of metals",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Uses of aluminium",
+   "definition": "Aircraft (low density), overhead electrical cables (low density and good electrical conductivity) and food containers (resistant to corrosion).",
+   "examiner": "Link each use to a property."
+  },
+  {
+   "term": "Uses of copper",
+   "definition": "Electrical wiring, because it is a good conductor of electricity and is ductile.",
+   "examiner": "Also used for water pipes and cooking pans."
+  },
+  {
+   "term": "Uses of mild steel and stainless steel",
+   "definition": "Mild steel: car bodies and machinery (hard and strong). Stainless steel: cutlery and chemical plant (hard and resistant to rusting).",
+   "examiner": "Link each use to the property."
+  }
+ ]
+}

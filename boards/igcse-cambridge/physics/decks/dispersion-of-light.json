@@ -1,0 +1,23 @@
+{
+ "topic": "dispersion-of-light",
+ "name": "Dispersion of light",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Dispersion",
+   "definition": "The splitting of white light into its colours by a glass prism, because each colour is refracted by a different amount.",
+   "examiner": "Red is refracted least and violet most."
+  },
+  {
+   "term": "Visible spectrum",
+   "definition": "Red, orange, yellow, green, blue, indigo, violet, in order of increasing frequency and decreasing wavelength.",
+   "examiner": "Red has the longest wavelength."
+  },
+  {
+   "term": "Monochromatic light",
+   "definition": "Light of a single frequency (one colour).",
+   "examiner": "A laser gives monochromatic light."
+  }
+ ]
+}

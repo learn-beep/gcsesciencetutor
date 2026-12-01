@@ -1,0 +1,48 @@
+{
+ "topic": "mains-electricity",
+ "name": "Mains electricity",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Direct current (dc)",
+   "definition": "Current that flows in one direction only, such as from a cell or battery.",
+   "examiner": "dc p.d. is constant."
+  },
+  {
+   "term": "Alternating current (ac)",
+   "definition": "Current that repeatedly reverses direction.",
+   "examiner": "UK mains is 230 V at 50 Hz."
+  },
+  {
+   "term": "Watt",
+   "definition": "A power of one joule per second.",
+   "examiner": "A 100 W motor transfers 100 J every second."
+  },
+  {
+   "term": "Direct and alternating current",
+   "definition": "Direct current (d.c.) flows in one direction only; alternating current (a.c.) repeatedly reverses direction.",
+   "examiner": "Cells give d.c.; the mains gives a.c."
+  },
+  {
+   "term": "Kilowatt-hour",
+   "definition": "The energy transferred by a 1 kW appliance in 1 hour. Energy in kWh = power in kW × time in hours.",
+   "examiner": "Cost = number of kWh × price per kWh."
+  },
+  {
+   "term": "Fuse",
+   "definition": "A thin wire that melts and breaks the circuit if the current is too high, protecting the wiring from overheating.",
+   "examiner": "Choose a fuse rating just above the normal working current."
+  },
+  {
+   "term": "Earth wire",
+   "definition": "A wire that connects the metal case of an appliance to earth, so that if the live wire touches the case a large current flows and the fuse melts.",
+   "examiner": "Double-insulated appliances have a plastic case and need no earth wire."
+  },
+  {
+   "term": "Circuit breaker",
+   "definition": "A switch that opens automatically when the current is too high. It works faster than a fuse and can be reset.",
+   "examiner": "Fuses and switches go in the live wire."
+  }
+ ]
+}

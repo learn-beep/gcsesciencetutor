@@ -1,0 +1,28 @@
+{
+ "topic": "naming-organic-compounds",
+ "name": "Naming organic compounds",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Alcohol",
+   "definition": "Contains the –OH functional group; methanol, ethanol, propanol, butanol.",
+   "examiner": ""
+  },
+  {
+   "term": "Carboxylic acid",
+   "definition": "Contains the –COOH functional group; methanoic, ethanoic, propanoic, butanoic acid.",
+   "examiner": ""
+  },
+  {
+   "term": "Naming organic compounds",
+   "definition": "The stem gives the number of carbon atoms (meth 1, eth 2, prop 3, but 4) and the ending gives the series: -ane, -ene, -anol, -anoic acid.",
+   "examiner": "Number the position of a double bond or –OH group: but-1-ene, propan-2-ol."
+  },
+  {
+   "term": "Displayed formula",
+   "definition": "A formula that shows every atom and every bond in a molecule.",
+   "examiner": "Draw every C–H bond; do not write CH₃."
+  }
+ ]
+}

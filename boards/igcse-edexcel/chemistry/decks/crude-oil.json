@@ -1,0 +1,53 @@
+{
+ "topic": "crude-oil",
+ "name": "Crude oil",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Sulfur dioxide",
+   "definition": "Formed when sulfur impurities in fuels burn; causes respiratory problems and acid rain.",
+   "examiner": "Acid rain damages buildings and kills plants."
+  },
+  {
+   "term": "Oxides of nitrogen",
+   "definition": "Formed when nitrogen and oxygen from the air react at the high temperatures in engines; cause respiratory problems and acid rain.",
+   "examiner": "The nitrogen comes from the air, not the fuel."
+  },
+  {
+   "term": "Crude oil",
+   "definition": "A finite resource, a mixture of many hydrocarbons, formed from the remains of plankton buried in mud.",
+   "examiner": "Mostly alkanes."
+  },
+  {
+   "term": "Viscosity",
+   "definition": "How thick (resistant to flow) a liquid is; it increases with the size of the molecule.",
+   "examiner": "Larger molecules: higher boiling point, more viscous, less flammable."
+  },
+  {
+   "term": "Fractional distillation of crude oil",
+   "definition": "Crude oil is heated and its vapours rise up a column that is hot at the bottom and cooler at the top; fractions condense at different heights according to their boiling points.",
+   "examiner": "Longer chains: higher boiling point, more viscous, darker, less flammable."
+  },
+  {
+   "term": "Fractions of crude oil",
+   "definition": "Refinery gas, gasoline (petrol), naphtha, kerosene, diesel (gas oil), fuel oil and bitumen.",
+   "examiner": "Know one use of each: kerosene is jet fuel, bitumen makes roads."
+  },
+  {
+   "term": "Fossil fuels",
+   "definition": "Coal, natural gas and petroleum (crude oil). Methane is the main constituent of natural gas.",
+   "examiner": "Burning them releases carbon dioxide."
+  },
+  {
+   "term": "Cracking",
+   "definition": "Breaking long-chain alkanes into shorter alkanes and alkenes, using a high temperature and a catalyst.",
+   "examiner": "Needed because there is more demand for short-chain fractions; it also makes alkenes for polymers."
+  },
+  {
+   "term": "Incomplete combustion",
+   "definition": "Burning in a limited supply of oxygen, producing carbon monoxide and soot (carbon) as well as water.",
+   "examiner": "Carbon monoxide is poisonous because it reduces the capacity of the blood to carry oxygen."
+  }
+ ]
+}

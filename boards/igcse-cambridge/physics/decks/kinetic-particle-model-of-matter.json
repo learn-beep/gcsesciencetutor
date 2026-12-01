@@ -1,0 +1,33 @@
+{
+ "topic": "kinetic-particle-model-of-matter",
+ "name": "Kinetic particle model of matter",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Particle model",
+   "definition": "Solids: particles close, regular, vibrate. Liquids: close, random, move past each other. Gases: far apart, random, fast.",
+   "examiner": "Explain density differences using it."
+  },
+  {
+   "term": "Brownian motion",
+   "definition": "The random movement of small visible particles, such as smoke particles, caused by collisions with fast-moving, much lighter, invisible molecules.",
+   "examiner": "It is evidence for the kinetic particle model."
+  },
+  {
+   "term": "Gas pressure",
+   "definition": "The force per unit area caused by gas particles colliding with the walls of the container.",
+   "examiner": "Higher temperature: particles move faster and collide harder and more often."
+  },
+  {
+   "term": "Absolute zero",
+   "definition": "The lowest possible temperature, −273 °C (0 K), at which particles have the least kinetic energy.",
+   "examiner": "Temperature in K = temperature in °C + 273."
+  },
+  {
+   "term": "Boyle's law",
+   "definition": "For a fixed mass of gas at constant temperature, pressure × volume is constant: p₁V₁ = p₂V₂.",
+   "examiner": "Halving the volume doubles the pressure."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "topic": "sexual-reproduction",
+ "name": "Sexual reproduction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Gamete",
+   "definition": "A sex cell with half the normal number of chromosomes.",
+   "examiner": "Human gametes have 23 chromosomes."
+  },
+  {
+   "term": "Sexual reproduction",
+   "definition": "A process involving the fusion of the nuclei of two gametes to form a zygote, producing offspring that are genetically different from each other.",
+   "examiner": "Fusion of gamete nuclei is fertilisation."
+  },
+  {
+   "term": "Zygote",
+   "definition": "The cell formed when the nuclei of a male and a female gamete fuse at fertilisation. It is diploid.",
+   "examiner": "It divides by mitosis to form an embryo."
+  },
+  {
+   "term": "Haploid",
+   "definition": "Having one set of chromosomes, as in gametes. Human gametes have 23 chromosomes.",
+   "examiner": "Diploid cells have two sets: 46 in humans."
+  }
+ ]
+}

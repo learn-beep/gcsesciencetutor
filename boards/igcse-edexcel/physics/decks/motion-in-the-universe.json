@@ -1,0 +1,33 @@
+{
+ "topic": "motion-in-the-universe",
+ "name": "Motion in the universe",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Solar system",
+   "definition": "One star (the Sun), eight planets, dwarf planets and natural satellites (moons); part of the Milky Way galaxy.",
+   "examiner": ""
+  },
+  {
+   "term": "Orbit",
+   "definition": "The curved path of one body around another, held by gravitational force. Planets orbit the Sun; moons orbit planets.",
+   "examiner": "Comets have very elliptical orbits and move fastest near the Sun."
+  },
+  {
+   "term": "Orbital speed",
+   "definition": "v = 2πr ÷ T, where r is the orbital radius and T the orbital period.",
+   "examiner": "Use the same units for r and v."
+  },
+  {
+   "term": "Gravitational field strength of a planet",
+   "definition": "It depends on the planet's mass (and radius), so the same object has a different weight on different planets.",
+   "examiner": "The Sun's gravitational field decreases with distance, so outer planets move more slowly."
+  },
+  {
+   "term": "Galaxy",
+   "definition": "A large collection of billions of stars. The Universe is a large collection of billions of galaxies; our Solar System is in the Milky Way galaxy.",
+   "examiner": "Solar System, galaxy, Universe: in order of size."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "topic": "active-transport",
+ "name": "Active transport",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Active transport",
+   "definition": "The movement of particles through a cell membrane from a region of lower concentration to a region of higher concentration, against a concentration gradient, using energy from respiration.",
+   "examiner": "Root hair cells take up mineral ions this way."
+  },
+  {
+   "term": "Protein carrier",
+   "definition": "A protein in the cell membrane that moves molecules or ions across the membrane during active transport.",
+   "examiner": "Carriers need energy released by respiration."
+  },
+  {
+   "term": "Ion uptake by root hairs",
+   "definition": "Root hair cells take up mineral ions from the soil by active transport, against the concentration gradient, using energy from respiration.",
+   "examiner": "Waterlogged soil has little oxygen, so less respiration and less ion uptake."
+  }
+ ]
+}

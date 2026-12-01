@@ -76,7 +76,8 @@
    "hint": "Paper 1P and 1PR questions are also Science (Double Award) questions; Paper 2P and 2PR are Physics only.",
    "boundaryTile": "Grade calculators for Physics and for Science (Double Award), and the 2027 exam dates",
    "boundaryIntro": "Pearson adds the raw marks from Paper 1 (110) and Paper 2 (70) and sets the grade boundaries on the total out of 180. The R papers have their own boundaries.",
-   "longNote": "Edexcel International GCSE science answers are marked point by point, not by levels: each mark in the mark scheme is one creditworthy point, and the scheme lists more points than there are marks. A six-mark discuss, describe or explain question needs six separate, correct points; design-an-investigation questions give marks for the variable changed, the measurement, the controls, repeats and how the results are used."
+   "longNote": "Edexcel International GCSE science answers are marked point by point, not by levels: each mark in the mark scheme is one creditworthy point, and the scheme lists more points than there are marks. A six-mark discuss, describe or explain question needs six separate, correct points; design-an-investigation questions give marks for the variable changed, the measurement, the controls, repeats and how the results are used.",
+   "calcNote": "Pearson prints a short list of formulae at the front of each paper: those are marked Given in the exam, and every other equation here has to be learned. Equations marked Physics only are needed for Paper 2 only."
   }
  },
  "overrides": "../../_igcse/overrides",

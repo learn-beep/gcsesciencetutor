@@ -1,0 +1,23 @@
+{
+ "topic": "concept-and-uses-of-classification-systems",
+ "name": "Concept and uses of classification systems",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Species",
+   "definition": "A group of organisms that can reproduce to produce fertile offspring.",
+   "examiner": "'Fertile' is the word that earns the mark."
+  },
+  {
+   "term": "Binomial system",
+   "definition": "An internationally agreed system in which the scientific name of an organism is made up of two parts showing the genus and the species.",
+   "examiner": "Genus has a capital letter, species does not: Homo sapiens."
+  },
+  {
+   "term": "Dichotomous key",
+   "definition": "A key that identifies an organism through a series of questions, each with two possible answers, based on visible features.",
+   "examiner": "Use features you can see in the picture, not behaviour or habitat."
+  }
+ ]
+}

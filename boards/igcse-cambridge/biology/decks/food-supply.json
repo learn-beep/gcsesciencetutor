@@ -1,0 +1,23 @@
+{
+ "topic": "food-supply",
+ "name": "Food supply",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Monoculture",
+   "definition": "Growing a large area of a single crop. It can reduce biodiversity and encourage pests and disease.",
+   "examiner": "Intensive farming raises yield but has environmental costs."
+  },
+  {
+   "term": "Fertiliser",
+   "definition": "A substance added to soil to supply mineral ions such as nitrates, increasing crop yield.",
+   "examiner": "Excess fertiliser can be washed into water and cause eutrophication."
+  },
+  {
+   "term": "Pesticide",
+   "definition": "A chemical that kills pests of crops. Insecticides kill insects; herbicides kill weeds.",
+   "examiner": "Biological control uses a natural predator or parasite of the pest instead."
+  }
+ ]
+}

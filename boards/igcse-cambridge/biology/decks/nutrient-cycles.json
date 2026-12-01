@@ -1,0 +1,28 @@
+{
+ "topic": "nutrient-cycles",
+ "name": "Nutrient cycles",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Decomposition",
+   "definition": "The breakdown of dead material by microorganisms.",
+   "examiner": ""
+  },
+  {
+   "term": "Nitrogen fixation",
+   "definition": "The conversion of nitrogen gas from the air into nitrogen compounds, by nitrogen-fixing bacteria in the soil or in root nodules, or by lightning.",
+   "examiner": "Nitrifying bacteria turn ammonium ions into nitrates; denitrifying bacteria turn nitrates into nitrogen gas."
+  },
+  {
+   "term": "Nitrification",
+   "definition": "The conversion of ammonium ions to nitrites and then nitrates by nitrifying bacteria in the soil.",
+   "examiner": "Plants absorb nitrates to make amino acids."
+  },
+  {
+   "term": "Carbon cycle",
+   "definition": "The movement of carbon between the air, organisms and fossil fuels by photosynthesis, respiration, feeding, decomposition and combustion.",
+   "examiner": "Photosynthesis is the only process that removes carbon dioxide from the air."
+  }
+ ]
+}

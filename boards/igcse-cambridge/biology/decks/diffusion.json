@@ -1,0 +1,23 @@
+{
+ "topic": "diffusion",
+ "name": "Diffusion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Diffusion",
+   "definition": "The net movement of particles from a region of their higher concentration to a region of their lower concentration, down a concentration gradient, as a result of their random movement.",
+   "examiner": "'Net' and 'down a concentration gradient' are the marking points."
+  },
+  {
+   "term": "Concentration gradient",
+   "definition": "The difference in concentration of a substance between two regions.",
+   "examiner": "The steeper the gradient, the faster the rate of diffusion."
+  },
+  {
+   "term": "Surface area to volume ratio",
+   "definition": "The surface area of an object divided by its volume. Small objects have a large ratio, so substances diffuse in and out quickly.",
+   "examiner": "Large organisms need exchange surfaces and transport systems because their ratio is small."
+  }
+ ]
+}

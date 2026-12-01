@@ -1,0 +1,23 @@
+{
+ "topic": "hormones",
+ "name": "Hormones",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Glucagon",
+   "definition": "A hormone from the pancreas that causes glycogen to be converted to glucose and released into the blood.",
+   "examiner": ""
+  },
+  {
+   "term": "Hormone",
+   "definition": "A chemical substance produced by a gland and carried by the blood, which alters the activity of one or more specific target organs.",
+   "examiner": "Hormonal control is slower and longer lasting than nervous control."
+  },
+  {
+   "term": "Adrenaline",
+   "definition": "A hormone from the adrenal glands released in 'fight or flight' situations. It increases breathing rate and heart rate and widens the pupils.",
+   "examiner": "It also raises blood glucose concentration."
+  }
+ ]
+}

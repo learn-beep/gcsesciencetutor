@@ -1,0 +1,33 @@
+{
+ "topic": "homeostasis",
+ "name": "Homeostasis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Insulin",
+   "definition": "A hormone from the pancreas that causes glucose to move from the blood into cells; in liver and muscle, glucose is converted to glycogen for storage.",
+   "examiner": "Released when blood glucose is too high."
+  },
+  {
+   "term": "Type 1 diabetes",
+   "definition": "The pancreas does not make enough insulin, so blood glucose can rise uncontrollably; treated with insulin injections.",
+   "examiner": "Usually starts in childhood."
+  },
+  {
+   "term": "Negative feedback",
+   "definition": "When a level changes from normal, a response brings it back to normal.",
+   "examiner": ""
+  },
+  {
+   "term": "Homeostasis",
+   "definition": "The maintenance of a constant internal environment.",
+   "examiner": "Body temperature and blood glucose concentration are the usual examples."
+  },
+  {
+   "term": "Vasodilation",
+   "definition": "Widening of the arterioles supplying the skin surface capillaries, so more blood flows near the surface and more heat is lost.",
+   "examiner": "Vasoconstriction is the opposite. Blood vessels do not move up or down."
+  }
+ ]
+}

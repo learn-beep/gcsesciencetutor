@@ -1,0 +1,23 @@
+{
+ "topic": "xylem-and-phloem",
+ "name": "Xylem and phloem",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Xylem",
+   "definition": "The tissue that transports water and mineral ions from the roots to the leaves and supports the plant.",
+   "examiner": "Xylem vessels have thick walls strengthened with lignin and no cell contents."
+  },
+  {
+   "term": "Phloem",
+   "definition": "The tissue that transports sucrose and amino acids around the plant.",
+   "examiner": "Movement in phloem can be up or down the plant."
+  },
+  {
+   "term": "Position of xylem and phloem",
+   "definition": "In a root the xylem is in the centre; in a stem the vascular bundles are arranged in a ring with xylem on the inside; in a leaf they form the veins.",
+   "examiner": "Be ready to label them on a cross-section."
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "topic": "forces-movement-shape-and-momentum",
+ "name": "Forces, movement, shape and momentum",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Extension",
+   "definition": "The increase in length of a spring from its original length.",
+   "examiner": "Measure extension, not total length."
+  },
+  {
+   "term": "Scalar",
+   "definition": "A quantity with magnitude only, such as speed, distance, mass or energy.",
+   "examiner": ""
+  },
+  {
+   "term": "Principle of moments",
+   "definition": "For an object in balance, the total clockwise moment about a pivot equals the total anticlockwise moment.",
+   "examiner": ""
+  },
+  {
+   "term": "Safety features",
+   "definition": "Air bags, seat belts, crumple zones and helmets increase the time of impact, reducing the rate of change of momentum and so the force.",
+   "examiner": ""
+  },
+  {
+   "term": "Newton's third law",
+   "definition": "Whenever two objects interact, the forces they exert on each other are equal and opposite.",
+   "examiner": "The two forces act on different objects."
+  },
+  {
+   "term": "Stopping distance",
+   "definition": "Thinking distance + braking distance.",
+   "examiner": "For a given braking force, the greater the speed, the greater the stopping distance."
+  },
+  {
+   "term": "Thinking distance",
+   "definition": "The distance travelled during the driver's reaction time.",
+   "examiner": "Increased by tiredness, drugs, alcohol and distractions."
+  },
+  {
+   "term": "Braking distance",
+   "definition": "The distance travelled under the braking force.",
+   "examiner": "Increased by wet or icy roads and poor brakes or tyres."
+  },
+  {
+   "term": "Reaction time",
+   "definition": "Typically 0.2 s to 0.9 s.",
+   "examiner": "Measured with the ruler-drop test."
+  },
+  {
+   "term": "Vector",
+   "definition": "A quantity that has both magnitude and direction, such as force, weight, velocity, acceleration and momentum.",
+   "examiner": "Draw vectors as arrows: length for size, direction for direction."
+  },
+  {
+   "term": "Weight",
+   "definition": "The gravitational force on an object that has mass: W = m g.",
+   "examiner": "Mass is measured in kg, weight in N."
+  },
+  {
+   "term": "Mass",
+   "definition": "A measure of the quantity of matter in an object at rest relative to the observer.",
+   "examiner": "Mass does not change with location; weight does."
+  },
+  {
+   "term": "Gravitational field strength",
+   "definition": "The force per unit mass, g = W ÷ m, in N/kg. On Earth it is about 10 N/kg.",
+   "examiner": "It is equal to the acceleration of free fall, 10 m/s²."
+  },
+  {
+   "term": "Resultant force",
+   "definition": "The single force that has the same effect as all the forces acting on an object. It changes the velocity of the object: F = m a.",
+   "examiner": "No resultant force means no change in velocity."
+  },
+  {
+   "term": "Friction",
+   "definition": "A force between two surfaces that opposes motion and results in heating. Drag is friction in a liquid or gas; air resistance is drag in air.",
+   "examiner": "Friction acts in the opposite direction to the motion."
+  },
+  {
+   "term": "Hooke's law",
+   "definition": "The extension of a spring is directly proportional to the force applied, up to the limit of proportionality.",
+   "examiner": "Spring constant k = F ÷ x, the force per unit extension."
+  },
+  {
+   "term": "Moment",
+   "definition": "The turning effect of a force: moment = force × perpendicular distance from the pivot, in N m.",
+   "examiner": "For equilibrium, sum of clockwise moments = sum of anticlockwise moments, and there is no resultant force."
+  },
+  {
+   "term": "Centre of gravity",
+   "definition": "The point through which all of an object's weight can be considered to act.",
+   "examiner": "A lower centre of gravity and a wider base make an object more stable."
+  },
+  {
+   "term": "Terminal velocity",
+   "definition": "The constant velocity reached by a falling object when air resistance equals its weight, so the resultant force is zero.",
+   "examiner": "Explain it in steps: weight greater at first, speed rises, resistance rises, forces balance."
+  },
+  {
+   "term": "Momentum",
+   "definition": "Mass × velocity: p = m v, in kg m/s.",
+   "examiner": "Momentum is a vector, so direction matters."
+  },
+  {
+   "term": "Impulse",
+   "definition": "Force × time for which the force acts, which equals the change in momentum: F Δt = Δ(m v).",
+   "examiner": "Resultant force = change in momentum per unit time."
+  },
+  {
+   "term": "Conservation of momentum",
+   "definition": "In a collision or explosion the total momentum before equals the total momentum after, provided no external force acts.",
+   "examiner": "Take one direction as positive."
+  }
+ ]
+}

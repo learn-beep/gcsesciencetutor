@@ -1,0 +1,88 @@
+{
+ "topic": "reproduction",
+ "name": "Reproduction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Gamete",
+   "definition": "A sex cell with half the normal number of chromosomes.",
+   "examiner": "Human gametes have 23 chromosomes."
+  },
+  {
+   "term": "Asexual reproduction",
+   "definition": "A process resulting in the production of genetically identical offspring from one parent.",
+   "examiner": "No gametes and no fertilisation."
+  },
+  {
+   "term": "Sexual reproduction",
+   "definition": "A process involving the fusion of the nuclei of two gametes to form a zygote, producing offspring that are genetically different from each other.",
+   "examiner": "Fusion of gamete nuclei is fertilisation."
+  },
+  {
+   "term": "Zygote",
+   "definition": "The cell formed when the nuclei of a male and a female gamete fuse at fertilisation. It is diploid.",
+   "examiner": "It divides by mitosis to form an embryo."
+  },
+  {
+   "term": "Haploid",
+   "definition": "Having one set of chromosomes, as in gametes. Human gametes have 23 chromosomes.",
+   "examiner": "Diploid cells have two sets: 46 in humans."
+  },
+  {
+   "term": "Pollination",
+   "definition": "The transfer of pollen grains from an anther to a stigma.",
+   "examiner": "Self-pollination is within the same flower or plant; cross-pollination is to a different plant of the same species."
+  },
+  {
+   "term": "Germination",
+   "definition": "The start of growth of a seed, which needs water, oxygen and a suitable temperature.",
+   "examiner": "Light is not needed for germination."
+  },
+  {
+   "term": "Anther and stigma",
+   "definition": "The anther makes pollen grains; the stigma is the part of the carpel that receives pollen.",
+   "examiner": "Wind-pollinated flowers have anthers and feathery stigmas hanging outside the flower."
+  },
+  {
+   "term": "Placenta",
+   "definition": "The organ that exchanges substances between the mother's blood and the fetus's blood: oxygen and nutrients in, carbon dioxide and urea out.",
+   "examiner": "The two bloods do not mix."
+  },
+  {
+   "term": "Amniotic fluid",
+   "definition": "The fluid around the fetus that protects it by cushioning it from knocks.",
+   "examiner": "Held in by the amniotic sac."
+  },
+  {
+   "term": "Fertilisation",
+   "definition": "The fusion of the nuclei of a male gamete (sperm) and a female gamete (egg cell). In humans it happens in the oviduct.",
+   "examiner": "The result is a zygote."
+  },
+  {
+   "term": "Oestrogen",
+   "definition": "A hormone from the ovaries that causes the lining of the uterus to thicken and brings about female secondary sexual characteristics.",
+   "examiner": "Progesterone maintains the lining."
+  },
+  {
+   "term": "Testosterone",
+   "definition": "The hormone from the testes that brings about male secondary sexual characteristics at puberty.",
+   "examiner": "Made in the testes."
+  },
+  {
+   "term": "Progesterone",
+   "definition": "A hormone that maintains the lining of the uterus during the second half of the menstrual cycle and during pregnancy.",
+   "examiner": "A fall in progesterone leads to menstruation."
+  },
+  {
+   "term": "Advantages of asexual reproduction",
+   "definition": "Only one parent is needed, it is fast, and all offspring have the parent's successful features.",
+   "examiner": "Disadvantage: no genetic variation, so a disease or change in conditions can affect them all."
+  },
+  {
+   "term": "Examples of asexual reproduction",
+   "definition": "Bacteria dividing in two, runners in strawberry plants, tubers in potatoes and cuttings taken by growers.",
+   "examiner": "The offspring are clones of the parent."
+  }
+ ]
+}

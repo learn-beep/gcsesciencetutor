@@ -1,0 +1,23 @@
+{
+ "topic": "pollution",
+ "name": "Pollution",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Pollution",
+   "definition": "Harmful substances released into the land, water or air, such as sewage, fertiliser, toxic chemicals, smoke and acidic gases.",
+   "examiner": "Pollution kills plants and animals, reducing biodiversity."
+  },
+  {
+   "term": "Eutrophication",
+   "definition": "Excess nitrate or phosphate in water causes rapid growth of algae; the algae die, decomposers respire aerobically and multiply, dissolved oxygen falls and fish die.",
+   "examiner": "Tell it as a sequence, in order."
+  },
+  {
+   "term": "Greenhouse gas",
+   "definition": "A gas, such as carbon dioxide or methane, that absorbs heat radiated from the Earth and so contributes to the enhanced greenhouse effect and climate change.",
+   "examiner": "Methane comes from cattle and rice fields."
+  }
+ ]
+}

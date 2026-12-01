@@ -1,0 +1,43 @@
+{
+ "topic": "acids-alkalis-and-titrations",
+ "name": "Acids, alkalis and titrations",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "pH scale",
+   "definition": "A scale from 0 to 14 measuring how acidic or alkaline a solution is.",
+   "examiner": "Measure with universal indicator or a pH probe."
+  },
+  {
+   "term": "Acid",
+   "definition": "A substance that is a source of hydrogen ions, H⁺, in aqueous solution; a proton donor.",
+   "examiner": "Acids have a pH below 7."
+  },
+  {
+   "term": "Alkali",
+   "definition": "A soluble base; a source of hydroxide ions, OH⁻, in aqueous solution.",
+   "examiner": "Alkalis have a pH above 7."
+  },
+  {
+   "term": "Neutralisation",
+   "definition": "The reaction between an acid and a base. In solution: H⁺(aq) + OH⁻(aq) → H₂O(l).",
+   "examiner": "Acid + alkali → salt + water."
+  },
+  {
+   "term": "Titration",
+   "definition": "A method of finding the volume of one solution that exactly reacts with a known volume of another, using a burette, a volumetric pipette and an indicator.",
+   "examiner": "Repeat until results are concordant; swirl and add drop by drop near the end-point."
+  },
+  {
+   "term": "Indicator",
+   "definition": "A substance that changes colour with pH. Methyl orange is red in acid and yellow in alkali; phenolphthalein is colourless in acid and pink in alkali; litmus is red in acid and blue in alkali.",
+   "examiner": "Universal indicator is not used for titrations because its colour changes gradually."
+  },
+  {
+   "term": "End-point",
+   "definition": "The point in a titration at which the indicator just changes colour, showing the acid and alkali have exactly reacted.",
+   "examiner": "Read the burette at the bottom of the meniscus."
+  }
+ ]
+}

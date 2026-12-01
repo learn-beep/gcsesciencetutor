@@ -1,0 +1,28 @@
+{
+ "topic": "tropic-responses",
+ "name": "Tropic responses",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Gravitropism",
+   "definition": "Growth of a plant in response to gravity (also called geotropism).",
+   "examiner": "In roots, more auxin on the lower side slows growth there, so the root bends downwards."
+  },
+  {
+   "term": "Phototropism",
+   "definition": "A response in which parts of a plant grow towards or away from the direction of the light source.",
+   "examiner": "Shoots are positively phototropic."
+  },
+  {
+   "term": "Gravitropism (geotropism)",
+   "definition": "A response in which parts of a plant grow towards or away from gravity.",
+   "examiner": "Roots grow towards gravity; shoots grow away from it."
+  },
+  {
+   "term": "Auxin",
+   "definition": "A plant growth substance made in the shoot tip. It moves to the shaded side of a shoot and makes the cells there elongate more, so the shoot bends towards the light.",
+   "examiner": "Unequal distribution of auxin causes unequal growth."
+  }
+ ]
+}

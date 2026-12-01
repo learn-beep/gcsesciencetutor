@@ -1,0 +1,23 @@
+{
+ "topic": "electromotive-force-and-potential-difference",
+ "name": "Electromotive force and potential difference",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Potential difference",
+   "definition": "The work done per unit charge in moving charge through a component: V = W ÷ Q, in volts.",
+   "examiner": "Measured with a voltmeter connected in parallel."
+  },
+  {
+   "term": "Electromotive force (e.m.f.)",
+   "definition": "The electrical work done by a source in moving a unit charge around a complete circuit: E = W ÷ Q, in volts.",
+   "examiner": "1 V = 1 J/C."
+  },
+  {
+   "term": "Voltmeter",
+   "definition": "An instrument for measuring potential difference, connected in parallel with the component.",
+   "examiner": "Ammeters go in series."
+  }
+ ]
+}

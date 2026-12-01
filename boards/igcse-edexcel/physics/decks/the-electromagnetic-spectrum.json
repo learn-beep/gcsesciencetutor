@@ -1,0 +1,38 @@
+{
+ "topic": "the-electromagnetic-spectrum",
+ "name": "The electromagnetic spectrum",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Radio waves",
+   "definition": "Produced by oscillations in electrical circuits; when absorbed they can create an alternating current in a circuit.",
+   "examiner": ""
+  },
+  {
+   "term": "Electromagnetic spectrum",
+   "definition": "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays, in order of increasing frequency and decreasing wavelength.",
+   "examiner": "All travel at the same speed in a vacuum: 3.0 × 10⁸ m/s."
+  },
+  {
+   "term": "Dangers of electromagnetic waves",
+   "definition": "Microwaves heat body tissue; infrared causes skin burns; ultraviolet damages surface cells and eyes and can cause skin cancer and blindness; X-rays and gamma rays cause mutation and cancer.",
+   "examiner": "Higher frequency means more energy and more danger."
+  },
+  {
+   "term": "Uses of electromagnetic waves",
+   "definition": "Radio: broadcasting. Microwaves: cooking and satellite links. Infrared: heaters and night vision. Visible: optical fibres and photography. Ultraviolet: fluorescent lamps. X-rays: imaging. Gamma: sterilising.",
+   "examiner": "Learn one use and one hazard for each region."
+  },
+  {
+   "term": "Infrared and ultraviolet",
+   "definition": "Infrared is next to red light and is felt as heat; ultraviolet is beyond violet and causes sunburn.",
+   "examiner": "Both are invisible to the eye."
+  },
+  {
+   "term": "Speed of electromagnetic waves",
+   "definition": "All electromagnetic waves travel at the same speed in free space (a vacuum).",
+   "examiner": "They are all transverse waves."
+  }
+ ]
+}

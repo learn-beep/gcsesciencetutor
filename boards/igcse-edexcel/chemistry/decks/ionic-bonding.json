@@ -1,0 +1,28 @@
+{
+ "topic": "ionic-bonding",
+ "name": "Ionic bonding",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Dot and cross diagram",
+   "definition": "A diagram showing the electrons in the outer shells of the atoms or ions, with each atom's electrons drawn as dots or crosses.",
+   "examiner": "Show the charge on each ion in brackets."
+  },
+  {
+   "term": "Ion",
+   "definition": "A charged particle formed when an atom or group of atoms loses or gains electrons.",
+   "examiner": "Metals form positive ions (cations); non-metals form negative ions (anions)."
+  },
+  {
+   "term": "Ionic bond",
+   "definition": "The strong electrostatic attraction between oppositely charged ions.",
+   "examiner": "Formed by the transfer of electrons from a metal atom to a non-metal atom."
+  },
+  {
+   "term": "Giant ionic lattice",
+   "definition": "A regular arrangement of alternating positive and negative ions held by strong electrostatic forces in all directions.",
+   "examiner": "High melting point; conducts electricity only when molten or in solution, because then the ions can move."
+  }
+ ]
+}

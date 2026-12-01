@@ -1,0 +1,23 @@
+{
+ "topic": "diffusion",
+ "name": "Diffusion",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Diffusion",
+   "definition": "The spreading out of particles from a region of higher concentration to a region of lower concentration by their random movement.",
+   "examiner": "Gases with a lower relative molecular mass diffuse faster: ammonia moves further than hydrogen chloride."
+  },
+  {
+   "term": "Rate of diffusion of gases",
+   "definition": "The lower the relative molecular mass of a gas, the faster it diffuses.",
+   "examiner": "Lighter particles move faster at the same temperature."
+  },
+  {
+   "term": "Evidence for diffusion",
+   "definition": "A coloured gas or dissolved dye spreads out until it is evenly distributed, because the particles move randomly.",
+   "examiner": "Diffusion is faster in gases than in liquids."
+  }
+ ]
+}

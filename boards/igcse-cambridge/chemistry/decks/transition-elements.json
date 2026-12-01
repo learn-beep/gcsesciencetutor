@@ -1,0 +1,28 @@
+{
+ "topic": "transition-elements",
+ "name": "Transition elements",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Coloured compounds",
+   "definition": "Transition metals form ions with different charges and coloured compounds.",
+   "examiner": "Fe²⁺ and Fe³⁺ are both iron ions."
+  },
+  {
+   "term": "Transition elements",
+   "definition": "Metals in the central block of the Periodic Table with high densities and high melting points; they form coloured compounds and often act as catalysts.",
+   "examiner": "Their ions have variable oxidation numbers, such as iron(II) and iron(III)."
+  },
+  {
+   "term": "Variable oxidation number",
+   "definition": "Transition elements form ions with more than one charge, for example Fe²⁺ and Fe³⁺.",
+   "examiner": "The Roman numeral in the name gives the oxidation number."
+  },
+  {
+   "term": "Transition element catalysts",
+   "definition": "Transition elements and their compounds often act as catalysts, such as iron in the Haber process.",
+   "examiner": "Vanadium(V) oxide is the catalyst in the Contact process."
+  }
+ ]
+}

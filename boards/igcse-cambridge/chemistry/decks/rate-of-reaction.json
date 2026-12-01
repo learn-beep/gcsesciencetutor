@@ -1,0 +1,23 @@
+{
+ "topic": "rate-of-reaction",
+ "name": "Rate of reaction",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Rate of reaction",
+   "definition": "How fast reactants are used up or products are formed: the change in amount of reactant or product per unit time.",
+   "examiner": "On a graph, a steeper line means a faster rate."
+  },
+  {
+   "term": "Catalyst",
+   "definition": "A substance that increases the rate of a reaction and is unchanged at the end of the reaction.",
+   "examiner": "It provides an alternative pathway with a lower activation energy."
+  },
+  {
+   "term": "Collision theory",
+   "definition": "Particles must collide, with energy equal to or greater than the activation energy, in order to react. The rate depends on the frequency of successful collisions.",
+   "examiner": "Say 'more frequent collisions', not just 'more collisions'."
+  }
+ ]
+}

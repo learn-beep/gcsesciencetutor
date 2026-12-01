@@ -1,0 +1,23 @@
+{
+ "topic": "sexual-reproduction-in-humans",
+ "name": "Sexual reproduction in humans",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Placenta",
+   "definition": "The organ that exchanges substances between the mother's blood and the fetus's blood: oxygen and nutrients in, carbon dioxide and urea out.",
+   "examiner": "The two bloods do not mix."
+  },
+  {
+   "term": "Amniotic fluid",
+   "definition": "The fluid around the fetus that protects it by cushioning it from knocks.",
+   "examiner": "Held in by the amniotic sac."
+  },
+  {
+   "term": "Fertilisation",
+   "definition": "The fusion of the nuclei of a male gamete (sperm) and a female gamete (egg cell). In humans it happens in the oviduct.",
+   "examiner": "The result is a zygote."
+  }
+ ]
+}

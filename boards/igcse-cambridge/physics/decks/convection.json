@@ -1,0 +1,23 @@
+{
+ "topic": "convection",
+ "name": "Convection",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Convection",
+   "definition": "The transfer of thermal energy in a liquid or gas by the movement of the fluid itself: the heated fluid expands, becomes less dense and rises; cooler fluid sinks to replace it.",
+   "examiner": "Do not say 'heat rises': the hot fluid rises."
+  },
+  {
+   "term": "Convection current",
+   "definition": "The circulation set up in a fluid when heated fluid rises and cooler, denser fluid sinks.",
+   "examiner": "It cannot happen in a solid."
+  },
+  {
+   "term": "Why hot fluids rise",
+   "definition": "Heating makes the particles move further apart, so the fluid expands and its density decreases.",
+   "examiner": "Density change is the key idea."
+  }
+ ]
+}

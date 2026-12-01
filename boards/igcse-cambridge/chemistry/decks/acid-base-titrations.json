@@ -1,0 +1,28 @@
+{
+ "topic": "acid-base-titrations",
+ "name": "Acid–base titrations",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "End point",
+   "definition": "The point at which the indicator changes colour, showing the reaction is complete.",
+   "examiner": "Add drop by drop near the end point and swirl."
+  },
+  {
+   "term": "Titration",
+   "definition": "A method of finding the volume of one solution that exactly reacts with a known volume of another, using a burette, a volumetric pipette and an indicator.",
+   "examiner": "Repeat until results are concordant; swirl and add drop by drop near the end-point."
+  },
+  {
+   "term": "Indicator",
+   "definition": "A substance that changes colour at the end-point of a titration. Methyl orange is red in acid and yellow in alkali; thymolphthalein is colourless in acid and blue in alkali.",
+   "examiner": "Universal indicator is not used for titrations because its colour changes gradually."
+  },
+  {
+   "term": "End-point",
+   "definition": "The point in a titration at which the indicator just changes colour, showing the acid and alkali have exactly reacted.",
+   "examiner": "Read the burette at the bottom of the meniscus."
+  }
+ ]
+}

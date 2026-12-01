@@ -1,0 +1,28 @@
+{
+ "topic": "redox",
+ "name": "Redox",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Oxidation",
+   "definition": "Gain of oxygen, or loss of electrons.",
+   "examiner": "OIL RIG: oxidation is loss, reduction is gain, of electrons."
+  },
+  {
+   "term": "Reduction",
+   "definition": "Loss of oxygen, or gain of electrons.",
+   "examiner": "A redox reaction involves both oxidation and reduction."
+  },
+  {
+   "term": "Oxidising agent",
+   "definition": "A substance that oxidises another substance and is itself reduced.",
+   "examiner": "A reducing agent reduces another substance and is itself oxidised."
+  },
+  {
+   "term": "Redox",
+   "definition": "A reaction in which oxidation and reduction happen at the same time.",
+   "examiner": "Displacement reactions are redox reactions."
+  }
+ ]
+}

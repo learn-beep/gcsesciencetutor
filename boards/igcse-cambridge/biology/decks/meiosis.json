@@ -1,0 +1,23 @@
+{
+ "topic": "meiosis",
+ "name": "Meiosis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Meiosis",
+   "definition": "A reduction division in which the chromosome number is halved from diploid to haploid, producing genetically different cells. It is involved in the production of gametes.",
+   "examiner": "Four haploid cells from one diploid cell."
+  },
+  {
+   "term": "Gametes",
+   "definition": "Sex cells (sperm and egg; pollen and ovule nuclei). They are haploid and are produced by meiosis.",
+   "examiner": "Fusion of two haploid gametes restores the diploid number."
+  },
+  {
+   "term": "Variation from meiosis",
+   "definition": "Meiosis produces genetically different cells, which is a source of genetic variation in offspring.",
+   "examiner": "Random fertilisation adds more variation."
+  }
+ ]
+}

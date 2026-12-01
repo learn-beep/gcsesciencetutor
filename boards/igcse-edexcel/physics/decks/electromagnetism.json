@@ -1,0 +1,33 @@
+{
+ "topic": "electromagnetism",
+ "name": "Electromagnetism",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Electric motor",
+   "definition": "A coil carrying a current in a magnetic field experiences forces that make it rotate.",
+   "examiner": ""
+  },
+  {
+   "term": "Loudspeaker",
+   "definition": "Uses the motor effect: a varying current in a coil in a magnetic field makes a cone vibrate, producing sound waves.",
+   "examiner": ""
+  },
+  {
+   "term": "Motor effect",
+   "definition": "A current-carrying conductor in a magnetic field experiences a force.",
+   "examiner": "Reversing the current or the field reverses the force. Use Fleming's left-hand rule."
+  },
+  {
+   "term": "Fleming's left-hand rule",
+   "definition": "First finger: field. Second finger: current. Thumb: force (motion).",
+   "examiner": "Field is north to south; current is positive to negative."
+  },
+  {
+   "term": "Solenoid",
+   "definition": "A coil of wire. When a current flows its magnetic field is like that of a bar magnet; an iron core makes it stronger.",
+   "examiner": "Strength rises with more current or more turns."
+  }
+ ]
+}

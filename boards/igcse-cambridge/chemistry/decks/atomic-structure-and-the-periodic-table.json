@@ -1,0 +1,28 @@
+{
+ "topic": "atomic-structure-and-the-periodic-table",
+ "name": "Atomic structure and the Periodic Table",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Atomic number",
+   "definition": "The number of protons in the nucleus of an atom.",
+   "examiner": "All atoms of an element have the same number of protons."
+  },
+  {
+   "term": "Mass number",
+   "definition": "The total number of protons and neutrons in an atom.",
+   "examiner": "Neutrons = mass number − atomic number."
+  },
+  {
+   "term": "Atomic number (proton number)",
+   "definition": "The number of protons in the nucleus of an atom.",
+   "examiner": "It decides which element the atom is and its position in the Periodic Table."
+  },
+  {
+   "term": "Mass number (nucleon number)",
+   "definition": "The total number of protons and neutrons in the nucleus of an atom.",
+   "examiner": "Neutrons = mass number − atomic number."
+  }
+ ]
+}

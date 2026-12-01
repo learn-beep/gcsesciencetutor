@@ -1,0 +1,23 @@
+{
+ "topic": "circulatory-systems",
+ "name": "Circulatory systems",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Double circulation",
+   "definition": "A system in which blood passes through the heart twice for each complete circuit of the body: once to the lungs and once to the rest of the body.",
+   "examiner": "It keeps the pressure high in the body circuit and lower in the lungs."
+  },
+  {
+   "term": "Single circulation",
+   "definition": "A system, as in fish, in which blood passes through the heart once for each circuit of the body.",
+   "examiner": "Fish have a two-chambered heart."
+  },
+  {
+   "term": "Advantage of double circulation",
+   "definition": "Blood returns to the heart to be pumped again after the lungs, so it reaches the body tissues at high pressure and delivers oxygen quickly.",
+   "examiner": "Lower pressure in the lungs protects the capillaries there."
+  }
+ ]
+}

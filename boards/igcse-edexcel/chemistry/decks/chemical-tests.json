@@ -1,0 +1,38 @@
+{
+ "topic": "chemical-tests",
+ "name": "Chemical tests",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Flame test",
+   "definition": "A test for metal ions: lithium red, sodium yellow, potassium lilac, calcium orange-red, copper(II) blue-green.",
+   "examiner": "Clean the wire in acid first."
+  },
+  {
+   "term": "Test for carbonate ions",
+   "definition": "Add dilute acid: effervescence, and the gas (carbon dioxide) turns limewater milky.",
+   "examiner": "CO₃²⁻ + 2H⁺ → CO₂ + H₂O."
+  },
+  {
+   "term": "Test for halide ions",
+   "definition": "Acidify with dilute nitric acid, then add aqueous silver nitrate: chloride gives a white precipitate, bromide cream, iodide yellow.",
+   "examiner": "The acid removes carbonate ions, which would also give a precipitate."
+  },
+  {
+   "term": "Test for sulfate ions",
+   "definition": "Acidify, then add aqueous barium chloride (or barium nitrate): a white precipitate forms.",
+   "examiner": "The precipitate is barium sulfate."
+  },
+  {
+   "term": "Gas tests",
+   "definition": "Hydrogen: lighted splint gives a squeaky pop. Oxygen: relights a glowing splint. Carbon dioxide: turns limewater milky. Ammonia: turns damp red litmus blue. Chlorine: bleaches damp litmus.",
+   "examiner": "Say 'damp' litmus for ammonia and chlorine."
+  },
+  {
+   "term": "Test for ammonium ions",
+   "definition": "Warm with aqueous sodium hydroxide: ammonia gas is given off, which turns damp red litmus blue.",
+   "examiner": "NH₄⁺ + OH⁻ → NH₃ + H₂O."
+  }
+ ]
+}

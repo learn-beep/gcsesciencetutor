@@ -1,0 +1,43 @@
+{
+ "topic": "blood",
+ "name": "Blood",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Red blood cell",
+   "definition": "Carries oxygen: contains haemoglobin, has no nucleus and is a biconcave disc for a large surface area.",
+   "examiner": "Haemoglobin binds oxygen in the lungs to form oxyhaemoglobin."
+  },
+  {
+   "term": "Platelet",
+   "definition": "A fragment of a cell that helps blood to clot at a wound.",
+   "examiner": "Clotting stops blood loss and keeps microorganisms out."
+  },
+  {
+   "term": "Phagocytosis",
+   "definition": "The way some white blood cells engulf and digest pathogens.",
+   "examiner": "One of three white blood cell responses, with antibodies and antitoxins."
+  },
+  {
+   "term": "Phagocyte",
+   "definition": "A white blood cell that engulfs and digests pathogens (phagocytosis).",
+   "examiner": "Phagocytes have a lobed nucleus."
+  },
+  {
+   "term": "Lymphocyte",
+   "definition": "A white blood cell that produces antibodies.",
+   "examiner": "Lymphocytes have a large round nucleus."
+  },
+  {
+   "term": "Platelets",
+   "definition": "Cell fragments that help the blood to clot, preventing blood loss and the entry of pathogens.",
+   "examiner": "Clotting turns soluble fibrinogen into insoluble fibrin, which forms a mesh."
+  },
+  {
+   "term": "Plasma",
+   "definition": "The liquid part of blood, which transports blood cells, ions, nutrients, urea, hormones and carbon dioxide.",
+   "examiner": "Mostly water."
+  }
+ ]
+}

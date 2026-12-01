@@ -1,0 +1,23 @@
+{
+ "topic": "relative-masses-of-atoms-and-molecules",
+ "name": "Relative masses of atoms and molecules",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Relative formula mass (Mr)",
+   "definition": "The sum of the relative atomic masses of all the atoms in the formula of a substance.",
+   "examiner": "Called relative molecular mass for molecules."
+  },
+  {
+   "term": "Relative molecular mass",
+   "definition": "The sum of the relative atomic masses of the atoms in a molecule.",
+   "examiner": "Use relative formula mass for ionic compounds."
+  },
+  {
+   "term": "Reacting masses",
+   "definition": "Masses of reactants and products can be calculated from the balanced equation and relative masses, because mass is conserved.",
+   "examiner": "Work in moles, then convert back to mass."
+  }
+ ]
+}

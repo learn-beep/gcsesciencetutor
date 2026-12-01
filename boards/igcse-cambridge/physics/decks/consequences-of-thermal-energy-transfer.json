@@ -1,0 +1,23 @@
+{
+ "topic": "consequences-of-thermal-energy-transfer",
+ "name": "Consequences of thermal energy transfer",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Vacuum flask",
+   "definition": "A container that reduces all three transfers: the vacuum stops conduction and convection, the silvered walls reduce radiation and the stopper reduces convection and evaporation.",
+   "examiner": "Name the feature and the transfer it reduces."
+  },
+  {
+   "term": "Home insulation",
+   "definition": "Loft insulation, cavity wall insulation and double glazing use trapped air to reduce conduction and convection.",
+   "examiner": "Shiny foil behind a radiator reflects infrared back into the room."
+  },
+  {
+   "term": "Heating a room by convection",
+   "definition": "A heater warms the air next to it, which rises; cooler air sinks and is heated in turn, setting up a convection current.",
+   "examiner": "Radiators mostly heat by convection, despite the name."
+  }
+ ]
+}

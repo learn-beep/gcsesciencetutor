@@ -1,0 +1,33 @@
+{
+ "topic": "electric-current",
+ "name": "Electric current",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Electric current",
+   "definition": "The rate of flow of electrical charge.",
+   "examiner": "Q = I t. Current is the same at every point in a single closed loop."
+  },
+  {
+   "term": "Direct current (dc)",
+   "definition": "Current that flows in one direction only, such as from a cell or battery.",
+   "examiner": "dc p.d. is constant."
+  },
+  {
+   "term": "Alternating current (ac)",
+   "definition": "Current that repeatedly reverses direction.",
+   "examiner": "UK mains is 230 V at 50 Hz."
+  },
+  {
+   "term": "Current",
+   "definition": "The rate of flow of charge: I = Q ÷ t, in amperes.",
+   "examiner": "In metals the charge carriers are electrons, which flow from negative to positive; conventional current is positive to negative."
+  },
+  {
+   "term": "Direct and alternating current",
+   "definition": "Direct current (d.c.) flows in one direction only; alternating current (a.c.) repeatedly reverses direction.",
+   "examiner": "Cells give d.c.; the mains gives a.c."
+  }
+ ]
+}

@@ -7,6 +7,7 @@ import Hint from '../../components/Hint.astro';
 import { allTopics, questionsForTopic } from '../../lib/data';
 import { badgeClass, badgeText, motifFor, whereExamined } from '../../lib/groups';
 import { S, IG } from '../../lib/subject';
+import { deckFor } from '../../lib/decks';
 export function getStaticPaths() {
   return allTopics.map((t) => ({ params: { slug: t.slug }, props: { topic: t } }));
 }
@@ -17,7 +18,7 @@ const essays = current.filter((q) => q.format === 'Extended answer');
 const calcs = current.filter((q) => q.format === 'Calculation');
 const years = [...new Set(qs.map((q) => q.year))].sort((a, b) => b - a);
 const papers = [...new Set(qs.map((q) => q.paper))].sort();
-const deck = null;
+const deck = deckFor(topic.slug);
 const motifKind = motifFor(topic);
 const where = whereExamined(topic);
 const shared = (topic.asStatements || []).length;
@@ -35,6 +36,8 @@ const shared = (topic.asStatements || []).length;
   <div class="score-note" id="myscore" hidden></div>
 
     
+
+  {deck && <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms flashcards ({deck.terms.length})</a><a class="btn" href="/flashcards/"><Icon name="layers" />All flashcards</a></div>}
 
   <h2>{IG.docName === 'syllabus' ? 'Syllabus' : 'Specification'} statements</h2>
   <details class="spec-fold"><summary>Show the {topic.statements.length} statements from the {IG.docName}</summary><ul class="spec-list">{topic.statements.map((id) => <li><strong>{id}</strong> {!(topic.asStatements || []).includes(id) && <span class="pill pill-hard">{IG.onlyLabel}</span>} {topic.statementText[id]}</li>)}</ul></details>

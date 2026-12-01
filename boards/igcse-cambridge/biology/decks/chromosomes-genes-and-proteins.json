@@ -1,0 +1,23 @@
+{
+ "topic": "chromosomes-genes-and-proteins",
+ "name": "Chromosomes, genes and proteins",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Gene",
+   "definition": "A length of DNA that codes for a protein.",
+   "examiner": "An allele is an alternative form of a gene."
+  },
+  {
+   "term": "Chromosome",
+   "definition": "A structure made of DNA, which contains genetic information in the form of genes.",
+   "examiner": "Found in the nucleus."
+  },
+  {
+   "term": "Allele",
+   "definition": "An alternative form of a gene.",
+   "examiner": "You inherit one allele of each gene from each parent."
+  }
+ ]
+}

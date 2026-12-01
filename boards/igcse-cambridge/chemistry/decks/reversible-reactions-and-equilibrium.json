@@ -1,0 +1,23 @@
+{
+ "topic": "reversible-reactions-and-equilibrium",
+ "name": "Reversible reactions and equilibrium",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Haber process",
+   "definition": "N₂ + 3H₂ ⇌ 2NH₃: makes ammonia from nitrogen (air) and hydrogen (natural gas).",
+   "examiner": ""
+  },
+  {
+   "term": "Reversible reaction",
+   "definition": "A reaction in which the products can react to re-form the reactants, shown by ⇌.",
+   "examiner": "Heating hydrated copper(II) sulfate is a reversible reaction: blue to white and back with water."
+  },
+  {
+   "term": "Dynamic equilibrium",
+   "definition": "In a closed system, the state in which the forward and reverse reactions happen at the same rate, so the concentrations of reactants and products stay constant.",
+   "examiner": "Concentrations are constant, not equal."
+  }
+ ]
+}

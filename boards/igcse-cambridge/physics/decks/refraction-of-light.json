@@ -1,0 +1,28 @@
+{
+ "topic": "refraction-of-light",
+ "name": "Refraction of light",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Refraction",
+   "definition": "The change in direction of a wave when it passes from one medium to another because its speed changes.",
+   "examiner": "Light bends towards the normal when it slows down (air to glass)."
+  },
+  {
+   "term": "Refractive index",
+   "definition": "n = sin i ÷ sin r, for light entering the material from air.",
+   "examiner": "Also n = 1 ÷ sin c."
+  },
+  {
+   "term": "Critical angle",
+   "definition": "The angle of incidence in the denser medium for which the angle of refraction is 90°.",
+   "examiner": "sin c = 1 ÷ n."
+  },
+  {
+   "term": "Total internal reflection",
+   "definition": "When light in the denser medium meets the boundary at an angle greater than the critical angle and is all reflected.",
+   "examiner": "Used in optical fibres."
+  }
+ ]
+}

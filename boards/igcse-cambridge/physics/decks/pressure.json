@@ -1,0 +1,23 @@
+{
+ "topic": "pressure",
+ "name": "Pressure",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Pressure",
+   "definition": "Force per unit area: p = F ÷ A, in pascals (N/m²).",
+   "examiner": "A larger area gives a smaller pressure for the same force."
+  },
+  {
+   "term": "Pressure in a liquid",
+   "definition": "Pressure increases with depth and with the density of the liquid: Δp = ρ g Δh.",
+   "examiner": "At a given depth it acts equally in all directions."
+  },
+  {
+   "term": "Pascal",
+   "definition": "The unit of pressure: 1 Pa = 1 N/m².",
+   "examiner": "Convert cm² to m² before calculating: 1 m² = 10 000 cm²."
+  }
+ ]
+}

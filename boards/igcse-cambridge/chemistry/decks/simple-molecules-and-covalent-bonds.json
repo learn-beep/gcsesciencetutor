@@ -1,0 +1,23 @@
+{
+ "topic": "simple-molecules-and-covalent-bonds",
+ "name": "Simple molecules and covalent bonds",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Intermolecular forces",
+   "definition": "Weak forces between molecules; they increase with the size of the molecule.",
+   "examiner": "Larger molecules have higher boiling points."
+  },
+  {
+   "term": "Covalent bond",
+   "definition": "A bond formed when a pair of electrons is shared between two atoms, leading to noble gas electronic configurations.",
+   "examiner": "Draw dot-and-cross diagrams showing outer shells only."
+  },
+  {
+   "term": "Simple molecular structure",
+   "definition": "A substance made of small molecules with strong covalent bonds inside each molecule but weak intermolecular forces between molecules.",
+   "examiner": "Low melting and boiling points because little energy is needed to overcome the intermolecular forces. No covalent bonds break."
+  }
+ ]
+}

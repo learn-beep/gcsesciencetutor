@@ -1,0 +1,33 @@
+{
+ "topic": "electrolysis",
+ "name": "Electrolysis",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Half equation",
+   "definition": "An equation showing the electrons gained or lost at an electrode, such as 2Cl⁻ → Cl₂ + 2e⁻.",
+   "examiner": ""
+  },
+  {
+   "term": "Electrolysis",
+   "definition": "The decomposition of an ionic compound, when molten or in aqueous solution, by the passage of an electric current.",
+   "examiner": "Covalent compounds do not conduct because they have no ions."
+  },
+  {
+   "term": "Electrolyte",
+   "definition": "The molten or dissolved ionic compound that conducts electricity and is decomposed during electrolysis.",
+   "examiner": "It conducts because its ions are free to move."
+  },
+  {
+   "term": "Anode and cathode",
+   "definition": "The anode is the positive electrode, where negative ions (anions) lose electrons (oxidation). The cathode is the negative electrode, where positive ions (cations) gain electrons (reduction).",
+   "examiner": "Metals or hydrogen form at the cathode; non-metals other than hydrogen at the anode."
+  },
+  {
+   "term": "Half-equation",
+   "definition": "An ionic equation showing the gain or loss of electrons at one electrode, for example 2Cl⁻ → Cl₂ + 2e⁻.",
+   "examiner": "Check that atoms and charges balance."
+  }
+ ]
+}

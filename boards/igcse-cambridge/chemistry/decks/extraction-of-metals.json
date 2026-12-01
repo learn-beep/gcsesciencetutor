@@ -1,0 +1,23 @@
+{
+ "topic": "extraction-of-metals",
+ "name": "Extraction of metals",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Ore",
+   "definition": "A rock that contains enough of a metal or its compounds to make extraction worthwhile.",
+   "examiner": "Hematite is the main ore of iron; bauxite of aluminium."
+  },
+  {
+   "term": "Extraction by carbon",
+   "definition": "Metals less reactive than carbon, such as iron, are extracted by heating their oxides with carbon (reduction).",
+   "examiner": "In the blast furnace carbon monoxide reduces iron(III) oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂."
+  },
+  {
+   "term": "Extraction by electrolysis",
+   "definition": "Metals more reactive than carbon, such as aluminium, are extracted by electrolysis of the molten compound.",
+   "examiner": "Aluminium oxide is dissolved in molten cryolite to lower the working temperature."
+  }
+ ]
+}

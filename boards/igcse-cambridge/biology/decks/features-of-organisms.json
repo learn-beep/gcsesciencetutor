@@ -1,0 +1,23 @@
+{
+ "topic": "features-of-organisms",
+ "name": "Features of organisms",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Prokaryote",
+   "definition": "An organism, such as a bacterium, whose cells have no nucleus: the DNA is a circular chromosome in the cytoplasm, often with plasmids.",
+   "examiner": "Bacteria have a cell wall but no chloroplasts or mitochondria."
+  },
+  {
+   "term": "Fungi",
+   "definition": "Organisms such as moulds and yeast whose cells have walls of chitin and no chloroplasts; they feed by secreting enzymes onto food and absorbing the products (saprotrophic nutrition).",
+   "examiner": "The body of a mould is a mycelium made of thread-like hyphae."
+  },
+  {
+   "term": "Virus",
+   "definition": "A particle, not a cell, made of a protein coat around genetic material (DNA or RNA). It can reproduce only inside living cells.",
+   "examiner": "Viruses are parasitic and are much smaller than bacteria."
+  }
+ ]
+}

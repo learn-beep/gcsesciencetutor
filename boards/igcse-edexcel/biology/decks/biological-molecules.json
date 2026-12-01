@@ -1,0 +1,53 @@
+{
+ "topic": "biological-molecules",
+ "name": "Biological molecules",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Carbohydrate",
+   "definition": "A molecule made of carbon, hydrogen and oxygen. Starch and glycogen are large molecules made from glucose units.",
+   "examiner": "Cellulose is also made from glucose."
+  },
+  {
+   "term": "Protein",
+   "definition": "A large molecule made from amino acids, containing carbon, hydrogen, oxygen and nitrogen.",
+   "examiner": "The biuret test turns from blue to purple (lilac) with protein."
+  },
+  {
+   "term": "Lipid",
+   "definition": "A fat or oil, made from fatty acids and glycerol.",
+   "examiner": "Test: ethanol emulsion gives a cloudy white emulsion."
+  },
+  {
+   "term": "Benedict's test",
+   "definition": "The test for reducing sugars such as glucose: heat with Benedict's solution and blue turns green, yellow, orange or brick red.",
+   "examiner": "It must be heated; the final colour shows how much sugar there is."
+  },
+  {
+   "term": "Iodine test",
+   "definition": "The test for starch: iodine solution turns from orange-brown to blue-black.",
+   "examiner": "No heating is needed."
+  },
+  {
+   "term": "Enzyme",
+   "definition": "A protein that works as a biological catalyst, speeding up a reaction without being changed by it.",
+   "examiner": "Never say an enzyme is 'killed': it is denatured."
+  },
+  {
+   "term": "Active site",
+   "definition": "The part of an enzyme with a shape complementary to its substrate, where the substrate binds.",
+   "examiner": "Complementary, not 'the same' shape."
+  },
+  {
+   "term": "Denatured",
+   "definition": "When high temperature or extreme pH changes the shape of an enzyme's active site so the substrate no longer fits.",
+   "examiner": "The change is permanent at high temperature."
+  },
+  {
+   "term": "Optimum",
+   "definition": "The temperature or pH at which an enzyme works fastest.",
+   "examiner": "Below the optimum temperature molecules have less kinetic energy, so there are fewer effective collisions."
+  }
+ ]
+}

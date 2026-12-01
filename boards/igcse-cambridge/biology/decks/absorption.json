@@ -1,0 +1,23 @@
+{
+ "topic": "absorption",
+ "name": "Absorption",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Villi",
+   "definition": "Finger-like projections of the wall of the small intestine that increase the surface area for absorption. Each has a capillary network and a lacteal.",
+   "examiner": "Microvilli on the surface cells increase the area further."
+  },
+  {
+   "term": "Absorption",
+   "definition": "The movement of nutrients from the intestines into the blood.",
+   "examiner": "Most happens in the small intestine (ileum); water is also absorbed in the colon."
+  },
+  {
+   "term": "Lacteal",
+   "definition": "The lymph vessel in the centre of a villus that absorbs fatty acids and glycerol.",
+   "examiner": "Glucose and amino acids go into the capillaries."
+  }
+ ]
+}

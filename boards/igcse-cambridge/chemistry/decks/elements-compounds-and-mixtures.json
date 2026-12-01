@@ -1,0 +1,23 @@
+{
+ "topic": "elements-compounds-and-mixtures",
+ "name": "Elements, compounds and mixtures",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Element",
+   "definition": "A substance made of atoms that all have the same number of protons; it cannot be split into anything simpler by chemical means.",
+   "examiner": "About 118 are known, arranged in the Periodic Table."
+  },
+  {
+   "term": "Compound",
+   "definition": "A substance made of two or more elements chemically combined in fixed proportions.",
+   "examiner": "It can only be separated into its elements by chemical reactions."
+  },
+  {
+   "term": "Mixture",
+   "definition": "Two or more substances not chemically combined, which can be separated by physical methods.",
+   "examiner": "A pure substance melts and boils at fixed temperatures; a mixture does so over a range."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "topic": "co-ordination-and-response",
+ "name": "Co-ordination and response",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Insulin",
+   "definition": "A hormone from the pancreas that causes glucose to move from the blood into cells; in liver and muscle, glucose is converted to glycogen for storage.",
+   "examiner": "Released when blood glucose is too high."
+  },
+  {
+   "term": "Reflex",
+   "definition": "An automatic, rapid response that does not involve the conscious part of the brain.",
+   "examiner": "The reflex arc uses sensory, relay and motor neurones."
+  },
+  {
+   "term": "Synapse",
+   "definition": "A junction between two neurones. An impulse triggers the release of a neurotransmitter, which diffuses across the gap and binds to receptors on the next neurone.",
+   "examiner": "Synapses make sure impulses travel in one direction only."
+  },
+  {
+   "term": "Reflex action",
+   "definition": "A rapid, automatic response to a stimulus that does not involve conscious thought.",
+   "examiner": "Receptor, sensory neurone, relay neurone, motor neurone, effector."
+  },
+  {
+   "term": "Effector",
+   "definition": "A muscle or gland that carries out a response.",
+   "examiner": "Muscles contract; glands secrete."
+  },
+  {
+   "term": "Receptor",
+   "definition": "A cell or group of cells that detects a stimulus, such as light, sound, touch, temperature or chemicals.",
+   "examiner": "Sense organs are groups of receptor cells."
+  },
+  {
+   "term": "Accommodation",
+   "definition": "Changing the shape of the lens to focus on near or distant objects. For a near object the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes fatter.",
+   "examiner": "Distant object: ciliary muscles relax, ligaments tighten, lens thinner."
+  },
+  {
+   "term": "Pupil reflex",
+   "definition": "The automatic change in pupil diameter with light intensity. In bright light the circular muscles of the iris contract and the pupil gets smaller.",
+   "examiner": "In dim light the radial muscles contract and the pupil widens."
+  },
+  {
+   "term": "Rods and cones",
+   "definition": "Light receptor cells in the retina. Rods work in dim light; cones detect colour and are concentrated at the fovea.",
+   "examiner": "There are three types of cone, for red, green and blue light."
+  },
+  {
+   "term": "Hormone",
+   "definition": "A chemical substance produced by a gland and carried by the blood, which alters the activity of one or more specific target organs.",
+   "examiner": "Hormonal control is slower and longer lasting than nervous control."
+  },
+  {
+   "term": "Adrenaline",
+   "definition": "A hormone from the adrenal glands released in 'fight or flight' situations. It increases breathing rate and heart rate and widens the pupils.",
+   "examiner": "It also raises blood glucose concentration."
+  },
+  {
+   "term": "Homeostasis",
+   "definition": "The maintenance of a constant internal environment.",
+   "examiner": "Body temperature and blood glucose concentration are the usual examples."
+  },
+  {
+   "term": "Vasodilation",
+   "definition": "Widening of the arterioles supplying the skin surface capillaries, so more blood flows near the surface and more heat is lost.",
+   "examiner": "Vasoconstriction is the opposite. Blood vessels do not move up or down."
+  },
+  {
+   "term": "Phototropism",
+   "definition": "A response in which parts of a plant grow towards or away from the direction of the light source.",
+   "examiner": "Shoots are positively phototropic."
+  },
+  {
+   "term": "Gravitropism (geotropism)",
+   "definition": "A response in which parts of a plant grow towards or away from gravity.",
+   "examiner": "Roots grow towards gravity; shoots grow away from it."
+  },
+  {
+   "term": "Auxin",
+   "definition": "A plant growth substance made in the shoot tip. It moves to the shaded side of a shoot and makes the cells there elongate more, so the shoot bends towards the light.",
+   "examiner": "Unequal distribution of auxin causes unequal growth."
+  }
+ ]
+}

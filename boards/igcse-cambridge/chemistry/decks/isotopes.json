@@ -1,0 +1,23 @@
+{
+ "topic": "isotopes",
+ "name": "Isotopes",
+ "checked": false,
+ "studies": [],
+ "terms": [
+  {
+   "term": "Isotopes",
+   "definition": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+   "examiner": "Isotopes have the same chemical properties because they have the same electronic configuration."
+  },
+  {
+   "term": "Relative atomic mass (Ar)",
+   "definition": "The average mass of the isotopes of an element compared with one-twelfth of the mass of an atom of carbon-12.",
+   "examiner": "Calculate it from isotope masses and percentage abundances."
+  },
+  {
+   "term": "Isotope notation",
+   "definition": "An atom or ion is written with its nucleon (mass) number at the top left and its proton (atomic) number at the bottom left of the symbol.",
+   "examiner": "Carbon-14 has 6 protons and 8 neutrons."
+  }
+ ]
+}
