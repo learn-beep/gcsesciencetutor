@@ -202,5 +202,131 @@
     "marks": 70
    }
   ]
+ },
+ "igcse-cambridge/biology": {
+  "parts": 3070,
+  "papers": 143,
+  "topics": 61,
+  "sepOnly": 3,
+  "latest": 2026,
+  "first": 2023,
+  "exams": [
+   {
+    "code": "0610/41",
+    "name": "Biology Paper 4: Theory (Extended)",
+    "date": "2027-04-26",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 80
+   },
+   {
+    "code": "0610/51",
+    "name": "Biology Paper 5: Practical Test",
+    "date": "2027-05-11",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 40
+   },
+   {
+    "code": "0610/61",
+    "name": "Biology Paper 6: Alternative to Practical",
+    "date": "2027-05-11",
+    "session": "Afternoon",
+    "length": "1 hour",
+    "marks": 40
+   },
+   {
+    "code": "0610/21",
+    "name": "Biology Paper 2: Multiple Choice (Extended)",
+    "date": "2027-06-08",
+    "session": "Afternoon",
+    "length": "45 minutes",
+    "marks": 40
+   }
+  ]
+ },
+ "igcse-cambridge/chemistry": {
+  "parts": 2827,
+  "papers": 85,
+  "topics": 49,
+  "sepOnly": 1,
+  "latest": 2026,
+  "first": 2023,
+  "exams": [
+   {
+    "code": "0620/41",
+    "name": "Chemistry Paper 4: Theory (Extended)",
+    "date": "2027-04-27",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 80
+   },
+   {
+    "code": "0620/51",
+    "name": "Chemistry Paper 5: Practical Test",
+    "date": "2027-05-13",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 40
+   },
+   {
+    "code": "0620/61",
+    "name": "Chemistry Paper 6: Alternative to Practical",
+    "date": "2027-05-13",
+    "session": "Afternoon",
+    "length": "1 hour",
+    "marks": 40
+   },
+   {
+    "code": "0620/21",
+    "name": "Chemistry Paper 2: Multiple Choice (Extended)",
+    "date": "2027-06-10",
+    "session": "Afternoon",
+    "length": "45 minutes",
+    "marks": 40
+   }
+  ]
+ },
+ "igcse-cambridge/physics": {
+  "parts": 2802,
+  "papers": 88,
+  "topics": 34,
+  "sepOnly": 1,
+  "latest": 2026,
+  "first": 2023,
+  "exams": [
+   {
+    "code": "0625/41",
+    "name": "Physics Paper 4: Theory (Extended)",
+    "date": "2027-05-07",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 80
+   },
+   {
+    "code": "0625/51",
+    "name": "Physics Paper 5: Practical Test",
+    "date": "2027-05-25",
+    "session": "Afternoon",
+    "length": "1 hour 15 minutes",
+    "marks": 40
+   },
+   {
+    "code": "0625/61",
+    "name": "Physics Paper 6: Alternative to Practical",
+    "date": "2027-05-25",
+    "session": "Afternoon",
+    "length": "1 hour",
+    "marks": 40
+   },
+   {
+    "code": "0625/21",
+    "name": "Physics Paper 2: Multiple Choice (Extended)",
+    "date": "2027-06-09",
+    "session": "Afternoon",
+    "length": "45 minutes",
+    "marks": 40
+   }
+  ]
  }
 }

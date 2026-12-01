@@ -1,0 +1,144 @@
+{
+ "site": {
+  "name": "GCSE Science Tutor",
+  "domain": "https://www.sciencegcsetutor.com",
+  "whatsapp": "447888786687",
+  "email": "enquiries@sciencegcsetutor.com",
+  "company": "aleveltutors.online Limited",
+  "companyNumber": "14401016",
+  "registeredOffice": "5 Northbrook Court, Northbrook Avenue, Winchester SO23 0JP",
+  "examYear": 2027,
+  "spec": "Cambridge IGCSE Chemistry (0620), Extended curriculum.",
+  "board": "chemistry",
+  "boardName": "Cambridge International",
+  "subject": "Chemistry",
+  "sub": "chemistry",
+  "base": "/igcse-cambridge/chemistry/",
+  "ig": {
+   "board": "cambridge",
+   "boardName": "Cambridge International",
+   "boardShort": "Cambridge",
+   "qual": "Cambridge IGCSE",
+   "qualShort": "IGCSE",
+   "code": "0620",
+   "full": "Cambridge IGCSE Chemistry (0620)",
+   "short": "Cambridge IGCSE Chemistry",
+   "copyright": "Cambridge University Press & Assessment",
+   "docName": "syllabus",
+   "section": "igcse-cambridge",
+   "sectionName": "Cambridge IGCSE",
+   "storage": "igcamche-",
+   "resources": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-chemistry-0620/",
+   "sharedLabel": "Core",
+   "onlyLabel": "Supplement",
+   "onlyNote": "Supplement content is for Extended candidates only and is examined on Papers 2 and 4",
+   "sharedNote": "Extended candidates need both the Core and the Supplement content of the syllabus; statements marked Supplement are not examined on the Core papers.",
+   "levels": [
+    {
+     "v": "Paper 2",
+     "label": "Paper 2 (multiple choice)"
+    },
+    {
+     "v": "Paper 4",
+     "label": "Paper 4 (theory)"
+    },
+    {
+     "v": "Paper 5",
+     "label": "Paper 5 (practical test)"
+    },
+    {
+     "v": "Paper 6",
+     "label": "Paper 6 (alternative to practical)"
+    }
+   ],
+   "papers": [
+    {
+     "k": "Paper 2",
+     "name": "Multiple Choice (Extended)",
+     "codes": "0620/21, 22 and 23",
+     "marks": 40,
+     "time": "45 minutes",
+     "mins": 45,
+     "weight": "30%",
+     "what": "40 multiple-choice items on the Core and Supplement content."
+    },
+    {
+     "k": "Paper 4",
+     "name": "Theory (Extended)",
+     "codes": "0620/41, 42 and 43",
+     "marks": 80,
+     "time": "1 hour 15 minutes",
+     "mins": 75,
+     "weight": "50%",
+     "what": "Short-answer and structured questions on the Core and Supplement content."
+    },
+    {
+     "k": "Paper 5",
+     "name": "Practical Test",
+     "codes": "0620/51, 52 and 53",
+     "marks": 40,
+     "time": "1 hour 15 minutes",
+     "mins": 75,
+     "weight": "20%",
+     "what": "A practical test in the laboratory on experimental skills. Candidates sit Paper 5 or Paper 6, not both."
+    },
+    {
+     "k": "Paper 6",
+     "name": "Alternative to Practical",
+     "codes": "0620/61, 62 and 63",
+     "marks": 40,
+     "time": "1 hour",
+     "mins": 60,
+     "weight": "20%",
+     "what": "A written paper about practical work, testing the same experimental skills as Paper 5."
+    }
+   ],
+   "intro": "Cambridge IGCSE Chemistry (0620), Extended: Paper 2 (multiple choice, 40 marks), Paper 4 (theory, 80 marks) and either Paper 5 (practical test) or Paper 6 (alternative to practical), 40 marks. Every variant of each paper from March 2023 to March 2026 is here.",
+   "whereShared": "Paper 2 (multiple choice) and Paper 4 (theory). Practical work on this topic can come up on Paper 5 or Paper 6.",
+   "whereMixed": "The Supplement statements are examined on the Extended papers only.",
+   "whereOnly": "Supplement content: examined on the Extended papers (2 and 4) only.",
+   "hint": "The first digit of a paper number is the paper (2 multiple choice, 4 theory, 5 practical test, 6 alternative to practical); the second is the variant sat in a part of the world.",
+   "variantNote": "The second digit of a paper number is the variant: 41, 42 and 43 are three different Paper 4s set in the same series for different time zones (UK centres sit variant 1 in June). The March series has variant 2 only. All variants are equally good practice.",
+   "latestNote": "The June and November 2026 papers are not public yet. Cambridge has not yet published the examiner reports for June and November 2025, so those series have no examiner comments here.",
+   "practicalNote": "Experimental skills are 20% of the grade: every candidate sits either Paper 5 (a practical test in the laboratory) or Paper 6 (alternative to practical, a written paper about practical work). Papers 2 and 4 also ask about experiments.",
+   "mcqNote": "Paper 2 is 40 multiple-choice items with four options each, 45 minutes.",
+   "grades": "A* to G",
+   "tierNote": "These are the Extended papers, which give access to grades A* to G. Core candidates sit Papers 1 and 3 instead; those are not on this site.",
+   "boundaryTile": "Grade thresholds with a calculator for each paper combination, and the June 2027 exam dates",
+   "boundaryIntro": "Cambridge weights the papers before adding them: Paper 2 counts for 30%, Paper 4 for 50% and Paper 5 or 6 for 20%, giving a weighted total out of 200. Each combination of variants has its own thresholds. The calculator applies the weighting for you (Paper 2 mark × 1.5, Paper 4 mark × 1.25).",
+   "longNote": "Cambridge IGCSE science answers are marked point by point: each mark in the mark scheme is one creditworthy point, often with more acceptable points listed than there are marks. Planning questions on Papers 5 and 6 give marks for apparatus, method, measurements, control variables and how the results are processed. Write one clear point per mark and use the syllabus terms."
+  }
+ },
+ "overrides": "../../_igcse/overrides",
+ "usePcode": true,
+ "qualFrom": "paper",
+ "qualNames": {
+  "2": "Paper 2",
+  "4": "Paper 4",
+  "5": "Paper 5",
+  "6": "Paper 6"
+ },
+ "moduleFrom": "top",
+ "skillCodes": [
+  "Techniques and safety",
+  "Planning",
+  "Observing and recording",
+  "Interpreting and evaluating data",
+  "Evaluating methods",
+  "Graph",
+  "Biological drawing",
+  "Maths"
+ ],
+ "paperPrefix": {
+  "0653": "Combined Science ",
+  "0654": "Co-ordinated Sciences "
+ },
+ "formatMap": {
+  "Extended response": "Extended answer"
+ },
+ "noMcqLetters": false,
+ "oldSpecFlag": "not_current_spec",
+ "asLevel": "-",
+ "bothLabel": "Core and Supplement",
+ "onlyLabel": "Supplement"
+}

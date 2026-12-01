@@ -1,0 +1,4178 @@
+[
+{
+"slug": "characteristics-of-living-organisms",
+"name": "Characteristics of living organisms",
+"group": "Characteristics and classification of living organisms",
+"strand": "Characteristics and classification of living organisms",
+"paper": "Characteristics and classification of living organisms",
+"code": "1.1",
+"option": null,
+"statements": [
+"1.1.1"
+],
+"statementText": {
+"1.1.1": "Describe the characteristics of living organisms by describing: (a) movement as an action by an organism or part of an organism causing a change of position or place (b) respiration as the chemical reactions in cells that break down nutrient molecules and release energy for metabolism (c) sensitivity as the ability to detect and respond to changes in the internal or external environment (d) growth as a permanent increase in size and dry mass (e) reproduction as the processes that make more of the same kind of organism (f) excretion as the removal of the waste products of metabolism and substances in excess of requirements (g) nutrition as the taking in of materials for energy, growth and development"
+},
+"statementShort": {
+"1.1.1": ""
+},
+"asStatements": [
+"1.1.1"
+],
+"levels": {
+"1.1.1": null
+},
+"parts": 33,
+"marks": 39,
+"essays": 0,
+"mcq": 29,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "concept-and-uses-of-classification-systems",
+"name": "Concept and uses of classification systems",
+"group": "Characteristics and classification of living organisms",
+"strand": "Characteristics and classification of living organisms",
+"paper": "Characteristics and classification of living organisms",
+"code": "1.2",
+"option": null,
+"statements": [
+"1.2.1",
+"1.2.2",
+"1.2.3",
+"1.2.4",
+"1.2.5",
+"1.2.6",
+"1.2.7"
+],
+"statementText": {
+"1.2.1": "State that organisms can be classified into groups by the features that they share",
+"1.2.2": "Describe a species as a group of organisms that can reproduce to produce fertile offspring",
+"1.2.3": "Describe the binomial system of naming species as an internationally agreed system in which the scientific name of an organism is made up of two parts showing the genus and species",
+"1.2.4": "Construct and use dichotomous keys based on identifiable features",
+"1.2.5": "Explain that classification systems aim to reflect evolutionary relationships",
+"1.2.6": "Explain that the sequences of bases in DNA are used as a means of classification",
+"1.2.7": "Explain that groups of organisms which share a more recent ancestor (are more closely related) have base sequences in DNA that are more similar than those that share only a distant ancestor"
+},
+"statementShort": {
+"1.2.1": "",
+"1.2.2": "",
+"1.2.3": "",
+"1.2.4": "",
+"1.2.5": "",
+"1.2.6": "",
+"1.2.7": ""
+},
+"asStatements": [
+"1.2.1",
+"1.2.2",
+"1.2.3",
+"1.2.4"
+],
+"levels": {
+"1.2.1": null,
+"1.2.2": null,
+"1.2.3": null,
+"1.2.4": null,
+"1.2.5": null,
+"1.2.6": null,
+"1.2.7": null
+},
+"parts": 41,
+"marks": 66,
+"essays": 0,
+"mcq": 18,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 53",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "features-of-organisms",
+"name": "Features of organisms",
+"group": "Characteristics and classification of living organisms",
+"strand": "Characteristics and classification of living organisms",
+"paper": "Characteristics and classification of living organisms",
+"code": "1.3",
+"option": null,
+"statements": [
+"1.3.1",
+"1.3.2",
+"1.3.3",
+"1.3.4",
+"1.3.5",
+"1.3.6",
+"1.3.7"
+],
+"statementText": {
+"1.3.1": "State the main features used to place animals and plants into the appropriate kingdoms",
+"1.3.2": "State the main features used to place organisms into groups within the animal kingdom, limited to: (a) the main groups of vertebrates: mammals, birds, reptiles, amphibians, fish (b) the main groups of arthropods: myriapods, insects, arachnids, crustaceans",
+"1.3.3": "Classify organisms using the features identified in 1.3.1 and 1.3.2",
+"1.3.4": "State the main features used to place all organisms into one of the five kingdoms: animal, plant, fungus, prokaryote, protoctist",
+"1.3.5": "State the main features used to place organisms into groups within the plant kingdom, limited to ferns and flowering plants (dicotyledons and monocotyledons)",
+"1.3.6": "Classify organisms using the features identified in 1.3.4 and 1.3.5",
+"1.3.7": "State the features of viruses, limited to a protein coat and genetic material"
+},
+"statementShort": {
+"1.3.1": "",
+"1.3.2": "",
+"1.3.3": "",
+"1.3.4": "",
+"1.3.5": "",
+"1.3.6": "",
+"1.3.7": ""
+},
+"asStatements": [
+"1.3.1",
+"1.3.2",
+"1.3.3"
+],
+"levels": {
+"1.3.1": null,
+"1.3.2": null,
+"1.3.3": null,
+"1.3.4": null,
+"1.3.5": null,
+"1.3.6": null,
+"1.3.7": null
+},
+"parts": 60,
+"marks": 107,
+"essays": 0,
+"mcq": 16,
+"papers": [
+"Combined Science Paper 22",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 53",
+"Paper 61",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "cell-structure",
+"name": "Cell structure",
+"group": "Organisation of the organism",
+"strand": "Organisation of the organism",
+"paper": "Organisation of the organism",
+"code": "2.1",
+"option": null,
+"statements": [
+"2.1.1",
+"2.1.2",
+"2.1.3",
+"2.1.4",
+"2.1.5",
+"2.1.6",
+"2.1.7"
+],
+"statementText": {
+"2.1.1": "Describe and compare the structure of a plant cell with an animal cell, limited to: cell wall, cell membrane, nucleus, cytoplasm, chloroplasts, ribosomes, mitochondria, vacuoles",
+"2.1.2": "Describe the structure of a bacterial cell, limited to: cell wall, cell membrane, cytoplasm, ribosomes, circular DNA, plasmids",
+"2.1.3": "Identify the cell structures listed in 2.1.1 and 2.1.2 in diagrams and images of plant, animal and bacterial cells",
+"2.1.4": "Describe the functions of the structures listed in 2.1.1 and 2.1.2 in plant, animal and bacterial cells",
+"2.1.5": "State that new cells are produced by division of existing cells",
+"2.1.6": "State that specialised cells have specific functions, limited to: (a) ciliated cells – movement of mucus in the trachea and bronchi (b) root hair cells – absorption (c) palisade mesophyll cells – photosynthesis (d) neurones – conduction of electrical impulses (e) red blood cells – transport of oxygen (f) sperm and egg cells (gametes) – reproduction",
+"2.1.7": "Describe the meaning of the terms: cell, tissue, organ, organ system and organism as illustrated by examples given in the syllabus"
+},
+"statementShort": {
+"2.1.1": "",
+"2.1.2": "",
+"2.1.3": "",
+"2.1.4": "",
+"2.1.5": "",
+"2.1.6": "",
+"2.1.7": ""
+},
+"asStatements": [
+"2.1.1",
+"2.1.2",
+"2.1.3",
+"2.1.4",
+"2.1.5",
+"2.1.6",
+"2.1.7"
+],
+"levels": {
+"2.1.1": null,
+"2.1.2": null,
+"2.1.3": null,
+"2.1.4": null,
+"2.1.5": null,
+"2.1.6": null,
+"2.1.7": null
+},
+"parts": 87,
+"marks": 146,
+"essays": 0,
+"mcq": 43,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "size-of-specimens",
+"name": "Size of specimens",
+"group": "Organisation of the organism",
+"strand": "Organisation of the organism",
+"paper": "Organisation of the organism",
+"code": "2.2",
+"option": null,
+"statements": [
+"2.2.1",
+"2.2.2",
+"2.2.3"
+],
+"statementText": {
+"2.2.1": "State and use the formula: magnification = image size ÷ actual size",
+"2.2.2": "Calculate magnification and size of biological specimens using millimetres as units",
+"2.2.3": "Convert measurements between millimetres (mm) and micrometres (μm)"
+},
+"statementShort": {
+"2.2.1": "",
+"2.2.2": "",
+"2.2.3": ""
+},
+"asStatements": [
+"2.2.1",
+"2.2.2"
+],
+"levels": {
+"2.2.1": null,
+"2.2.2": null,
+"2.2.3": null
+},
+"parts": 91,
+"marks": 203,
+"essays": 0,
+"mcq": 21,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 52",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "diffusion",
+"name": "Diffusion",
+"group": "Movement into and out of cells",
+"strand": "Movement into and out of cells",
+"paper": "Movement into and out of cells",
+"code": "3.1",
+"option": null,
+"statements": [
+"3.1.1",
+"3.1.2",
+"3.1.3",
+"3.1.4",
+"3.1.5"
+],
+"statementText": {
+"3.1.1": "Describe diffusion as the net movement of particles from a region of their higher concentration to a region of their lower concentration (i.e. down a concentration gradient), as a result of their random movement",
+"3.1.2": "State that the energy for diffusion comes from the kinetic energy of random movement of molecules and ions",
+"3.1.3": "State that some substances move into and out of cells by diffusion through the cell membrane",
+"3.1.4": "Describe the importance of diffusion of gases and solutes in living organisms",
+"3.1.5": "Investigate the factors that influence diffusion, limited to: surface area, temperature, concentration gradient and distance"
+},
+"statementShort": {
+"3.1.1": "",
+"3.1.2": "",
+"3.1.3": "",
+"3.1.4": "",
+"3.1.5": ""
+},
+"asStatements": [
+"3.1.1",
+"3.1.2",
+"3.1.3",
+"3.1.4",
+"3.1.5"
+],
+"levels": {
+"3.1.1": null,
+"3.1.2": null,
+"3.1.3": null,
+"3.1.4": null,
+"3.1.5": null
+},
+"parts": 124,
+"marks": 214,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 51",
+"Co-ordinated Sciences Paper 61",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 52",
+"Combined Science Paper 62",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 61",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "osmosis",
+"name": "Osmosis",
+"group": "Movement into and out of cells",
+"strand": "Movement into and out of cells",
+"paper": "Movement into and out of cells",
+"code": "3.2",
+"option": null,
+"statements": [
+"3.2.1",
+"3.2.2",
+"3.2.3",
+"3.2.4",
+"3.2.5",
+"3.2.6",
+"3.2.7",
+"3.2.8",
+"3.2.9"
+],
+"statementText": {
+"3.2.1": "Describe the role of water as a solvent in organisms with reference to digestion, excretion and transport",
+"3.2.2": "State that water diffuses through partially permeable membranes by osmosis",
+"3.2.3": "State that water moves into and out of cells by osmosis through the cell membrane",
+"3.2.4": "Investigate osmosis using materials such as dialysis tubing",
+"3.2.5": "Investigate and describe the effects on plant tissues of immersing them in solutions of different concentrations",
+"3.2.6": "State that plants are supported by the pressure of water inside the cells pressing outwards on the cell wall",
+"3.2.7": "Describe osmosis as the net movement of water molecules from a region of higher water potential (dilute solution) to a region of lower water potential (concentrated solution), through a partially permeable membrane",
+"3.2.8": "Explain the effects on plant cells of immersing them in solutions of different concentrations by using the terms: turgid, turgor pressure, plasmolysis, flaccid",
+"3.2.9": "Explain the importance of water potential and osmosis in the uptake and loss of water by organisms"
+},
+"statementShort": {
+"3.2.1": "",
+"3.2.2": "",
+"3.2.3": "",
+"3.2.4": "",
+"3.2.5": "",
+"3.2.6": "",
+"3.2.7": "",
+"3.2.8": "",
+"3.2.9": ""
+},
+"asStatements": [
+"3.2.1",
+"3.2.2",
+"3.2.3",
+"3.2.4",
+"3.2.5",
+"3.2.6"
+],
+"levels": {
+"3.2.1": null,
+"3.2.2": null,
+"3.2.3": null,
+"3.2.4": null,
+"3.2.5": null,
+"3.2.6": null,
+"3.2.7": null,
+"3.2.8": null,
+"3.2.9": null
+},
+"parts": 122,
+"marks": 222,
+"essays": 0,
+"mcq": 31,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 61",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "active-transport",
+"name": "Active transport",
+"group": "Movement into and out of cells",
+"strand": "Movement into and out of cells",
+"paper": "Movement into and out of cells",
+"code": "3.3",
+"option": null,
+"statements": [
+"3.3.1",
+"3.3.2",
+"3.3.3"
+],
+"statementText": {
+"3.3.1": "Describe active transport as the movement of particles through a cell membrane from a region of lower concentration to a region of higher concentration (i.e. against a concentration gradient), using energy from respiration",
+"3.3.2": "Explain the importance of active transport as a process for movement of molecules or ions across membranes, including ion uptake by root hairs",
+"3.3.3": "State that protein carriers move molecules or ions across a membrane during active transport"
+},
+"statementShort": {
+"3.3.1": "",
+"3.3.2": "",
+"3.3.3": ""
+},
+"asStatements": [
+"3.3.1"
+],
+"levels": {
+"3.3.1": null,
+"3.3.2": null,
+"3.3.3": null
+},
+"parts": 34,
+"marks": 68,
+"essays": 0,
+"mcq": 16,
+"papers": [
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 22",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "biological-molecules",
+"name": "Biological molecules",
+"group": "Biological molecules",
+"strand": "Biological molecules",
+"paper": "Biological molecules",
+"code": "4.1",
+"option": null,
+"statements": [
+"4.1.1",
+"4.1.2",
+"4.1.3",
+"4.1.4"
+],
+"statementText": {
+"4.1.1": "List the chemical elements that make up: carbohydrates, fats and proteins",
+"4.1.2": "State that large molecules are made from smaller molecules, limited to: (a) starch, glycogen and cellulose from glucose (b) proteins from amino acids (c) fats and oils from fatty acids and glycerol",
+"4.1.3": "Describe the use of: (a) iodine solution test for starch (b) Benedict’s solution test for reducing sugars (c) biuret test for proteins (d) ethanol emulsion test for fats and oils (e) DCPIP test for vitamin C",
+"4.1.4": "Describe the structure of a DNA molecule: (a) two strands coiled together to form a double helix (b) each strand contains chemicals called bases (c) bonds between pairs of bases hold the strands together (d) the bases always pair up in the same way: A with T, and C with G (full names are not required)"
+},
+"statementShort": {
+"4.1.1": "",
+"4.1.2": "",
+"4.1.3": "",
+"4.1.4": ""
+},
+"asStatements": [
+"4.1.1",
+"4.1.2",
+"4.1.3"
+],
+"levels": {
+"4.1.1": null,
+"4.1.2": null,
+"4.1.3": null,
+"4.1.4": null
+},
+"parts": 234,
+"marks": 431,
+"essays": 0,
+"mcq": 34,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 51",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 53",
+"Co-ordinated Sciences Paper 61",
+"Co-ordinated Sciences Paper 62",
+"Co-ordinated Sciences Paper 63",
+"Combined Science Paper 22",
+"Combined Science Paper 41",
+"Combined Science Paper 51",
+"Combined Science Paper 52",
+"Combined Science Paper 61",
+"Combined Science Paper 62",
+"Combined Science Paper 63",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "enzymes",
+"name": "Enzymes",
+"group": "Enzymes",
+"strand": "Enzymes",
+"paper": "Enzymes",
+"code": "5.1",
+"option": null,
+"statements": [
+"5.1.1",
+"5.1.2",
+"5.1.3",
+"5.1.4",
+"5.1.5",
+"5.1.6",
+"5.1.7",
+"5.1.8",
+"5.1.9"
+],
+"statementText": {
+"5.1.1": "Describe a catalyst as a substance that increases the rate of a chemical reaction and is not changed by the reaction",
+"5.1.2": "Describe enzymes as proteins that are involved in all metabolic reactions, where they function as biological catalysts",
+"5.1.3": "Describe why enzymes are important in all living organisms in terms of a reaction rate necessary to sustain life",
+"5.1.4": "Describe enzyme action with reference to the shape of the active site of an enzyme being complementary to its substrate and the formation of products",
+"5.1.5": "Investigate and describe the effect of changes in temperature and pH on enzyme activity with reference to optimum temperature and denaturation",
+"5.1.6": "Explain enzyme action with reference to: active site, enzyme-substrate complex, substrate and product",
+"5.1.7": "Explain the specificity of enzymes in terms of the complementary shape and fit of the active site with the substrate",
+"5.1.8": "Explain the effect of changes in temperature on enzyme activity in terms of kinetic energy, shape and fit, frequency of effective collisions and denaturation",
+"5.1.9": "Explain the effect of changes in pH on enzyme activity in terms of shape and fit and denaturation"
+},
+"statementShort": {
+"5.1.1": "",
+"5.1.2": "",
+"5.1.3": "",
+"5.1.4": "",
+"5.1.5": "",
+"5.1.6": "",
+"5.1.7": "",
+"5.1.8": "",
+"5.1.9": ""
+},
+"asStatements": [
+"5.1.1",
+"5.1.2",
+"5.1.3",
+"5.1.4",
+"5.1.5"
+],
+"levels": {
+"5.1.1": null,
+"5.1.2": null,
+"5.1.3": null,
+"5.1.4": null,
+"5.1.5": null,
+"5.1.6": null,
+"5.1.7": null,
+"5.1.8": null,
+"5.1.9": null
+},
+"parts": 208,
+"marks": 445,
+"essays": 0,
+"mcq": 42,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 51",
+"Co-ordinated Sciences Paper 61",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 51",
+"Combined Science Paper 61",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "photosynthesis",
+"name": "Photosynthesis",
+"group": "Plant nutrition",
+"strand": "Plant nutrition",
+"paper": "Plant nutrition",
+"code": "6.1",
+"option": null,
+"statements": [
+"6.1.1",
+"6.1.2",
+"6.1.3",
+"6.1.4",
+"6.1.5",
+"6.1.6",
+"6.1.7",
+"6.1.8",
+"6.1.9",
+"6.1.10",
+"6.1.11"
+],
+"statementText": {
+"6.1.1": "Describe photosynthesis as the process by which plants synthesise carbohydrates from raw materials using energy from light",
+"6.1.2": "State the word equation for photosynthesis as: carbon dioxide + water → glucose + oxygen in the presence of light and chlorophyll",
+"6.1.3": "State that chlorophyll is a green pigment that is found in chloroplasts",
+"6.1.4": "State that chlorophyll transfers energy from light into energy in chemicals, for the synthesis of carbohydrates",
+"6.1.5": "Outline the subsequent use and storage of the carbohydrates made in photosynthesis, limited to: (a) starch as an energy store (b) cellulose to build cell walls (c) glucose used in respiration to provide energy (d) sucrose for transport in the phloem (e) nectar to attract insects for pollination",
+"6.1.6": "Explain the importance of: (a) nitrate ions for making amino acids (b) magnesium ions for making chlorophyll",
+"6.1.7": "Investigate the need for chlorophyll, light and carbon dioxide for photosynthesis, using appropriate controls",
+"6.1.8": "Investigate and describe the effects of varying light intensity, carbon dioxide concentration and temperature on the rate of photosynthesis",
+"6.1.9": "Investigate and describe the effect of light and dark conditions on gas exchange in an aquatic plant using hydrogencarbonate indicator solution",
+"6.1.10": "State the balanced chemical equation for photosynthesis as: 6CO2 + 6H2O → C6H12O6 + 6O2",
+"6.1.11": "Identify and explain the limiting factors of photosynthesis in different environmental conditions"
+},
+"statementShort": {
+"6.1.1": "",
+"6.1.2": "",
+"6.1.3": "",
+"6.1.4": "",
+"6.1.5": "",
+"6.1.6": "",
+"6.1.7": "",
+"6.1.8": "",
+"6.1.9": "",
+"6.1.10": "",
+"6.1.11": ""
+},
+"asStatements": [
+"6.1.1",
+"6.1.2",
+"6.1.3",
+"6.1.4",
+"6.1.5",
+"6.1.6",
+"6.1.7",
+"6.1.8",
+"6.1.9"
+],
+"levels": {
+"6.1.1": null,
+"6.1.2": null,
+"6.1.3": null,
+"6.1.4": null,
+"6.1.5": null,
+"6.1.6": null,
+"6.1.7": null,
+"6.1.8": null,
+"6.1.9": null,
+"6.1.10": null,
+"6.1.11": null
+},
+"parts": 141,
+"marks": 283,
+"essays": 0,
+"mcq": 41,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "leaf-structure",
+"name": "Leaf structure",
+"group": "Plant nutrition",
+"strand": "Plant nutrition",
+"paper": "Plant nutrition",
+"code": "6.2",
+"option": null,
+"statements": [
+"6.2.1",
+"6.2.2",
+"6.2.3"
+],
+"statementText": {
+"6.2.1": "State that most leaves have a large surface area and are thin, and explain how these features are adaptations for photosynthesis",
+"6.2.2": "Identify in diagrams and images the following structures in the leaf of a dicotyledonous plant: chloroplasts, cuticle, guard cells and stomata, upper and lower epidermis, palisade mesophyll, spongy mesophyll, air spaces, vascular bundles, xylem and phloem",
+"6.2.3": "Explain how the structures listed in 6.2.2 adapt leaves for photosynthesis"
+},
+"statementShort": {
+"6.2.1": "",
+"6.2.2": "",
+"6.2.3": ""
+},
+"asStatements": [
+"6.2.1",
+"6.2.2",
+"6.2.3"
+],
+"levels": {
+"6.2.1": null,
+"6.2.2": null,
+"6.2.3": null
+},
+"parts": 75,
+"marks": 168,
+"essays": 0,
+"mcq": 15,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 51",
+"Co-ordinated Sciences Paper 61",
+"Combined Science Paper 21",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "diet",
+"name": "Diet",
+"group": "Human nutrition",
+"strand": "Human nutrition",
+"paper": "Human nutrition",
+"code": "7.1",
+"option": null,
+"statements": [
+"7.1.1",
+"7.1.2",
+"7.1.3"
+],
+"statementText": {
+"7.1.1": "Describe what is meant by a balanced diet",
+"7.1.2": "State the principal dietary sources and describe the importance of: (a) carbohydrates (b) fats and oils (c) proteins (d) vitamins, limited to C and D (e) mineral ions, limited to calcium and iron (f) fibre (roughage) (g) water",
+"7.1.3": "State the causes of scurvy and rickets"
+},
+"statementShort": {
+"7.1.1": "",
+"7.1.2": "",
+"7.1.3": ""
+},
+"asStatements": [
+"7.1.1",
+"7.1.2",
+"7.1.3"
+],
+"levels": {
+"7.1.1": null,
+"7.1.2": null,
+"7.1.3": null
+},
+"parts": 53,
+"marks": 91,
+"essays": 0,
+"mcq": 17,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 51",
+"Paper 53",
+"Paper 61",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "digestive-system",
+"name": "Digestive system",
+"group": "Human nutrition",
+"strand": "Human nutrition",
+"paper": "Human nutrition",
+"code": "7.2",
+"option": null,
+"statements": [
+"7.2.1",
+"7.2.2"
+],
+"statementText": {
+"7.2.1": "Identify in diagrams and images the main organs of the digestive system, limited to: (a) alimentary canal: mouth, oesophagus, stomach, small intestine (duodenum and ileum) and large intestine (colon, rectum, anus) (b) associated organs: salivary glands, pancreas, liver and gall bladder",
+"7.2.2": "Describe the functions of the organs of the digestive system listed in 7.2.1, in relation to: (a) ingestion – the taking of substances, e.g. food and drink, into the body (b) digestion – the breakdown of food (c) absorption – the movement of nutrients from the intestines into the blood (d) assimilation – uptake and use of nutrients by cells (e) egestion – the removal of undigested food from the body as faeces"
+},
+"statementShort": {
+"7.2.1": "",
+"7.2.2": ""
+},
+"asStatements": [
+"7.2.1",
+"7.2.2"
+],
+"levels": {
+"7.2.1": null,
+"7.2.2": null
+},
+"parts": 44,
+"marks": 78,
+"essays": 0,
+"mcq": 21,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 53",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "physical-digestion",
+"name": "Physical digestion",
+"group": "Human nutrition",
+"strand": "Human nutrition",
+"paper": "Human nutrition",
+"code": "7.3",
+"option": null,
+"statements": [
+"7.3.1",
+"7.3.2",
+"7.3.3",
+"7.3.4",
+"7.3.5",
+"7.3.6",
+"7.3.7"
+],
+"statementText": {
+"7.3.1": "Describe physical digestion as the breakdown of food into smaller pieces without chemical change to the food molecules",
+"7.3.2": "State that physical digestion increases the surface area of food for the action of enzymes in chemical digestion",
+"7.3.3": "Identify in diagrams and images the types of human teeth: incisors, canines, premolars and molars",
+"7.3.4": "Describe the structure of human teeth, limited to: enamel, dentine, pulp, nerves, blood vessels and cement, and understand that teeth are embedded in bone and the gums",
+"7.3.5": "Describe the functions of the types of human teeth in physical digestion of food",
+"7.3.6": "Describe the function of the stomach in physical digestion",
+"7.3.7": "Outline the role of bile in emulsifying fats and oils to increase the surface area for chemical digestion"
+},
+"statementShort": {
+"7.3.1": "",
+"7.3.2": "",
+"7.3.3": "",
+"7.3.4": "",
+"7.3.5": "",
+"7.3.6": "",
+"7.3.7": ""
+},
+"asStatements": [
+"7.3.1",
+"7.3.2",
+"7.3.3",
+"7.3.4",
+"7.3.5",
+"7.3.6"
+],
+"levels": {
+"7.3.1": null,
+"7.3.2": null,
+"7.3.3": null,
+"7.3.4": null,
+"7.3.5": null,
+"7.3.6": null,
+"7.3.7": null
+},
+"parts": 28,
+"marks": 62,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 42",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "chemical-digestion",
+"name": "Chemical digestion",
+"group": "Human nutrition",
+"strand": "Human nutrition",
+"paper": "Human nutrition",
+"code": "7.4",
+"option": null,
+"statements": [
+"7.4.1",
+"7.4.2",
+"7.4.3",
+"7.4.4",
+"7.4.5",
+"7.4.6",
+"7.4.7",
+"7.4.8"
+],
+"statementText": {
+"7.4.1": "Describe chemical digestion as the break down of large insoluble molecules into small soluble molecules",
+"7.4.2": "State the role of chemical digestion in producing small soluble molecules that can be absorbed",
+"7.4.3": "Describe the functions of enzymes as follows: (a) amylase breaks down starch to simple reducing sugars (b) proteases break down protein to amino acids (c) lipase breaks down fats and oils to fatty acids and glycerol",
+"7.4.4": "State where, in the digestive system, amylase, protease and lipase are secreted and where they act",
+"7.4.5": "Describe the functions of hydrochloric acid in gastric juice, limited to killing harmful microorganisms in food and providing an acidic pH for optimum enzyme activity",
+"7.4.6": "Describe the digestion of starch in the digestive system: (a) amylase breaks down starch to maltose (b) maltase breaks down maltose to glucose on the membranes of the epithelium lining the small intestine",
+"7.4.7": "Describe the digestion of protein by proteases in the digestive system: (a) pepsin breaks down protein in the acidic conditions of the stomach (b) trypsin breaks down protein in the alkaline conditions of the small intestine",
+"7.4.8": "Explain that bile is an alkaline mixture that neutralises the acidic mixture of food and gastric juices entering the duodenum from the stomach, to provide a suitable pH for enzyme action"
+},
+"statementShort": {
+"7.4.1": "",
+"7.4.2": "",
+"7.4.3": "",
+"7.4.4": "",
+"7.4.5": "",
+"7.4.6": "",
+"7.4.7": "",
+"7.4.8": ""
+},
+"asStatements": [
+"7.4.1",
+"7.4.2",
+"7.4.3",
+"7.4.4",
+"7.4.5"
+],
+"levels": {
+"7.4.1": null,
+"7.4.2": null,
+"7.4.3": null,
+"7.4.4": null,
+"7.4.5": null,
+"7.4.6": null,
+"7.4.7": null,
+"7.4.8": null
+},
+"parts": 92,
+"marks": 187,
+"essays": 0,
+"mcq": 38,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 53",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "absorption",
+"name": "Absorption",
+"group": "Human nutrition",
+"strand": "Human nutrition",
+"paper": "Human nutrition",
+"code": "7.5",
+"option": null,
+"statements": [
+"7.5.1",
+"7.5.2",
+"7.5.3",
+"7.5.4",
+"7.5.5"
+],
+"statementText": {
+"7.5.1": "State that the small intestine is the region where nutrients are absorbed",
+"7.5.2": "State that most water is absorbed from the small intestine but that some is also absorbed from the colon",
+"7.5.3": "Explain the significance of villi and microvilli in increasing the internal surface area of the small intestine",
+"7.5.4": "Describe the structure of a villus",
+"7.5.5": "Describe the roles of capillaries and lacteals in villi"
+},
+"statementShort": {
+"7.5.1": "",
+"7.5.2": "",
+"7.5.3": "",
+"7.5.4": "",
+"7.5.5": ""
+},
+"asStatements": [
+"7.5.1",
+"7.5.2"
+],
+"levels": {
+"7.5.1": null,
+"7.5.2": null,
+"7.5.3": null,
+"7.5.4": null,
+"7.5.5": null
+},
+"parts": 32,
+"marks": 49,
+"essays": 0,
+"mcq": 19,
+"papers": [
+"Combined Science Paper 21",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 53",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "xylem-and-phloem",
+"name": "Xylem and phloem",
+"group": "Transport in plants",
+"strand": "Transport in plants",
+"paper": "Transport in plants",
+"code": "8.1",
+"option": null,
+"statements": [
+"8.1.1",
+"8.1.2",
+"8.1.3"
+],
+"statementText": {
+"8.1.1": "State the functions of xylem and phloem: (a) xylem – transport of water and mineral ions, and support (b) phloem – transport of sucrose and amino acids",
+"8.1.2": "Identify in diagrams and images the position of xylem and phloem as seen in sections of roots, stems and leaves of non-woody dicotyledonous plants",
+"8.1.3": "Relate the structure of xylem vessels to their function, limited to: (a) thick walls with lignin (details of lignification are not required) (b) no cell contents (c) cells joined end to end with no cross walls to form a long continuous tube"
+},
+"statementShort": {
+"8.1.1": "",
+"8.1.2": "",
+"8.1.3": ""
+},
+"asStatements": [
+"8.1.1",
+"8.1.2"
+],
+"levels": {
+"8.1.1": null,
+"8.1.2": null,
+"8.1.3": null
+},
+"parts": 49,
+"marks": 110,
+"essays": 0,
+"mcq": 13,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 52",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 61"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "water-uptake",
+"name": "Water uptake",
+"group": "Transport in plants",
+"strand": "Transport in plants",
+"paper": "Transport in plants",
+"code": "8.2",
+"option": null,
+"statements": [
+"8.2.1",
+"8.2.2",
+"8.2.3",
+"8.2.4"
+],
+"statementText": {
+"8.2.1": "Identify in diagrams and images root hair cells and state their functions",
+"8.2.2": "State that the large surface area of root hairs increases the uptake of water and mineral ions",
+"8.2.3": "Outline the pathway taken by water through the root, stem and leaf as: root hair cells, root cortex cells, xylem, mesophyll cells",
+"8.2.4": "Investigate, using a suitable stain, the pathway of water through the above-ground parts of a plant"
+},
+"statementShort": {
+"8.2.1": "",
+"8.2.2": "",
+"8.2.3": "",
+"8.2.4": ""
+},
+"asStatements": [
+"8.2.1",
+"8.2.2",
+"8.2.3",
+"8.2.4"
+],
+"levels": {
+"8.2.1": null,
+"8.2.2": null,
+"8.2.3": null,
+"8.2.4": null
+},
+"parts": 37,
+"marks": 68,
+"essays": 0,
+"mcq": 12,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 61"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "transpiration",
+"name": "Transpiration",
+"group": "Transport in plants",
+"strand": "Transport in plants",
+"paper": "Transport in plants",
+"code": "8.3",
+"option": null,
+"statements": [
+"8.3.1",
+"8.3.2",
+"8.3.3",
+"8.3.4",
+"8.3.5",
+"8.3.6",
+"8.3.7"
+],
+"statementText": {
+"8.3.1": "Describe transpiration as the loss of water vapour from leaves",
+"8.3.2": "State that water evaporates from the surfaces of the mesophyll cells into the air spaces and then diffuses out of the leaves through the stomata as water vapour",
+"8.3.3": "Investigate and describe the effects of variation of temperature and wind speed on transpiration rate",
+"8.3.4": "Explain how water vapour loss is related to: the large internal surface area provided by the interconnecting air spaces between mesophyll cells and the size and number of stomata",
+"8.3.5": "Explain the mechanism by which water moves upwards in the xylem in terms of a transpiration pull that draws up a column of water molecules, held together by forces of attraction between water molecules",
+"8.3.6": "Explain the effects on the rate of transpiration of varying the following factors: temperature, wind speed and humidity",
+"8.3.7": "Explain how and why wilting occurs"
+},
+"statementShort": {
+"8.3.1": "",
+"8.3.2": "",
+"8.3.3": "",
+"8.3.4": "",
+"8.3.5": "",
+"8.3.6": "",
+"8.3.7": ""
+},
+"asStatements": [
+"8.3.1",
+"8.3.2",
+"8.3.3"
+],
+"levels": {
+"8.3.1": null,
+"8.3.2": null,
+"8.3.3": null,
+"8.3.4": null,
+"8.3.5": null,
+"8.3.6": null,
+"8.3.7": null
+},
+"parts": 102,
+"marks": 220,
+"essays": 0,
+"mcq": 24,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 63",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "translocation",
+"name": "Translocation",
+"group": "Transport in plants",
+"strand": "Transport in plants",
+"paper": "Transport in plants",
+"code": "8.4",
+"option": null,
+"statements": [
+"8.4.1",
+"8.4.2",
+"8.4.3"
+],
+"statementText": {
+"8.4.1": "Describe translocation as the movement of sucrose and amino acids in phloem from sources to sinks",
+"8.4.2": "Describe: (a) sources as the parts of plants that release sucrose or amino acids (b) sinks as the parts of plants that use or store sucrose or amino acids",
+"8.4.3": "Explain why some parts of a plant may act as a source and a sink at different times"
+},
+"statementShort": {
+"8.4.1": "",
+"8.4.2": "",
+"8.4.3": ""
+},
+"asStatements": [],
+"levels": {
+"8.4.1": null,
+"8.4.2": null,
+"8.4.3": null
+},
+"parts": 31,
+"marks": 59,
+"essays": 0,
+"mcq": 18,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "circulatory-systems",
+"name": "Circulatory systems",
+"group": "Transport in animals",
+"strand": "Transport in animals",
+"paper": "Transport in animals",
+"code": "9.1",
+"option": null,
+"statements": [
+"9.1.1",
+"9.1.2",
+"9.1.3",
+"9.1.4"
+],
+"statementText": {
+"9.1.1": "Describe the circulatory system as a system of blood vessels with a pump and valves to ensure one-way flow of blood",
+"9.1.2": "Describe the single circulation of a fish",
+"9.1.3": "Describe the double circulation of a mammal",
+"9.1.4": "Explain the advantages of a double circulation"
+},
+"statementShort": {
+"9.1.1": "",
+"9.1.2": "",
+"9.1.3": "",
+"9.1.4": ""
+},
+"asStatements": [
+"9.1.1"
+],
+"levels": {
+"9.1.1": null,
+"9.1.2": null,
+"9.1.3": null,
+"9.1.4": null
+},
+"parts": 29,
+"marks": 54,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "heart",
+"name": "Heart",
+"group": "Transport in animals",
+"strand": "Transport in animals",
+"paper": "Transport in animals",
+"code": "9.2",
+"option": null,
+"statements": [
+"9.2.1",
+"9.2.2",
+"9.2.3",
+"9.2.4",
+"9.2.5",
+"9.2.6",
+"9.2.7",
+"9.2.8",
+"9.2.9",
+"9.2.10",
+"9.2.11"
+],
+"statementText": {
+"9.2.1": "Identify in diagrams and images the structures of the mammalian heart, limited to: muscular wall, septum, left and right ventricles, left and right atria, one-way valves and coronary arteries",
+"9.2.2": "State that blood is pumped away from the heart in arteries and returns to the heart in veins",
+"9.2.3": "State that the activity of the heart may be monitored by: ECG, pulse rate and listening to sounds of valves closing",
+"9.2.4": "Investigate and describe the effect of physical activity on the heart rate",
+"9.2.5": "Describe coronary heart disease in terms of the blockage of coronary arteries and state the possible risk factors including: diet, lack of exercise, stress, smoking, genetic predisposition, age and sex",
+"9.2.6": "Discuss the roles of diet and exercise in reducing the risk of coronary heart disease",
+"9.2.7": "Identify in diagrams and images the atrioventricular and semilunar valves in the mammalian heart",
+"9.2.8": "Explain the relative thickness of: (a) the muscle walls of the left and right ventricles (b) the muscle walls of the atria compared to those of the ventricles",
+"9.2.9": "Explain the importance of the septum in separating oxygenated and deoxygenated blood",
+"9.2.10": "Describe the functioning of the heart in terms of the contraction of muscles of the atria and ventricles and the action of the valves",
+"9.2.11": "Explain the effect of physical activity on the heart rate"
+},
+"statementShort": {
+"9.2.1": "",
+"9.2.2": "",
+"9.2.3": "",
+"9.2.4": "",
+"9.2.5": "",
+"9.2.6": "",
+"9.2.7": "",
+"9.2.8": "",
+"9.2.9": "",
+"9.2.10": "",
+"9.2.11": ""
+},
+"asStatements": [
+"9.2.1",
+"9.2.2",
+"9.2.3",
+"9.2.4",
+"9.2.5",
+"9.2.6"
+],
+"levels": {
+"9.2.1": null,
+"9.2.2": null,
+"9.2.3": null,
+"9.2.4": null,
+"9.2.5": null,
+"9.2.6": null,
+"9.2.7": null,
+"9.2.8": null,
+"9.2.9": null,
+"9.2.10": null,
+"9.2.11": null
+},
+"parts": 88,
+"marks": 164,
+"essays": 0,
+"mcq": 27,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 63",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 63",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "blood-vessels",
+"name": "Blood vessels",
+"group": "Transport in animals",
+"strand": "Transport in animals",
+"paper": "Transport in animals",
+"code": "9.3",
+"option": null,
+"statements": [
+"9.3.1",
+"9.3.2",
+"9.3.3",
+"9.3.4",
+"9.3.5",
+"9.3.6"
+],
+"statementText": {
+"9.3.1": "Describe the structure of arteries, veins and capillaries, limited to: relative thickness of wall, diameter of the lumen and the presence of valves in veins",
+"9.3.2": "State the functions of capillaries",
+"9.3.3": "Identify in diagrams and images the main blood vessels to and from the: (a) heart, limited to: vena cava, aorta, pulmonary artery and pulmonary vein (b) lungs, limited to: pulmonary artery and pulmonary vein (c) kidney, limited to: renal artery and renal vein",
+"9.3.4": "Explain how the structure of arteries and veins is related to the pressure of the blood that they transport",
+"9.3.5": "Explain how the structure of capillaries is related to their functions",
+"9.3.6": "Identify, in diagrams and images, the main blood vessels to and from the liver as: hepatic artery, hepatic veins and hepatic portal vein"
+},
+"statementShort": {
+"9.3.1": "",
+"9.3.2": "",
+"9.3.3": "",
+"9.3.4": "",
+"9.3.5": "",
+"9.3.6": ""
+},
+"asStatements": [
+"9.3.1",
+"9.3.2",
+"9.3.3"
+],
+"levels": {
+"9.3.1": null,
+"9.3.2": null,
+"9.3.3": null,
+"9.3.4": null,
+"9.3.5": null,
+"9.3.6": null
+},
+"parts": 40,
+"marks": 67,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 21",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "blood",
+"name": "Blood",
+"group": "Transport in animals",
+"strand": "Transport in animals",
+"paper": "Transport in animals",
+"code": "9.4",
+"option": null,
+"statements": [
+"9.4.1",
+"9.4.2",
+"9.4.3",
+"9.4.4",
+"9.4.5",
+"9.4.6",
+"9.4.7"
+],
+"statementText": {
+"9.4.1": "List the components of blood as: red blood cells, white blood cells, platelets and plasma",
+"9.4.2": "Identify red and white blood cells in photomicrographs and diagrams",
+"9.4.3": "State the functions of the following components of blood: (a) red blood cells in transporting oxygen, including the role of haemoglobin (b) white blood cells in phagocytosis and antibody production (c) platelets in clotting (details are not required) (d) plasma in the transport of blood cells, ions, nutrients, urea, hormones and carbon dioxide",
+"9.4.4": "State the roles of blood clotting as preventing blood loss and the entry of pathogens",
+"9.4.5": "Identify lymphocytes and phagocytes in photomicrographs and diagrams",
+"9.4.6": "State the functions of: (a) lymphocytes – antibody production (b) phagocytes – engulfing pathogens by phagocytosis",
+"9.4.7": "Describe the process of clotting as the conversion of fibrinogen to fibrin to form a mesh"
+},
+"statementShort": {
+"9.4.1": "",
+"9.4.2": "",
+"9.4.3": "",
+"9.4.4": "",
+"9.4.5": "",
+"9.4.6": "",
+"9.4.7": ""
+},
+"asStatements": [
+"9.4.1",
+"9.4.2",
+"9.4.3",
+"9.4.4"
+],
+"levels": {
+"9.4.1": null,
+"9.4.2": null,
+"9.4.3": null,
+"9.4.4": null,
+"9.4.5": null,
+"9.4.6": null,
+"9.4.7": null
+},
+"parts": 59,
+"marks": 109,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 22",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 61"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "diseases-and-immunity",
+"name": "Diseases and immunity",
+"group": "Diseases and immunity",
+"strand": "Diseases and immunity",
+"paper": "Diseases and immunity",
+"code": "10.1",
+"option": null,
+"statements": [
+"10.1.1",
+"10.1.2",
+"10.1.3",
+"10.1.4",
+"10.1.5",
+"10.1.6",
+"10.1.7",
+"10.1.8",
+"10.1.9",
+"10.1.10",
+"10.1.11",
+"10.1.12",
+"10.1.13",
+"10.1.14",
+"10.1.15",
+"10.1.16",
+"10.1.17"
+],
+"statementText": {
+"10.1.1": "Describe a pathogen as a disease-causing organism",
+"10.1.2": "Describe a transmissible disease as a disease in which the pathogen can be passed from one host to another",
+"10.1.3": "State that a pathogen is transmitted: (a) by direct contact, including through blood and other body fluids (b) indirectly, including from contaminated surfaces, food, animals and air",
+"10.1.4": "Describe the body defences, limited to: skin, hairs in the nose, mucus, stomach acid and white blood cells",
+"10.1.5": "Explain the importance of the following in controlling the spread of disease: (a) a clean water supply (b) hygienic food preparation (c) good personal hygiene (d) waste disposal (e) sewage treatment (details of the stages of sewage treatment are not required)",
+"10.1.6": "Describe active immunity as defence against a pathogen by antibody production in the body",
+"10.1.7": "State that each pathogen has its own antigens, which have specific shapes",
+"10.1.8": "Describe antibodies as proteins that bind to antigens leading to direct destruction of pathogens or marking of pathogens for destruction by phagocytes",
+"10.1.9": "State that specific antibodies have complementary shapes which fit specific antigens",
+"10.1.10": "Explain that active immunity is gained after an infection by a pathogen or by vaccination",
+"10.1.11": "Outline the process of vaccination: (a) weakened pathogens or their antigens are put into the body (b) the antigens stimulate an immune response by lymphocytes which produce antibodies (c) memory cells are produced that give long-term immunity",
+"10.1.12": "Explain the role of vaccination in controlling the spread of diseases",
+"10.1.13": "Explain that passive immunity is a short-term defence against a pathogen by antibodies acquired from another individual, including across the placenta and in breast milk",
+"10.1.14": "Explain the importance of breast-feeding for the development of passive immunity in infants",
+"10.1.15": "State that memory cells are not produced in passive immunity",
+"10.1.16": "Describe cholera as a disease caused by a bacterium which is transmitted in contaminated water",
+"10.1.17": "Explain that the cholera bacterium produces a toxin that causes secretion of chloride ions into the small intestine, causing osmotic movement of water into the gut, causing diarrhoea, dehydration and loss of ions from the blood"
+},
+"statementShort": {
+"10.1.1": "",
+"10.1.2": "",
+"10.1.3": "",
+"10.1.4": "",
+"10.1.5": "",
+"10.1.6": "",
+"10.1.7": "",
+"10.1.8": "",
+"10.1.9": "",
+"10.1.10": "",
+"10.1.11": "",
+"10.1.12": "",
+"10.1.13": "",
+"10.1.14": "",
+"10.1.15": "",
+"10.1.16": "",
+"10.1.17": ""
+},
+"asStatements": [
+"10.1.1",
+"10.1.2",
+"10.1.3",
+"10.1.4",
+"10.1.5"
+],
+"levels": {
+"10.1.1": null,
+"10.1.2": null,
+"10.1.3": null,
+"10.1.4": null,
+"10.1.5": null,
+"10.1.6": null,
+"10.1.7": null,
+"10.1.8": null,
+"10.1.9": null,
+"10.1.10": null,
+"10.1.11": null,
+"10.1.12": null,
+"10.1.13": null,
+"10.1.14": null,
+"10.1.15": null,
+"10.1.16": null,
+"10.1.17": null
+},
+"parts": 65,
+"marks": 116,
+"essays": 0,
+"mcq": 29,
+"papers": [
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "gas-exchange-in-humans",
+"name": "Gas exchange in humans",
+"group": "Gas exchange in humans",
+"strand": "Gas exchange in humans",
+"paper": "Gas exchange in humans",
+"code": "11.1",
+"option": null,
+"statements": [
+"11.1.1",
+"11.1.2",
+"11.1.3",
+"11.1.4",
+"11.1.5",
+"11.1.6",
+"11.1.7",
+"11.1.8",
+"11.1.9",
+"11.1.10",
+"11.1.11"
+],
+"statementText": {
+"11.1.1": "Describe the features of gas exchange surfaces in humans, limited to: large surface area, thin surface, good blood supply and good ventilation with air",
+"11.1.2": "Identify in diagrams and images the following parts of the breathing system: lungs, diaphragm, ribs, intercostal muscles, larynx, trachea, bronchi, bronchioles, alveoli and associated capillaries",
+"11.1.3": "Investigate the differences in composition between inspired and expired air using limewater as a test for carbon dioxide",
+"11.1.4": "Describe the differences in composition between inspired and expired air, limited to: oxygen, carbon dioxide and water vapour",
+"11.1.5": "Investigate and describe the effects of physical activity on the rate and depth of breathing",
+"11.1.6": "Identify in diagrams and images the internal and external intercostal muscles",
+"11.1.7": "State the function of cartilage in the trachea",
+"11.1.8": "Explain the role of the ribs, the internal and external intercostal muscles and the diaphragm in producing volume and pressure changes in the thorax leading to the ventilation of the lungs",
+"11.1.9": "Explain the differences in composition between inspired and expired air",
+"11.1.10": "Explain the link between physical activity and the rate and depth of breathing in terms of: an increased carbon dioxide concentration in the blood, which is detected by the brain, leading to an increased rate and greater depth of breathing",
+"11.1.11": "Explain the role of goblet cells, mucus and ciliated cells in protecting the breathing system from pathogens and particles"
+},
+"statementShort": {
+"11.1.1": "",
+"11.1.2": "",
+"11.1.3": "",
+"11.1.4": "",
+"11.1.5": "",
+"11.1.6": "",
+"11.1.7": "",
+"11.1.8": "",
+"11.1.9": "",
+"11.1.10": "",
+"11.1.11": ""
+},
+"asStatements": [
+"11.1.1",
+"11.1.2",
+"11.1.3",
+"11.1.4",
+"11.1.5"
+],
+"levels": {
+"11.1.1": null,
+"11.1.2": null,
+"11.1.3": null,
+"11.1.4": null,
+"11.1.5": null,
+"11.1.6": null,
+"11.1.7": null,
+"11.1.8": null,
+"11.1.9": null,
+"11.1.10": null,
+"11.1.11": null
+},
+"parts": 97,
+"marks": 182,
+"essays": 0,
+"mcq": 33,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 43",
+"Combined Science Paper 63",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "respiration",
+"name": "Respiration",
+"group": "Respiration",
+"strand": "Respiration",
+"paper": "Respiration",
+"code": "12.1",
+"option": null,
+"statements": [
+"12.1.1",
+"12.1.2"
+],
+"statementText": {
+"12.1.1": "State the uses of energy in living organisms, including: muscle contraction, protein synthesis, cell division, active transport, growth, the passage of nerve impulses and the maintenance of a constant body temperature",
+"12.1.2": "Investigate and describe the effect of temperature on respiration in yeast"
+},
+"statementShort": {
+"12.1.1": "",
+"12.1.2": ""
+},
+"asStatements": [
+"12.1.1",
+"12.1.2"
+],
+"levels": {
+"12.1.1": null,
+"12.1.2": null
+},
+"parts": 86,
+"marks": 169,
+"essays": 0,
+"mcq": 7,
+"papers": [
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "aerobic-respiration",
+"name": "Aerobic respiration",
+"group": "Respiration",
+"strand": "Respiration",
+"paper": "Respiration",
+"code": "12.2",
+"option": null,
+"statements": [
+"12.2.1",
+"12.2.2",
+"12.2.3"
+],
+"statementText": {
+"12.2.1": "Describe aerobic respiration as the chemical reactions in cells that use oxygen to break down nutrient molecules to release energy",
+"12.2.2": "State the word equation for aerobic respiration as: glucose + oxygen → carbon dioxide + water",
+"12.2.3": "State the balanced chemical equation for aerobic respiration as: C6H12O6 + 6O2 → 6CO2 + 6H2O"
+},
+"statementShort": {
+"12.2.1": "",
+"12.2.2": "",
+"12.2.3": ""
+},
+"asStatements": [
+"12.2.1",
+"12.2.2"
+],
+"levels": {
+"12.2.1": null,
+"12.2.2": null,
+"12.2.3": null
+},
+"parts": 45,
+"marks": 88,
+"essays": 0,
+"mcq": 15,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 53",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "anaerobic-respiration",
+"name": "Anaerobic respiration",
+"group": "Respiration",
+"strand": "Respiration",
+"paper": "Respiration",
+"code": "12.3",
+"option": null,
+"statements": [
+"12.3.1",
+"12.3.2",
+"12.3.3",
+"12.3.4",
+"12.3.5",
+"12.3.6",
+"12.3.7"
+],
+"statementText": {
+"12.3.1": "Describe anaerobic respiration as the chemical reactions in cells that break down nutrient molecules to release energy without using oxygen",
+"12.3.2": "State that anaerobic respiration releases much less energy per glucose molecule than aerobic respiration",
+"12.3.3": "State the word equation for anaerobic respiration in yeast as: glucose → alcohol + carbon dioxide",
+"12.3.4": "State the word equation for anaerobic respiration in muscles during vigorous exercise as: glucose → lactic acid",
+"12.3.5": "State the balanced chemical equation for anaerobic respiration in yeast as: C6H12O6 → 2C2H5OH + 2CO2",
+"12.3.6": "State that lactic acid builds up in muscles and blood during vigorous exercise causing an oxygen debt",
+"12.3.7": "Outline how the oxygen debt is removed after exercise, limited to: (a) continuation of fast heart rate to transport lactic acid in the blood from the muscles to the liver (b) continuation of deeper and faster breathing to supply oxygen for aerobic respiration of lactic acid (c) aerobic respiration of lactic acid in the liver"
+},
+"statementShort": {
+"12.3.1": "",
+"12.3.2": "",
+"12.3.3": "",
+"12.3.4": "",
+"12.3.5": "",
+"12.3.6": "",
+"12.3.7": ""
+},
+"asStatements": [
+"12.3.1",
+"12.3.2",
+"12.3.3",
+"12.3.4"
+],
+"levels": {
+"12.3.1": null,
+"12.3.2": null,
+"12.3.3": null,
+"12.3.4": null,
+"12.3.5": null,
+"12.3.6": null,
+"12.3.7": null
+},
+"parts": 78,
+"marks": 154,
+"essays": 0,
+"mcq": 25,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "excretion-in-humans",
+"name": "Excretion in humans",
+"group": "Excretion in humans",
+"strand": "Excretion in humans",
+"paper": "Excretion in humans",
+"code": "13.1",
+"option": null,
+"statements": [
+"13.1.1",
+"13.1.2",
+"13.1.3",
+"13.1.4",
+"13.1.5",
+"13.1.6",
+"13.1.7",
+"13.1.8",
+"13.1.9"
+],
+"statementText": {
+"13.1.1": "State that carbon dioxide is excreted through the lungs",
+"13.1.2": "State that the kidneys excrete urea and excess water and ions",
+"13.1.3": "Identify in diagrams and images the kidneys, ureters, bladder and urethra",
+"13.1.4": "Identify in diagrams and images the structure of the kidney, limited to the cortex and medulla",
+"13.1.5": "Outline the structure and function of a nephron and its associated blood vessels, limited to: (a) the role of the glomerulus in the filtration from the blood of water, glucose, urea and ions (b) the role of the nephron in the reabsorption of all of the glucose, some of the ions and most of the water back into the blood (c) the formation of urine containing urea, excess water and excess ions (details of these processes are not required)",
+"13.1.6": "Describe the role of the liver in the assimilation of amino acids by converting them to proteins",
+"13.1.7": "State that urea is formed in the liver from excess amino acids",
+"13.1.8": "Describe deamination as the removal of the nitrogen-containing part of amino acids to form urea",
+"13.1.9": "Explain the importance of excretion, limited to toxicity of urea"
+},
+"statementShort": {
+"13.1.1": "",
+"13.1.2": "",
+"13.1.3": "",
+"13.1.4": "",
+"13.1.5": "",
+"13.1.6": "",
+"13.1.7": "",
+"13.1.8": "",
+"13.1.9": ""
+},
+"asStatements": [
+"13.1.1",
+"13.1.2",
+"13.1.3"
+],
+"levels": {
+"13.1.1": null,
+"13.1.2": null,
+"13.1.3": null,
+"13.1.4": null,
+"13.1.5": null,
+"13.1.6": null,
+"13.1.7": null,
+"13.1.8": null,
+"13.1.9": null
+},
+"parts": 49,
+"marks": 99,
+"essays": 0,
+"mcq": 27,
+"papers": [
+"Co-ordinated Sciences Paper 53",
+"Co-ordinated Sciences Paper 63",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "coordination-and-response",
+"name": "Coordination and response",
+"group": "Coordination and response",
+"strand": "Coordination and response",
+"paper": "Coordination and response",
+"code": "14.1",
+"option": null,
+"statements": [
+"14.1.1",
+"14.1.2",
+"14.1.3",
+"14.1.4",
+"14.1.5",
+"14.1.6",
+"14.1.7",
+"14.1.8",
+"14.1.9",
+"14.1.10"
+],
+"statementText": {
+"14.1.1": "State that electrical impulses travel along neurones",
+"14.1.2": "Describe the mammalian nervous system in terms of: (a) the central nervous system (CNS) consisting of the brain and the spinal cord (b) the peripheral nervous system (PNS) consisting of the nerves outside of the brain and spinal cord",
+"14.1.3": "Describe the role of the nervous system as coordination and regulation of body functions",
+"14.1.4": "Identify in diagrams and images sensory, relay and motor neurones",
+"14.1.5": "Describe a simple reflex arc in terms of: receptor, sensory neurone, relay neurone, motor neurone and effector",
+"14.1.6": "Describe a reflex action as a means of automatically and rapidly integrating and coordinating stimuli with the responses of effectors (muscles and glands)",
+"14.1.7": "Describe a synapse as a junction between two neurones",
+"14.1.8": "Describe the structure of a synapse, including the presence of vesicles containing neurotransmitter molecules, the synaptic gap and receptor proteins",
+"14.1.9": "Describe the events at a synapse as: (a) an impulse stimulates the release of neurotransmitter molecules from vesicles into the synaptic gap (b) the neurotransmitter molecules diffuse across the gap (c) neurotransmitter molecules bind with receptor proteins on the next neurone (d) an impulse is then stimulated in the next neurone",
+"14.1.10": "State that synapses ensure that impulses travel in one direction only"
+},
+"statementShort": {
+"14.1.1": "",
+"14.1.2": "",
+"14.1.3": "",
+"14.1.4": "",
+"14.1.5": "",
+"14.1.6": "",
+"14.1.7": "",
+"14.1.8": "",
+"14.1.9": "",
+"14.1.10": ""
+},
+"asStatements": [
+"14.1.1",
+"14.1.2",
+"14.1.3",
+"14.1.4",
+"14.1.5",
+"14.1.6",
+"14.1.7"
+],
+"levels": {
+"14.1.1": null,
+"14.1.2": null,
+"14.1.3": null,
+"14.1.4": null,
+"14.1.5": null,
+"14.1.6": null,
+"14.1.7": null,
+"14.1.8": null,
+"14.1.9": null,
+"14.1.10": null
+},
+"parts": 32,
+"marks": 51,
+"essays": 0,
+"mcq": 16,
+"papers": [
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sense-organs",
+"name": "Sense organs",
+"group": "Coordination and response",
+"strand": "Coordination and response",
+"paper": "Coordination and response",
+"code": "14.2",
+"option": null,
+"statements": [
+"14.2.1",
+"14.2.2",
+"14.2.3",
+"14.2.4",
+"14.2.5",
+"14.2.6",
+"14.2.7",
+"14.2.8",
+"14.2.9"
+],
+"statementText": {
+"14.2.1": "Describe sense organs as groups of receptor cells responding to specific stimuli: light, sound, touch, temperature and chemicals",
+"14.2.2": "Identify in diagrams and images the structures of the eye, limited to: cornea, iris, pupil, lens, retina, optic nerve and blind spot",
+"14.2.3": "Describe the function of each part of the eye, limited to: (a) cornea – refracts light (b) iris – controls how much light enters the pupil (c) lens – focuses light on to the retina (d) retina – contains light receptors, some sensitive to light of different colours (e) optic nerve – carries impulses to the brain",
+"14.2.4": "Explain the pupil reflex, limited to changes in light intensity and pupil diameter",
+"14.2.5": "Explain the pupil reflex in terms of the antagonistic action of circular and radial muscles in the iris",
+"14.2.6": "Explain accommodation to view near and distant objects in terms of the contraction and relaxation of the ciliary muscles, tension in the suspensory ligaments, shape of the lens and refraction of light",
+"14.2.7": "Describe the distribution of rods and cones in the retina of a human",
+"14.2.8": "Outline the function of rods and cones, limited to: (a) greater sensitivity of rods for night vision (b) three different kinds of cones, absorbing light of different colours, for colour vision",
+"14.2.9": "Identify in diagrams and images the position of the fovea and state its function"
+},
+"statementShort": {
+"14.2.1": "",
+"14.2.2": "",
+"14.2.3": "",
+"14.2.4": "",
+"14.2.5": "",
+"14.2.6": "",
+"14.2.7": "",
+"14.2.8": "",
+"14.2.9": ""
+},
+"asStatements": [
+"14.2.1",
+"14.2.2",
+"14.2.3",
+"14.2.4"
+],
+"levels": {
+"14.2.1": null,
+"14.2.2": null,
+"14.2.3": null,
+"14.2.4": null,
+"14.2.5": null,
+"14.2.6": null,
+"14.2.7": null,
+"14.2.8": null,
+"14.2.9": null
+},
+"parts": 40,
+"marks": 70,
+"essays": 0,
+"mcq": 16,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "hormones",
+"name": "Hormones",
+"group": "Coordination and response",
+"strand": "Coordination and response",
+"paper": "Coordination and response",
+"code": "14.3",
+"option": null,
+"statements": [
+"14.3.1",
+"14.3.2",
+"14.3.3",
+"14.3.4",
+"14.3.5",
+"14.3.6"
+],
+"statementText": {
+"14.3.1": "Describe a hormone as a chemical substance, produced by a gland and carried by the blood, which alters the activity of one or more specific target organs",
+"14.3.2": "Identify in diagrams and images specific endocrine glands and state the hormones they secrete, limited to: (a) adrenal glands and adrenaline (b) pancreas and insulin (c) testes and testosterone (d) ovaries and oestrogen",
+"14.3.3": "Describe adrenaline as the hormone secreted in ‘fight or flight’ situations and its effects, limited to: (a) increased breathing rate (b) increased heart rate (c) increased pupil diameter",
+"14.3.4": "Compare nervous and hormonal control, limited to speed of action and duration of effect",
+"14.3.5": "State that glucagon is secreted by the pancreas",
+"14.3.6": "Describe the role of adrenaline in the control of metabolic activity, limited to: (a) increasing the blood glucose concentration (b) increasing heart rate"
+},
+"statementShort": {
+"14.3.1": "",
+"14.3.2": "",
+"14.3.3": "",
+"14.3.4": "",
+"14.3.5": "",
+"14.3.6": ""
+},
+"asStatements": [
+"14.3.1",
+"14.3.2",
+"14.3.3",
+"14.3.4"
+],
+"levels": {
+"14.3.1": null,
+"14.3.2": null,
+"14.3.3": null,
+"14.3.4": null,
+"14.3.5": null,
+"14.3.6": null
+},
+"parts": 32,
+"marks": 63,
+"essays": 0,
+"mcq": 17,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "homeostasis",
+"name": "Homeostasis",
+"group": "Coordination and response",
+"strand": "Coordination and response",
+"paper": "Coordination and response",
+"code": "14.4",
+"option": null,
+"statements": [
+"14.4.1",
+"14.4.2",
+"14.4.3",
+"14.4.4",
+"14.4.5",
+"14.4.6",
+"14.4.7",
+"14.4.8"
+],
+"statementText": {
+"14.4.1": "Describe homeostasis as the maintenance of a constant internal environment",
+"14.4.2": "State that insulin decreases blood glucose concentration",
+"14.4.3": "Explain the concept of homeostatic control by negative feedback with reference to a set point",
+"14.4.4": "Describe the control of blood glucose concentration by the liver and the roles of insulin and glucagon",
+"14.4.5": "Outline the treatment of Type 1 diabetes",
+"14.4.6": "Identify in diagrams and images of the skin: hairs, hair erector muscles, sweat glands, receptors, sensory neurones, blood vessels and fatty tissue",
+"14.4.7": "Describe the maintenance of a constant internal body temperature in mammals in terms of: insulation, sweating, shivering and the role of the brain",
+"14.4.8": "Describe the maintenance of a constant internal body temperature in mammals in terms of vasodilation and vasoconstriction of arterioles supplying skin surface capillaries"
+},
+"statementShort": {
+"14.4.1": "",
+"14.4.2": "",
+"14.4.3": "",
+"14.4.4": "",
+"14.4.5": "",
+"14.4.6": "",
+"14.4.7": "",
+"14.4.8": ""
+},
+"asStatements": [
+"14.4.1",
+"14.4.2"
+],
+"levels": {
+"14.4.1": null,
+"14.4.2": null,
+"14.4.3": null,
+"14.4.4": null,
+"14.4.5": null,
+"14.4.6": null,
+"14.4.7": null,
+"14.4.8": null
+},
+"parts": 86,
+"marks": 180,
+"essays": 0,
+"mcq": 19,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "tropic-responses",
+"name": "Tropic responses",
+"group": "Coordination and response",
+"strand": "Coordination and response",
+"paper": "Coordination and response",
+"code": "14.5",
+"option": null,
+"statements": [
+"14.5.1",
+"14.5.2",
+"14.5.3",
+"14.5.4",
+"14.5.5"
+],
+"statementText": {
+"14.5.1": "Describe gravitropism as a response in which parts of a plant grow towards or away from gravity",
+"14.5.2": "Describe phototropism as a response in which parts of a plant grow towards or away from the direction of the light source",
+"14.5.3": "Investigate and describe gravitropism and phototropism in shoots and roots",
+"14.5.4": "Explain phototropism and gravitropism of a shoot as examples of the chemical control of plant growth",
+"14.5.5": "Explain the role of auxin in controlling shoot growth, limited to: (a) auxin is made in the shoot tip (b) auxin diffuses through the plant from the shoot tip (c) auxin is unequally distributed in response to light and gravity (d) auxin stimulates cell elongation"
+},
+"statementShort": {
+"14.5.1": "",
+"14.5.2": "",
+"14.5.3": "",
+"14.5.4": "",
+"14.5.5": ""
+},
+"asStatements": [
+"14.5.1",
+"14.5.2",
+"14.5.3"
+],
+"levels": {
+"14.5.1": null,
+"14.5.2": null,
+"14.5.3": null,
+"14.5.4": null,
+"14.5.5": null
+},
+"parts": 28,
+"marks": 52,
+"essays": 0,
+"mcq": 15,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "drugs",
+"name": "Drugs",
+"group": "Drugs",
+"strand": "Drugs",
+"paper": "Drugs",
+"code": "15.1",
+"option": null,
+"statements": [
+"15.1.1",
+"15.1.2",
+"15.1.3",
+"15.1.4",
+"15.1.5"
+],
+"statementText": {
+"15.1.1": "Describe a drug as any substance taken into the body that modifies or affects chemical reactions in the body",
+"15.1.2": "Describe the use of antibiotics for the treatment of bacterial infections",
+"15.1.3": "State that some bacteria are resistant to antibiotics which reduces the effectiveness of antibiotics",
+"15.1.4": "State that antibiotics kill bacteria but do not affect viruses",
+"15.1.5": "Explain how using antibiotics only when essential can limit the development of resistant bacteria such as MRSA"
+},
+"statementShort": {
+"15.1.1": "",
+"15.1.2": "",
+"15.1.3": "",
+"15.1.4": "",
+"15.1.5": ""
+},
+"asStatements": [
+"15.1.1",
+"15.1.2",
+"15.1.3",
+"15.1.4"
+],
+"levels": {
+"15.1.1": null,
+"15.1.2": null,
+"15.1.3": null,
+"15.1.4": null,
+"15.1.5": null
+},
+"parts": 42,
+"marks": 62,
+"essays": 0,
+"mcq": 21,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 63",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "asexual-reproduction",
+"name": "Asexual reproduction",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.1",
+"option": null,
+"statements": [
+"16.1.1",
+"16.1.2",
+"16.1.3"
+],
+"statementText": {
+"16.1.1": "Describe asexual reproduction as a process resulting in the production of genetically identical offspring from one parent",
+"16.1.2": "Identify examples of asexual reproduction in diagrams, images and information provided",
+"16.1.3": "Discuss the advantages and disadvantages of asexual reproduction: (a) to a population of a species in the wild (b) to crop production"
+},
+"statementShort": {
+"16.1.1": "",
+"16.1.2": "",
+"16.1.3": ""
+},
+"asStatements": [
+"16.1.1",
+"16.1.2"
+],
+"levels": {
+"16.1.1": null,
+"16.1.2": null,
+"16.1.3": null
+},
+"parts": 17,
+"marks": 28,
+"essays": 0,
+"mcq": 12,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sexual-reproduction",
+"name": "Sexual reproduction",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.2",
+"option": null,
+"statements": [
+"16.2.1",
+"16.2.2",
+"16.2.3",
+"16.2.4"
+],
+"statementText": {
+"16.2.1": "Describe sexual reproduction as a process involving the fusion of the nuclei of two gametes to form a zygote and the production of offspring that are genetically different from each other",
+"16.2.2": "Describe fertilisation as the fusion of the nuclei of gametes",
+"16.2.3": "State that nuclei of gametes are haploid and that the nucleus of a zygote is diploid",
+"16.2.4": "Discuss the advantages and disadvantages of sexual reproduction: (a) to a population of a species in the wild (b) to crop production"
+},
+"statementShort": {
+"16.2.1": "",
+"16.2.2": "",
+"16.2.3": "",
+"16.2.4": ""
+},
+"asStatements": [
+"16.2.1",
+"16.2.2"
+],
+"levels": {
+"16.2.1": null,
+"16.2.2": null,
+"16.2.3": null,
+"16.2.4": null
+},
+"parts": 22,
+"marks": 42,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sexual-reproduction-in-plants",
+"name": "Sexual reproduction in plants",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.3",
+"option": null,
+"statements": [
+"16.3.1",
+"16.3.2",
+"16.3.3",
+"16.3.4",
+"16.3.5",
+"16.3.6",
+"16.3.7",
+"16.3.8",
+"16.3.9",
+"16.3.10",
+"16.3.11",
+"16.3.12"
+],
+"statementText": {
+"16.3.1": "Identify in diagrams and images and draw the following parts of an insect-pollinated flower: sepals, petals, stamens, filaments, anthers, carpels, style, stigma, ovary and ovules",
+"16.3.2": "State the functions of the structures listed in 16.3.1",
+"16.3.3": "Identify in diagrams and images and describe the anthers and stigmas of a wind-pollinated flower",
+"16.3.4": "Distinguish between the pollen grains of insect-pollinated and wind-pollinated flowers",
+"16.3.5": "Describe pollination as the transfer of pollen grains from an anther to a stigma",
+"16.3.6": "State that fertilisation occurs when a pollen nucleus fuses with a nucleus in an ovule",
+"16.3.7": "Describe the structural adaptations of insect-pollinated and wind-pollinated flowers",
+"16.3.8": "Investigate and describe the environmental conditions that affect germination of seeds, limited to the requirement for: water, oxygen and a suitable temperature",
+"16.3.9": "Describe self-pollination as the transfer of pollen grains from the anther of a flower to the stigma of the same flower or a different flower on the same plant",
+"16.3.10": "Describe cross-pollination as the transfer of pollen grains from the anther of a flower to the stigma of a flower on a different plant of the same species",
+"16.3.11": "Discuss the potential effects of self-pollination and cross-pollination on a population, in terms of variation, capacity to respond to changes in the environment and reliance on pollinators",
+"16.3.12": "Describe the growth of the pollen tube and its entry into the ovule followed by fertilisation (details of production of endosperm and development are not required)"
+},
+"statementShort": {
+"16.3.1": "",
+"16.3.2": "",
+"16.3.3": "",
+"16.3.4": "",
+"16.3.5": "",
+"16.3.6": "",
+"16.3.7": "",
+"16.3.8": "",
+"16.3.9": "",
+"16.3.10": "",
+"16.3.11": "",
+"16.3.12": ""
+},
+"asStatements": [
+"16.3.1",
+"16.3.2",
+"16.3.3",
+"16.3.4",
+"16.3.5",
+"16.3.6",
+"16.3.7",
+"16.3.8"
+],
+"levels": {
+"16.3.1": null,
+"16.3.2": null,
+"16.3.3": null,
+"16.3.4": null,
+"16.3.5": null,
+"16.3.6": null,
+"16.3.7": null,
+"16.3.8": null,
+"16.3.9": null,
+"16.3.10": null,
+"16.3.11": null,
+"16.3.12": null
+},
+"parts": 99,
+"marks": 199,
+"essays": 0,
+"mcq": 24,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Co-ordinated Sciences Paper 52",
+"Co-ordinated Sciences Paper 62",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 63",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sexual-reproduction-in-humans",
+"name": "Sexual reproduction in humans",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.4",
+"option": null,
+"statements": [
+"16.4.1",
+"16.4.2",
+"16.4.3",
+"16.4.4",
+"16.4.5",
+"16.4.6",
+"16.4.7",
+"16.4.8",
+"16.4.9",
+"16.4.10"
+],
+"statementText": {
+"16.4.1": "Identify on diagrams and state the functions of the following parts of the male reproductive system: testes, scrotum, sperm ducts, prostate gland, urethra and penis",
+"16.4.2": "Identify on diagrams and state the functions of the following parts of the female reproductive system: ovaries, oviducts, uterus, cervix and vagina",
+"16.4.3": "Describe fertilisation as the fusion of the nuclei from a male gamete (sperm) and a female gamete (egg cell)",
+"16.4.4": "Explain the adaptive features of sperm, limited to: flagellum, mitochondria and enzymes in the acrosome",
+"16.4.5": "Explain the adaptive features of egg cells, limited to: energy stores and the jelly coat that changes at fertilisation",
+"16.4.6": "Compare male and female gametes in terms of: size, structure, motility and numbers",
+"16.4.7": "State that in early development, the zygote forms an embryo which is a ball of cells that implants into the lining of the uterus",
+"16.4.8": "Identify on diagrams and state the functions of the following in the development of the fetus: umbilical cord, placenta, amniotic sac and amniotic fluid",
+"16.4.9": "Describe the function of the placenta and umbilical cord in relation to the exchange of dissolved nutrients, gases and excretory products between the blood of the mother and the blood of the fetus",
+"16.4.10": "State that some pathogens and toxins can pass across the placenta and affect the fetus"
+},
+"statementShort": {
+"16.4.1": "",
+"16.4.2": "",
+"16.4.3": "",
+"16.4.4": "",
+"16.4.5": "",
+"16.4.6": "",
+"16.4.7": "",
+"16.4.8": "",
+"16.4.9": "",
+"16.4.10": ""
+},
+"asStatements": [
+"16.4.1",
+"16.4.2",
+"16.4.3",
+"16.4.4",
+"16.4.5",
+"16.4.6",
+"16.4.7",
+"16.4.8"
+],
+"levels": {
+"16.4.1": null,
+"16.4.2": null,
+"16.4.3": null,
+"16.4.4": null,
+"16.4.5": null,
+"16.4.6": null,
+"16.4.7": null,
+"16.4.8": null,
+"16.4.9": null,
+"16.4.10": null
+},
+"parts": 36,
+"marks": 69,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 41",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sexual-hormones-in-humans",
+"name": "Sexual hormones in humans",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.5",
+"option": null,
+"statements": [
+"16.5.1",
+"16.5.2",
+"16.5.3",
+"16.5.4"
+],
+"statementText": {
+"16.5.1": "Describe the roles of testosterone and oestrogen in the development and regulation of secondary sexual characteristics during puberty",
+"16.5.2": "Describe the menstrual cycle in terms of changes in the ovaries and in the lining of the uterus",
+"16.5.3": "Describe the sites of production of oestrogen and progesterone in the menstrual cycle and in pregnancy",
+"16.5.4": "Explain the role of hormones in controlling the menstrual cycle and pregnancy, limited to FSH, LH, progesterone and oestrogen"
+},
+"statementShort": {
+"16.5.1": "",
+"16.5.2": "",
+"16.5.3": "",
+"16.5.4": ""
+},
+"asStatements": [
+"16.5.1",
+"16.5.2"
+],
+"levels": {
+"16.5.1": null,
+"16.5.2": null,
+"16.5.3": null,
+"16.5.4": null
+},
+"parts": 33,
+"marks": 44,
+"essays": 0,
+"mcq": 19,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "sexually-transmitted-infections",
+"name": "Sexually transmitted infections",
+"group": "Reproduction",
+"strand": "Reproduction",
+"paper": "Reproduction",
+"code": "16.6",
+"option": null,
+"statements": [
+"16.6.1",
+"16.6.2",
+"16.6.3",
+"16.6.4",
+"16.6.5"
+],
+"statementText": {
+"16.6.1": "Describe a sexually transmitted infection (STI) as an infection that is transmitted through sexual contact",
+"16.6.2": "State that human immunodeficiency virus (HIV) is a pathogen that causes an STI",
+"16.6.3": "State that HIV infection may lead to AIDS",
+"16.6.4": "Describe the methods of transmission of HIV",
+"16.6.5": "Explain how the spread of STIs is controlled"
+},
+"statementShort": {
+"16.6.1": "",
+"16.6.2": "",
+"16.6.3": "",
+"16.6.4": "",
+"16.6.5": ""
+},
+"asStatements": [
+"16.6.1",
+"16.6.2",
+"16.6.3",
+"16.6.4",
+"16.6.5"
+],
+"levels": {
+"16.6.1": null,
+"16.6.2": null,
+"16.6.3": null,
+"16.6.4": null,
+"16.6.5": null
+},
+"parts": 10,
+"marks": 18,
+"essays": 0,
+"mcq": 3,
+"papers": [
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "chromosomes-genes-and-proteins",
+"name": "Chromosomes, genes and proteins",
+"group": "Inheritance",
+"strand": "Inheritance",
+"paper": "Inheritance",
+"code": "17.1",
+"option": null,
+"statements": [
+"17.1.1",
+"17.1.2",
+"17.1.3",
+"17.1.4",
+"17.1.5",
+"17.1.6",
+"17.1.7",
+"17.1.8",
+"17.1.9",
+"17.1.10",
+"17.1.11",
+"17.1.12"
+],
+"statementText": {
+"17.1.1": "State that chromosomes are made of DNA, which contains genetic information in the form of genes",
+"17.1.2": "Define a gene as a length of DNA that codes for a protein",
+"17.1.3": "Define an allele as an alternative form of a gene",
+"17.1.4": "Describe the inheritance of sex in humans with reference to X and Y chromosomes",
+"17.1.5": "State that the sequence of bases in a gene determines the sequence of amino acids used to make a specific protein (knowledge of the details of nucleotide structure is not required)",
+"17.1.6": "Explain that different sequences of amino acids give different shapes to protein molecules",
+"17.1.7": "Explain that DNA controls cell function by controlling the production of proteins, including enzymes, membrane carriers and receptors for neurotransmitters",
+"17.1.8": "Explain how a protein is made, limited to: • the gene coding for the protein remains in the nucleus • messenger RNA (mRNA) is a copy of a gene • mRNA molecules are made in the nucleus and move to the cytoplasm • the mRNA passes through ribosomes • the ribosome assembles amino acids into protein molecules • the specific sequence of amino acids is determined by the sequence of bases in the mRNA (knowledge of the details of transcription or translation is not required)",
+"17.1.9": "Explain that most body cells in an organism contain the same genes, but many genes in a particular cell are not expressed because the cell only makes the specific proteins it needs",
+"17.1.10": "Describe a haploid nucleus as a nucleus containing a single set of chromosomes",
+"17.1.11": "Describe a diploid nucleus as a nucleus containing two sets of chromosomes",
+"17.1.12": "State that in a diploid cell, there is a pair of each type of chromosome and in a human diploid cell there are 23 pairs"
+},
+"statementShort": {
+"17.1.1": "",
+"17.1.2": "",
+"17.1.3": "",
+"17.1.4": "",
+"17.1.5": "",
+"17.1.6": "",
+"17.1.7": "",
+"17.1.8": "",
+"17.1.9": "",
+"17.1.10": "",
+"17.1.11": "",
+"17.1.12": ""
+},
+"asStatements": [
+"17.1.1",
+"17.1.2",
+"17.1.3",
+"17.1.4"
+],
+"levels": {
+"17.1.1": null,
+"17.1.2": null,
+"17.1.3": null,
+"17.1.4": null,
+"17.1.5": null,
+"17.1.6": null,
+"17.1.7": null,
+"17.1.8": null,
+"17.1.9": null,
+"17.1.10": null,
+"17.1.11": null,
+"17.1.12": null
+},
+"parts": 51,
+"marks": 80,
+"essays": 0,
+"mcq": 27,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "mitosis",
+"name": "Mitosis",
+"group": "Inheritance",
+"strand": "Inheritance",
+"paper": "Inheritance",
+"code": "17.2",
+"option": null,
+"statements": [
+"17.2.1",
+"17.2.2",
+"17.2.3",
+"17.2.4",
+"17.2.5"
+],
+"statementText": {
+"17.2.1": "Describe mitosis as nuclear division giving rise to genetically identical cells (details of the stages of mitosis are not required)",
+"17.2.2": "State the role of mitosis in growth, repair of damaged tissues, replacement of cells and asexual reproduction",
+"17.2.3": "State that the exact replication of chromosomes occurs before mitosis",
+"17.2.4": "State that during mitosis, the copies of chromosomes separate, maintaining the chromosome number in each daughter cell",
+"17.2.5": "Describe stem cells as unspecialised cells that divide by mitosis to produce daughter cells that can become specialised for specific functions"
+},
+"statementShort": {
+"17.2.1": "",
+"17.2.2": "",
+"17.2.3": "",
+"17.2.4": "",
+"17.2.5": ""
+},
+"asStatements": [],
+"levels": {
+"17.2.1": null,
+"17.2.2": null,
+"17.2.3": null,
+"17.2.4": null,
+"17.2.5": null
+},
+"parts": 29,
+"marks": 52,
+"essays": 0,
+"mcq": 15,
+"papers": [
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "meiosis",
+"name": "Meiosis",
+"group": "Inheritance",
+"strand": "Inheritance",
+"paper": "Inheritance",
+"code": "17.3",
+"option": null,
+"statements": [
+"17.3.1",
+"17.3.2"
+],
+"statementText": {
+"17.3.1": "State that meiosis is involved in the production of gametes",
+"17.3.2": "Describe meiosis as a reduction division in which the chromosome number is halved from diploid to haploid resulting in genetically different cells (details of the stages of meiosis are not required)"
+},
+"statementShort": {
+"17.3.1": "",
+"17.3.2": ""
+},
+"asStatements": [],
+"levels": {
+"17.3.1": null,
+"17.3.2": null
+},
+"parts": 15,
+"marks": 30,
+"essays": 0,
+"mcq": 6,
+"papers": [
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "monohybrid-inheritance",
+"name": "Monohybrid inheritance",
+"group": "Inheritance",
+"strand": "Inheritance",
+"paper": "Inheritance",
+"code": "17.4",
+"option": null,
+"statements": [
+"17.4.1",
+"17.4.2",
+"17.4.3",
+"17.4.4",
+"17.4.5",
+"17.4.6",
+"17.4.7",
+"17.4.8",
+"17.4.9",
+"17.4.10",
+"17.4.11",
+"17.4.12",
+"17.4.13",
+"17.4.14",
+"17.4.15",
+"17.4.16",
+"17.4.17",
+"17.4.18"
+],
+"statementText": {
+"17.4.1": "Describe inheritance as the transmission of genetic information from generation to generation",
+"17.4.2": "Describe genotype as the genetic make-up of an organism and in terms of the alleles present",
+"17.4.3": "Describe phenotype as the observable features of an organism",
+"17.4.4": "Describe homozygous as having two identical alleles of a particular gene",
+"17.4.5": "State that two identical homozygous individuals that breed together will be pure-breeding",
+"17.4.6": "Describe heterozygous as having two different alleles of a particular gene",
+"17.4.7": "State that a heterozygous individual will not be pure-breeding",
+"17.4.8": "Describe a dominant allele as an allele that is expressed if it is present in the genotype",
+"17.4.9": "Describe a recessive allele as an allele that is only expressed when there is no dominant allele of the gene present in the genotype",
+"17.4.10": "Interpret pedigree diagrams for the inheritance of a given characteristic",
+"17.4.11": "Use genetic diagrams to predict the results of monohybrid crosses and calculate phenotypic ratios, limited to 1 : 1 and 3 : 1 ratios",
+"17.4.12": "Use Punnett squares in crosses which result in more than one genotype to work out and show the possible different genotypes",
+"17.4.13": "Explain how to use a test cross to identify an unknown genotype",
+"17.4.14": "Describe codominance as a situation in which both alleles in heterozygous organisms contribute to the phenotype",
+"17.4.15": "Explain the inheritance of ABO blood groups: phenotypes are A, B, AB and O blood groups and alleles are IA, IB and Io",
+"17.4.16": "Describe a sex-linked characteristic as a feature in which the gene responsible is located on a sex chromosome and that this makes the characteristic more common in one sex than in the other",
+"17.4.17": "Describe red-green colour blindness as an example of sex linkage",
+"17.4.18": "Use genetic diagrams to predict the results of monohybrid crosses involving codominance or sex linkage and calculate phenotypic ratios"
+},
+"statementShort": {
+"17.4.1": "",
+"17.4.2": "",
+"17.4.3": "",
+"17.4.4": "",
+"17.4.5": "",
+"17.4.6": "",
+"17.4.7": "",
+"17.4.8": "",
+"17.4.9": "",
+"17.4.10": "",
+"17.4.11": "",
+"17.4.12": "",
+"17.4.13": "",
+"17.4.14": "",
+"17.4.15": "",
+"17.4.16": "",
+"17.4.17": "",
+"17.4.18": ""
+},
+"asStatements": [
+"17.4.1",
+"17.4.2",
+"17.4.3",
+"17.4.4",
+"17.4.5",
+"17.4.6",
+"17.4.7",
+"17.4.8",
+"17.4.9",
+"17.4.10",
+"17.4.11",
+"17.4.12"
+],
+"levels": {
+"17.4.1": null,
+"17.4.2": null,
+"17.4.3": null,
+"17.4.4": null,
+"17.4.5": null,
+"17.4.6": null,
+"17.4.7": null,
+"17.4.8": null,
+"17.4.9": null,
+"17.4.10": null,
+"17.4.11": null,
+"17.4.12": null,
+"17.4.13": null,
+"17.4.14": null,
+"17.4.15": null,
+"17.4.16": null,
+"17.4.17": null,
+"17.4.18": null
+},
+"parts": 47,
+"marks": 71,
+"essays": 0,
+"mcq": 31,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "variation",
+"name": "Variation",
+"group": "Variation and selection",
+"strand": "Variation and selection",
+"paper": "Variation and selection",
+"code": "18.1",
+"option": null,
+"statements": [
+"18.1.1",
+"18.1.2",
+"18.1.3",
+"18.1.4",
+"18.1.5",
+"18.1.6",
+"18.1.7",
+"18.1.8",
+"18.1.9",
+"18.1.10"
+],
+"statementText": {
+"18.1.1": "Describe variation as differences between individuals of the same species",
+"18.1.2": "State that continuous variation results in a range of phenotypes between two extremes; examples include body length and body mass",
+"18.1.3": "State that discontinuous variation results in a limited number of phenotypes with no intermediates; examples include ABO blood groups, seed shape in peas and seed colour in peas",
+"18.1.4": "State that discontinuous variation is usually caused by genes only and continuous variation is caused by both genes and the environment",
+"18.1.5": "Investigate and describe examples of continuous and discontinuous variation",
+"18.1.6": "Describe mutation as genetic change",
+"18.1.7": "State that mutation is the way in which new alleles are formed",
+"18.1.8": "State that ionising radiation and some chemicals increase the rate of mutation",
+"18.1.9": "Describe gene mutation as a random change in the base sequence of DNA",
+"18.1.10": "State that mutation, meiosis, random mating and random fertilisation are sources of genetic variation in populations"
+},
+"statementShort": {
+"18.1.1": "",
+"18.1.2": "",
+"18.1.3": "",
+"18.1.4": "",
+"18.1.5": "",
+"18.1.6": "",
+"18.1.7": "",
+"18.1.8": "",
+"18.1.9": "",
+"18.1.10": ""
+},
+"asStatements": [
+"18.1.1",
+"18.1.2",
+"18.1.3",
+"18.1.4",
+"18.1.5",
+"18.1.6",
+"18.1.7",
+"18.1.8"
+],
+"levels": {
+"18.1.1": null,
+"18.1.2": null,
+"18.1.3": null,
+"18.1.4": null,
+"18.1.5": null,
+"18.1.6": null,
+"18.1.7": null,
+"18.1.8": null,
+"18.1.9": null,
+"18.1.10": null
+},
+"parts": 56,
+"marks": 102,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 52",
+"Combined Science Paper 62",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "adaptive-features",
+"name": "Adaptive features",
+"group": "Variation and selection",
+"strand": "Variation and selection",
+"paper": "Variation and selection",
+"code": "18.2",
+"option": null,
+"statements": [
+"18.2.1",
+"18.2.2",
+"18.2.3"
+],
+"statementText": {
+"18.2.1": "Describe an adaptive feature as an inherited feature that helps an organism to survive and reproduce in its environment",
+"18.2.2": "Interpret images or other information about a species to describe its adaptive features",
+"18.2.3": "Explain the adaptive features of hydrophytes and xerophytes to their environments"
+},
+"statementShort": {
+"18.2.1": "",
+"18.2.2": "",
+"18.2.3": ""
+},
+"asStatements": [
+"18.2.1",
+"18.2.2"
+],
+"levels": {
+"18.2.1": null,
+"18.2.2": null,
+"18.2.3": null
+},
+"parts": 44,
+"marks": 83,
+"essays": 0,
+"mcq": 17,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "selection",
+"name": "Selection",
+"group": "Variation and selection",
+"strand": "Variation and selection",
+"paper": "Variation and selection",
+"code": "18.3",
+"option": null,
+"statements": [
+"18.3.1",
+"18.3.2",
+"18.3.3",
+"18.3.4",
+"18.3.5",
+"18.3.6"
+],
+"statementText": {
+"18.3.1": "Describe natural selection with reference to: (a) genetic variation within populations (b) production of many offspring (c) struggle for survival, including competition for resources (d) a greater chance of reproduction by individuals that are better adapted to the environment than others (e) these individuals pass on their alleles to the next generation",
+"18.3.2": "Describe selective breeding with reference to: (a) selection by humans of individuals with desirable features (b) crossing these individuals to produce the next generation (c) selection of offspring showing the desirable features",
+"18.3.3": "Outline how selective breeding by artificial selection is carried out over many generations to improve crop plants and domesticated animals and apply this to given contexts",
+"18.3.4": "Describe adaptation as the process, resulting from natural selection, by which populations become more suited to their environment over many generations",
+"18.3.5": "Describe the development of strains of antibiotic resistant bacteria as an example of natural selection",
+"18.3.6": "Outline the differences between natural and artificial selection"
+},
+"statementShort": {
+"18.3.1": "",
+"18.3.2": "",
+"18.3.3": "",
+"18.3.4": "",
+"18.3.5": "",
+"18.3.6": ""
+},
+"asStatements": [
+"18.3.1",
+"18.3.2",
+"18.3.3"
+],
+"levels": {
+"18.3.1": null,
+"18.3.2": null,
+"18.3.3": null,
+"18.3.4": null,
+"18.3.5": null,
+"18.3.6": null
+},
+"parts": 27,
+"marks": 60,
+"essays": 0,
+"mcq": 13,
+"papers": [
+"Co-ordinated Sciences Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "energy-flow",
+"name": "Energy flow",
+"group": "Organisms and their environment",
+"strand": "Organisms and their environment",
+"paper": "Organisms and their environment",
+"code": "19.1",
+"option": null,
+"statements": [
+"19.1.1",
+"19.1.2"
+],
+"statementText": {
+"19.1.1": "State that the Sun is the principal source of energy input to biological systems",
+"19.1.2": "Describe the flow of energy through living organisms, including light energy from the Sun and chemical energy in organisms, and its eventual transfer to the environment"
+},
+"statementShort": {
+"19.1.1": "",
+"19.1.2": ""
+},
+"asStatements": [
+"19.1.1",
+"19.1.2"
+],
+"levels": {
+"19.1.1": null,
+"19.1.2": null
+},
+"parts": 12,
+"marks": 14,
+"essays": 0,
+"mcq": 8,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "food-chains-and-food-webs",
+"name": "Food chains and food webs",
+"group": "Organisms and their environment",
+"strand": "Organisms and their environment",
+"paper": "Organisms and their environment",
+"code": "19.2",
+"option": null,
+"statements": [
+"19.2.1",
+"19.2.2",
+"19.2.3",
+"19.2.4",
+"19.2.5",
+"19.2.6",
+"19.2.7",
+"19.2.8",
+"19.2.9",
+"19.2.10",
+"19.2.11",
+"19.2.12",
+"19.2.13",
+"19.2.14",
+"19.2.15",
+"19.2.16",
+"19.2.17",
+"19.2.18",
+"19.2.19"
+],
+"statementText": {
+"19.2.1": "Describe a food chain as showing the transfer of energy from one organism to the next, beginning with a producer",
+"19.2.2": "Construct and interpret simple food chains",
+"19.2.3": "Describe a food web as a network of interconnected food chains and interpret food webs",
+"19.2.4": "Describe a producer as an organism that makes its own organic nutrients, usually using energy from sunlight, through photosynthesis",
+"19.2.5": "Describe a consumer as an organism that gets its energy by feeding on other organisms",
+"19.2.6": "State that consumers may be classed as primary, secondary, tertiary and quaternary according to their position in a food chain",
+"19.2.7": "Describe a herbivore as an animal that gets its energy by eating plants",
+"19.2.8": "Describe a carnivore as an animal that gets its energy by eating other animals",
+"19.2.9": "Describe a decomposer as an organism that gets its energy from dead or waste organic material",
+"19.2.10": "Use food chains and food webs to describe the impact humans have through overharvesting of food species and through introducing foreign species to a habitat",
+"19.2.11": "Draw, describe and interpret pyramids of numbers and pyramids of biomass",
+"19.2.12": "Discuss the advantages of using a pyramid of biomass rather than a pyramid of numbers to represent a food chain",
+"19.2.13": "Describe a trophic level as the position of an organism in a food chain, food web or ecological pyramid",
+"19.2.14": "Identify the following as the trophic levels in food webs, food chains and ecological pyramids: producers, primary consumers, secondary consumers, tertiary consumers and quaternary consumers",
+"19.2.15": "Draw, describe and interpret pyramids of energy",
+"19.2.16": "Discuss the advantages of using a pyramid of energy rather than pyramids of numbers or biomass to represent a food chain",
+"19.2.17": "Explain why the transfer of energy from one trophic level to another is often not efficient",
+"19.2.18": "Explain, in terms of energy loss, why food chains usually have fewer than five trophic levels",
+"19.2.19": "Explain why it is more energy efficient for humans to eat crop plants than to eat livestock that have been fed on crop plants"
+},
+"statementShort": {
+"19.2.1": "",
+"19.2.2": "",
+"19.2.3": "",
+"19.2.4": "",
+"19.2.5": "",
+"19.2.6": "",
+"19.2.7": "",
+"19.2.8": "",
+"19.2.9": "",
+"19.2.10": "",
+"19.2.11": "",
+"19.2.12": "",
+"19.2.13": "",
+"19.2.14": "",
+"19.2.15": "",
+"19.2.16": "",
+"19.2.17": "",
+"19.2.18": "",
+"19.2.19": ""
+},
+"asStatements": [
+"19.2.1",
+"19.2.2",
+"19.2.3",
+"19.2.4",
+"19.2.5",
+"19.2.6",
+"19.2.7",
+"19.2.8",
+"19.2.9",
+"19.2.10",
+"19.2.11",
+"19.2.12",
+"19.2.13",
+"19.2.14"
+],
+"levels": {
+"19.2.1": null,
+"19.2.2": null,
+"19.2.3": null,
+"19.2.4": null,
+"19.2.5": null,
+"19.2.6": null,
+"19.2.7": null,
+"19.2.8": null,
+"19.2.9": null,
+"19.2.10": null,
+"19.2.11": null,
+"19.2.12": null,
+"19.2.13": null,
+"19.2.14": null,
+"19.2.15": null,
+"19.2.16": null,
+"19.2.17": null,
+"19.2.18": null,
+"19.2.19": null
+},
+"parts": 83,
+"marks": 128,
+"essays": 0,
+"mcq": 30,
+"papers": [
+"Co-ordinated Sciences Paper 21",
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Co-ordinated Sciences Paper 42",
+"Co-ordinated Sciences Paper 43",
+"Combined Science Paper 21",
+"Combined Science Paper 22",
+"Combined Science Paper 23",
+"Combined Science Paper 41",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 53",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "nutrient-cycles",
+"name": "Nutrient cycles",
+"group": "Organisms and their environment",
+"strand": "Organisms and their environment",
+"paper": "Organisms and their environment",
+"code": "19.3",
+"option": null,
+"statements": [
+"19.3.1",
+"19.3.2",
+"19.3.3"
+],
+"statementText": {
+"19.3.1": "Describe the carbon cycle, limited to: photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion",
+"19.3.2": "Describe the nitrogen cycle with reference to: • decomposition of plant and animal protein to ammonium ions • nitrification • nitrogen fixation by lightning and bacteria • absorption of nitrate ions by plants • production of amino acids and proteins • feeding and digestion of proteins • deamination • denitrification",
+"19.3.3": "State the roles of microorganisms in the nitrogen cycle, limited to: decomposition, nitrification, nitrogen fixation and denitrification (generic names of individual bacteria, e.g. Rhizobium, are not required)"
+},
+"statementShort": {
+"19.3.1": "",
+"19.3.2": "",
+"19.3.3": ""
+},
+"asStatements": [
+"19.3.1"
+],
+"levels": {
+"19.3.1": null,
+"19.3.2": null,
+"19.3.3": null
+},
+"parts": 35,
+"marks": 56,
+"essays": 0,
+"mcq": 21,
+"papers": [
+"Co-ordinated Sciences Paper 41",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "populations",
+"name": "Populations",
+"group": "Organisms and their environment",
+"strand": "Organisms and their environment",
+"paper": "Organisms and their environment",
+"code": "19.4",
+"option": null,
+"statements": [
+"19.4.1",
+"19.4.2",
+"19.4.3",
+"19.4.4",
+"19.4.5",
+"19.4.6",
+"19.4.7"
+],
+"statementText": {
+"19.4.1": "Describe a population as a group of organisms of one species, living in the same area, at the same time",
+"19.4.2": "Describe a community as all of the populations of different species in an ecosystem",
+"19.4.3": "Describe an ecosystem as a unit containing the community of organisms and their environment, interacting together",
+"19.4.4": "Identify and state the factors affecting the rate of population growth for a population of an organism, limited to food supply, competition, predation and disease",
+"19.4.5": "Identify the lag, exponential (log), stationary and death phases in the sigmoid curve of population growth for a population growing in an environment with limited resources",
+"19.4.6": "Interpret graphs and diagrams of population growth",
+"19.4.7": "Explain the factors that lead to each phase in the sigmoid curve of population growth, making reference, where appropriate, to the role of limiting factors"
+},
+"statementShort": {
+"19.4.1": "",
+"19.4.2": "",
+"19.4.3": "",
+"19.4.4": "",
+"19.4.5": "",
+"19.4.6": "",
+"19.4.7": ""
+},
+"asStatements": [
+"19.4.1",
+"19.4.2",
+"19.4.3",
+"19.4.4",
+"19.4.5",
+"19.4.6"
+],
+"levels": {
+"19.4.1": null,
+"19.4.2": null,
+"19.4.3": null,
+"19.4.4": null,
+"19.4.5": null,
+"19.4.6": null,
+"19.4.7": null
+},
+"parts": 37,
+"marks": 58,
+"essays": 0,
+"mcq": 18,
+"papers": [
+"Combined Science Paper 21",
+"Combined Science Paper 23",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 43",
+"Paper 52",
+"Paper 62"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "food-supply",
+"name": "Food supply",
+"group": "Human influences on ecosystems",
+"strand": "Human influences on ecosystems",
+"paper": "Human influences on ecosystems",
+"code": "20.1",
+"option": null,
+"statements": [
+"20.1.1",
+"20.1.2",
+"20.1.3"
+],
+"statementText": {
+"20.1.1": "Describe how humans have increased food production, limited to: (a) agricultural machinery to use larger areas of land and improve efficiency (b) chemical fertilisers to improve yields (c) insecticides to improve quality and yield (d) herbicides to reduce competition with weeds (e) selective breeding to improve production by crop plants and livestock",
+"20.1.2": "Describe the advantages and disadvantages of large-scale monocultures of crop plants",
+"20.1.3": "Describe the advantages and disadvantages of intensive livestock production"
+},
+"statementShort": {
+"20.1.1": "",
+"20.1.2": "",
+"20.1.3": ""
+},
+"asStatements": [
+"20.1.1",
+"20.1.2",
+"20.1.3"
+],
+"levels": {
+"20.1.1": null,
+"20.1.2": null,
+"20.1.3": null
+},
+"parts": 10,
+"marks": 16,
+"essays": 0,
+"mcq": 5,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "habitat-destruction",
+"name": "Habitat destruction",
+"group": "Human influences on ecosystems",
+"strand": "Human influences on ecosystems",
+"paper": "Human influences on ecosystems",
+"code": "20.2",
+"option": null,
+"statements": [
+"20.2.1",
+"20.2.2",
+"20.2.3",
+"20.2.4"
+],
+"statementText": {
+"20.2.1": "Describe biodiversity as the number of different species that live in an area",
+"20.2.2": "Describe the reasons for habitat destruction, including: (a) increased area for housing, crop plant production and livestock production (b) extraction of natural resources (c) freshwater and marine pollution",
+"20.2.3": "State that through altering food webs and food chains, humans can have a negative impact on habitats",
+"20.2.4": "Explain the undesirable effects of deforestation as an example of habitat destruction, to include: reducing biodiversity, extinction, loss of soil, flooding and increase of carbon dioxide in the atmosphere"
+},
+"statementShort": {
+"20.2.1": "",
+"20.2.2": "",
+"20.2.3": "",
+"20.2.4": ""
+},
+"asStatements": [
+"20.2.1",
+"20.2.2",
+"20.2.3",
+"20.2.4"
+],
+"levels": {
+"20.2.1": null,
+"20.2.2": null,
+"20.2.3": null,
+"20.2.4": null
+},
+"parts": 23,
+"marks": 38,
+"essays": 0,
+"mcq": 11,
+"papers": [
+"Co-ordinated Sciences Paper 22",
+"Co-ordinated Sciences Paper 23",
+"Co-ordinated Sciences Paper 41",
+"Combined Science Paper 21",
+"Combined Science Paper 42",
+"Combined Science Paper 43",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "pollution",
+"name": "Pollution",
+"group": "Human influences on ecosystems",
+"strand": "Human influences on ecosystems",
+"paper": "Human influences on ecosystems",
+"code": "20.3",
+"option": null,
+"statements": [
+"20.3.1",
+"20.3.2",
+"20.3.3",
+"20.3.4"
+],
+"statementText": {
+"20.3.1": "Describe the effects of untreated sewage and excess fertiliser on aquatic ecosystems",
+"20.3.2": "Describe the effects of non-biodegradable plastics, in both aquatic and terrestrial ecosystems",
+"20.3.3": "Describe the sources and effects of pollution of the air by methane and carbon dioxide, limited to: the enhanced greenhouse effect and climate change",
+"20.3.4": "Explain the process of eutrophication of water, limited to: • increased availability of nitrate and other ions • increased growth of producers • increased decomposition after death of producers • increased aerobic respiration by decomposers • reduction in dissolved oxygen • death of organisms requiring dissolved oxygen in water"
+},
+"statementShort": {
+"20.3.1": "",
+"20.3.2": "",
+"20.3.3": "",
+"20.3.4": ""
+},
+"asStatements": [
+"20.3.1",
+"20.3.2",
+"20.3.3"
+],
+"levels": {
+"20.3.1": null,
+"20.3.2": null,
+"20.3.3": null,
+"20.3.4": null
+},
+"parts": 27,
+"marks": 56,
+"essays": 0,
+"mcq": 15,
+"papers": [
+"Co-ordinated Sciences Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "conservation",
+"name": "Conservation",
+"group": "Human influences on ecosystems",
+"strand": "Human influences on ecosystems",
+"paper": "Human influences on ecosystems",
+"code": "20.4",
+"option": null,
+"statements": [
+"20.4.1",
+"20.4.2",
+"20.4.3",
+"20.4.4",
+"20.4.5",
+"20.4.6",
+"20.4.7",
+"20.4.8",
+"20.4.9"
+],
+"statementText": {
+"20.4.1": "Describe a sustainable resource as one which is produced as rapidly as it is removed from the environment so that it does not run out",
+"20.4.2": "State that some resources can be conserved and managed sustainably, limited to forests and fish stocks",
+"20.4.3": "Explain why organisms become endangered or extinct, including: climate change, habitat destruction, hunting, overharvesting, pollution and introduced species",
+"20.4.4": "Describe how endangered species can be conserved, limited to: (a) monitoring and protecting species and habitats (b) education (c) captive breeding programmes (d) seed banks",
+"20.4.5": "Explain how forests can be conserved using: education, protected areas, quotas and replanting",
+"20.4.6": "Explain how fish stocks can be conserved using: education, closed seasons, protected areas, controlled net types and mesh size, quotas and monitoring",
+"20.4.7": "Describe the reasons for conservation programmes, limited to: (a) maintaining or increasing biodiversity (b) reducing extinction (c) protecting vulnerable ecosystems (d) maintaining ecosystem functions, limited to nutrient cycling and resource provision, including food, drugs, fuel and genes",
+"20.4.8": "Describe the use of artificial insemination (AI) and in vitro fertilisation (IVF) in captive breeding programmes",
+"20.4.9": "Explain the risks to a species if its population size decreases, reducing genetic variation (knowledge of genetic drift is not required)"
+},
+"statementShort": {
+"20.4.1": "",
+"20.4.2": "",
+"20.4.3": "",
+"20.4.4": "",
+"20.4.5": "",
+"20.4.6": "",
+"20.4.7": "",
+"20.4.8": "",
+"20.4.9": ""
+},
+"asStatements": [
+"20.4.1",
+"20.4.2",
+"20.4.3",
+"20.4.4"
+],
+"levels": {
+"20.4.1": null,
+"20.4.2": null,
+"20.4.3": null,
+"20.4.4": null,
+"20.4.5": null,
+"20.4.6": null,
+"20.4.7": null,
+"20.4.8": null,
+"20.4.9": null
+},
+"parts": 40,
+"marks": 82,
+"essays": 0,
+"mcq": 14,
+"papers": [
+"Co-ordinated Sciences Paper 42",
+"Combined Science Paper 22",
+"Combined Science Paper 42",
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "biotechnology-and-genetic-modification",
+"name": "Biotechnology and genetic modification",
+"group": "Biotechnology and genetic modification",
+"strand": "Biotechnology and genetic modification",
+"paper": "Biotechnology and genetic modification",
+"code": "21.1",
+"option": null,
+"statements": [
+"21.1.1",
+"21.1.2"
+],
+"statementText": {
+"21.1.1": "State that bacteria are useful in biotechnology and genetic modification due to their rapid reproduction rate and their ability to make complex molecules",
+"21.1.2": "Discuss why bacteria are useful in biotechnology and genetic modification, limited to: (a) few ethical concerns over their manipulation and growth (b) the presence of plasmids"
+},
+"statementShort": {
+"21.1.1": "",
+"21.1.2": ""
+},
+"asStatements": [
+"21.1.1"
+],
+"levels": {
+"21.1.1": null,
+"21.1.2": null
+},
+"parts": 12,
+"marks": 20,
+"essays": 0,
+"mcq": 8,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "biotechnology",
+"name": "Biotechnology",
+"group": "Biotechnology and genetic modification",
+"strand": "Biotechnology and genetic modification",
+"paper": "Biotechnology and genetic modification",
+"code": "21.2",
+"option": null,
+"statements": [
+"21.2.1",
+"21.2.2",
+"21.2.3",
+"21.2.4",
+"21.2.5",
+"21.2.6",
+"21.2.7"
+],
+"statementText": {
+"21.2.1": "Describe the role of anaerobic respiration in yeast during the production of ethanol for biofuels",
+"21.2.2": "Describe the role of anaerobic respiration in yeast during bread-making",
+"21.2.3": "Describe the use of pectinase in fruit juice production",
+"21.2.4": "Investigate and describe the use of biological washing powders that contain enzymes",
+"21.2.5": "Explain the use of lactase to produce lactose-free milk",
+"21.2.6": "Describe how fermenters can be used for the large-scale production of useful products by bacteria and fungi, including insulin, penicillin and mycoprotein",
+"21.2.7": "Describe and explain the conditions that need to be controlled in a fermenter, including: temperature, pH, oxygen, nutrient supply and waste products"
+},
+"statementShort": {
+"21.2.1": "",
+"21.2.2": "",
+"21.2.3": "",
+"21.2.4": "",
+"21.2.5": "",
+"21.2.6": "",
+"21.2.7": ""
+},
+"asStatements": [
+"21.2.1",
+"21.2.2",
+"21.2.3",
+"21.2.4"
+],
+"levels": {
+"21.2.1": null,
+"21.2.2": null,
+"21.2.3": null,
+"21.2.4": null,
+"21.2.5": null,
+"21.2.6": null,
+"21.2.7": null
+},
+"parts": 61,
+"marks": 123,
+"essays": 0,
+"mcq": 10,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 41",
+"Paper 42",
+"Paper 43",
+"Paper 51",
+"Paper 52",
+"Paper 53",
+"Paper 61",
+"Paper 62",
+"Paper 63"
+],
+"asOrA": "Supplement"
+},
+{
+"slug": "genetic-modification",
+"name": "Genetic modification",
+"group": "Biotechnology and genetic modification",
+"strand": "Biotechnology and genetic modification",
+"paper": "Biotechnology and genetic modification",
+"code": "21.3",
+"option": null,
+"statements": [
+"21.3.1",
+"21.3.2",
+"21.3.3",
+"21.3.4"
+],
+"statementText": {
+"21.3.1": "Describe genetic modification as changing the genetic material of an organism by removing, changing or inserting individual genes",
+"21.3.2": "Outline examples of genetic modification: (a) the insertion of human genes into bacteria to produce human proteins (b) the insertion of genes into crop plants to confer resistance to herbicides (c) the insertion of genes into crop plants to confer resistance to insect pests (d) the insertion of genes into crop plants to improve nutritional qualities",
+"21.3.3": "Outline the process of genetic modification using bacterial production of a human protein as an example, limited to: (a) isolation of the DNA making up a human gene using restriction enzymes, forming sticky ends (b) cutting of bacterial plasmid DNA with the same restriction enzymes, forming complementary sticky ends (c) insertion of human DNA into bacterial plasmid DNA using DNA ligase to form a recombinant plasmid (d) insertion of recombinant plasmids into bacteria (specific details are not required) (e) multiplication of bacteria containing recombinant plasmids (f) expression in bacteria of the human gene to make the human protein",
+"21.3.4": "Discuss the advantages and disadvantages of genetically modifying crops, including soya, maize and rice"
+},
+"statementShort": {
+"21.3.1": "",
+"21.3.2": "",
+"21.3.3": "",
+"21.3.4": ""
+},
+"asStatements": [
+"21.3.1",
+"21.3.2"
+],
+"levels": {
+"21.3.1": null,
+"21.3.2": null,
+"21.3.3": null,
+"21.3.4": null
+},
+"parts": 29,
+"marks": 53,
+"essays": 0,
+"mcq": 18,
+"papers": [
+"Paper 21",
+"Paper 22",
+"Paper 23",
+"Paper 42",
+"Paper 43"
+],
+"asOrA": "Supplement"
+}
+]

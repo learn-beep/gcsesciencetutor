@@ -1,0 +1,39 @@
+{
+ "series": "June 2027",
+ "source": "Cambridge's final June 2027 timetable for administrative zone 3, which includes the UK (variant 1 papers)",
+ "papers": [
+  {
+   "code": "0610/41",
+   "name": "Biology Paper 4: Theory (Extended)",
+   "date": "2027-04-26",
+   "session": "Afternoon",
+   "length": "1 hour 15 minutes",
+   "marks": 80
+  },
+  {
+   "code": "0610/51",
+   "name": "Biology Paper 5: Practical Test",
+   "date": "2027-05-11",
+   "session": "Afternoon",
+   "length": "1 hour 15 minutes",
+   "marks": 40
+  },
+  {
+   "code": "0610/61",
+   "name": "Biology Paper 6: Alternative to Practical",
+   "date": "2027-05-11",
+   "session": "Afternoon",
+   "length": "1 hour",
+   "marks": 40
+  },
+  {
+   "code": "0610/21",
+   "name": "Biology Paper 2: Multiple Choice (Extended)",
+   "date": "2027-06-08",
+   "session": "Afternoon",
+   "length": "45 minutes",
+   "marks": 40
+  }
+ ],
+ "note": "Dates and sessions are different in other administrative zones (variants 2 and 3), so check your statement of entry. Candidates sit Paper 5 or Paper 6, not both."
+}

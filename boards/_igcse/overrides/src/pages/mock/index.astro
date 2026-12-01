@@ -44,7 +44,7 @@ const kinds = IG.papers.map((p) => ({ k: p.k, marks: p.marks, mins: p.mins, time
     function fill(groups, target) {
       // whole questions up to the target: take any that fit, then stop near the target
       const out = []; let total = 0;
-      for (const g of groups) { const m = marksOf(g); if (total + m <= target + 2) { out.push(g); total += m; } if (total >= target - 2) break; }
+      for (const g of groups) { const m = marksOf(g); if (total + m <= target + 2) { out.push(g); total += m; } if (total >= target) break; }
       return out;
     }
     $('#build').addEventListener('click', () => {

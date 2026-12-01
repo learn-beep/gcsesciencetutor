@@ -1,0 +1,106 @@
+{
+ "source": "Cambridge's published grade threshold table for IGCSE Physics (0625), June 2026: syllabus thresholds for the Extended combinations.",
+ "grades": [
+  "A*",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "max": 200,
+ "inputs": [
+  {
+   "label": "Paper 2",
+   "max": 40,
+   "weight": 1.5
+  },
+  {
+   "label": "Paper 4",
+   "max": 80,
+   "weight": 1.25
+  },
+  {
+   "label": "Paper 5 or Paper 6",
+   "max": 40,
+   "weight": 1
+  }
+ ],
+ "note": "Combinations ending in 51, 52 or 53 are for candidates who sat the practical test; 61, 62 or 63 the alternative to practical.",
+ "rows": [
+  {
+   "series": "June 2026 (21, 41, 51)",
+   "max": 200,
+   "A*": 162,
+   "A": 137,
+   "B": 112,
+   "C": 88,
+   "D": 77,
+   "E": 67,
+   "F": 57,
+   "G": 47
+  },
+  {
+   "series": "June 2026 (21, 41, 61)",
+   "max": 200,
+   "A*": 165,
+   "A": 140,
+   "B": 115,
+   "C": 90,
+   "D": 79,
+   "E": 69,
+   "F": 58,
+   "G": 47
+  },
+  {
+   "series": "June 2026 (22, 42, 52)",
+   "max": 200,
+   "A*": 160,
+   "A": 133,
+   "B": 106,
+   "C": 80,
+   "D": 71,
+   "E": 62,
+   "F": 53,
+   "G": 44
+  },
+  {
+   "series": "June 2026 (22, 42, 62)",
+   "max": 200,
+   "A*": 161,
+   "A": 134,
+   "B": 107,
+   "C": 80,
+   "D": 70,
+   "E": 61,
+   "F": 51,
+   "G": 41
+  },
+  {
+   "series": "June 2026 (23, 43, 53)",
+   "max": 200,
+   "A*": 159,
+   "A": 135,
+   "B": 111,
+   "C": 88,
+   "D": 78,
+   "E": 69,
+   "F": 59,
+   "G": 49
+  },
+  {
+   "series": "June 2026 (23, 43, 63)",
+   "max": 200,
+   "A*": 156,
+   "A": 133,
+   "B": 110,
+   "C": 87,
+   "D": 78,
+   "E": 69,
+   "F": 58,
+   "G": 47
+  }
+ ]
+}
