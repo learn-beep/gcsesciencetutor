@@ -7,10 +7,10 @@ import { GROUPS } from '../../lib/groups';
 import { S, IG } from '../../lib/subject';
 const groups = GROUPS.map((g) => [g.sec + ' ' + g.key.replace('Option: ', ''), g.key]);
 ---
-<Base title={`${IG.short} practice: real past-paper questions with self-marking`} description={`Pick topics and question types and work through real ${IG.full} questions one at a time, marking each against the mark scheme. Scores by topic are saved in your browser.`} context="practice" leadLine="Keep scoring low on one topic? That's exactly what a tutor fixes fastest.">
+<Base title={`${IG.short} practice: real past-paper questions with self-marking`} description={`Pick topics and question types and work through real ${IG.full} questions one at a time, marking each against the mark scheme. Scores by topic are saved in your browser.`} context="practice" leadLine="One topic that just won't stick? That's exactly what a tutor is good at sorting out.">
   <h1>Practice</h1>
-  <p>Real {IG.boardShort} questions, one at a time. Answer on paper, open the mark scheme and tap the marks you earned. Scores by topic are saved in this browser only and show on each topic page.</p>
-  <Hint id="scores" text="Scores are saved in this browser only, no account needed. Clear them any time from the round summary." />
+  <p>Pick some topics and press Start. Work each real {IG.boardShort} question out on paper, open the mark scheme, then tap the marks you earned. Every question you try makes the next one easier, so don't worry about the ones you miss. Your scores are saved on this device only.</p>
+  <Hint id="scores" text="No account needed. Your scores stay on this device, and you can clear them any time at the end of a round." />
   <div class="panel" id="setup">
     <h3>Topics</h3>
     <div class="chips">{GROUPS.map((g) => <button class="chip" type="button" data-all={g.key}>All {g.sec}</button>)}<button class="chip" type="button" data-all="">Clear</button></div>
@@ -28,7 +28,7 @@ const groups = GROUPS.map((g) => [g.sec + ' ' + g.key.replace('Option: ', ''), g
     <div id="card"></div>
   </div>
   <div id="done" hidden>
-    <h2>Your round</h2>
+    <h2>Round done. Well done!</h2>
     <div class="summary" id="summary"></div>
     <div class="btn-row"><button class="btn btn-accent" type="button" id="again">Another round</button><a class="btn" href="/specification/">See the checklist</a><button class="btn" type="button" id="clear">Clear all my scores</button></div>
   </div>
@@ -45,7 +45,7 @@ const groups = GROUPS.map((g) => [g.sec + ' ' + g.key.replace('Option: ', ''), g
     function count() { const n = pool().length; $('#count').textContent = bank ? `${n} question${n === 1 ? '' : 's'} match` : 'Loading…'; }
     loadBank().then((b) => { bank = b; count(); });
     $('#start').addEventListener('click', () => {
-      const p = shuffle(pool()).slice(0, sel.n); if (!p.length) { $('#count').textContent = 'Nothing matches; pick more topics.'; return; }
+      const p = shuffle(pool()).slice(0, sel.n); if (!p.length) { $('#count').textContent = 'Nothing matches yet. Try adding another topic.'; return; }
       queue = p; i = 0; roundScores = {}; roundEarned = 0; roundTotal = 0;
       $('#setup').hidden = true; $('#done').hidden = true; $('#play').hidden = false; show();
     });

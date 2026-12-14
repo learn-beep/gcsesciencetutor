@@ -9,10 +9,10 @@ import { GROUPS } from '../../lib/groups';
 const papers = GROUPS.map((g) => [g.sec, g.heading]);
 const triN = sections.reduce((n, s) => n + s.statements.filter((st) => st.as).length, 0);
 ---
-<Base title={`AQA GCSE ${S} specification checklist (${SUBJ.code}): all ${total} statements, tickable`} description={`All ${total} content statements of the AQA GCSE ${S} specification (${SUBJ.code}) as a tickable checklist, with the statements that are not in Combined Science marked and links to the past-paper questions for each topic.`} context="specification" leadLine="Big gaps on the checklist? A tutor can plan the order to close them.">
+<Base title={`AQA GCSE ${S} specification checklist (${SUBJ.code}): all ${total} statements, tickable`} description={`All ${total} content statements of the AQA GCSE ${S} specification (${SUBJ.code}) as a tickable checklist, with the statements that are not in Combined Science marked and links to the past-paper questions for each topic.`} context="specification" leadLine="Lots still to tick? A tutor can help you plan the order and fill the gaps.">
   <h1>Specification checklist</h1>
-  <p>Every content statement in the AQA GCSE {S} specification ({SUBJ.code}), under AQA's section numbers; we number the statements within each subsection (4.1.1.2-03 is the third statement of 4.1.1.2). {triN} of the {total} are also in Combined Science: Trilogy; the rest are marked <em>separate only</em>. Higher-tier-only content is included. Paper 1 covers sections {SUBJ.p1} and Paper 2 sections {SUBJ.p2}. Tick what you're confident with; ticks are saved in this browser only.</p>
-  <Hint id="ticks" text="Ticks are saved in this browser only. The revision planner uses them to pick your weak topics." />
+  <p>Every content statement in the AQA GCSE {S} specification ({SUBJ.code}), under AQA's section numbers; we number the statements within each subsection (4.1.1.2-03 is the third statement of 4.1.1.2). {triN} of the {total} are also in Combined Science: Trilogy; the rest are marked <em>separate only</em>. Higher-tier-only content is included. Paper 1 covers sections {SUBJ.p1} and Paper 2 sections {SUBJ.p2}. Tick each one when you feel confident with it. It's very satisfying watching the number go up, and anything unticked tells you what to do next. Your ticks are saved on this device only.</p>
+  <Hint id="ticks" text="Your ticks stay on this device. The revision planner uses them to choose which topics to put in your plan." />
   <p class="muted"><span id="done">0</span> of {total} ticked · <button class="chip" type="button" id="clear">Clear my ticks</button></p>
   {papers.map(([n, h]) => (
     <>

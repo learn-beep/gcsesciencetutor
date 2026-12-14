@@ -5,7 +5,7 @@ import { allPapers, byId, topicByslug } from '../../lib/data';
 const latest = allPapers.filter((p) => p.kind === 'exam').sort((a, b) => b.year - a.year)[0].series;
 const papers = allPapers.filter((p) => p.series === latest).sort((a, b) => a.spec.localeCompare(b.spec) || Number(a.paperNo) - Number(b.paperNo));
 ---
-<Base title={`What came up in AQA GCSE ${S} ${latest}: every question by topic`} description={`Question-by-question summary of the ${latest} AQA GCSE ${S} and Combined Science ${S} papers: topics, marks and question types.`} context="what-came-up" leadLine="Want next summer's papers gone through topic by topic? Message us.">
+<Base title={`What came up in AQA GCSE ${S} ${latest}: every question by topic`} description={`Question-by-question summary of the ${latest} AQA GCSE ${S} and Combined Science ${S} papers: topics, marks and question types.`} context="what-came-up" leadLine="Would you like to go through the latest papers with someone? Our tutor does exactly that.">
   <h1>What came up: {latest}</h1>
   <p class="muted">{latest} is the latest series AQA has released publicly; the June 2026 papers follow when AQA publishes them.</p>
   <p>The most recent series, question by question. Use it to see which topics carried the six-mark questions and which came up on both the separate and the Combined Science papers; the <a href="/six-mark-questions/">six-mark questions page</a> lists every one set.</p>
@@ -15,5 +15,5 @@ const papers = allPapers.filter((p) => p.series === latest).sort((a, b) => a.spe
     <div class="table-wrap"><table><thead><tr><th>Q</th><th>Topic</th><th>Marks</th><th>Type</th></tr></thead>
       <tbody>{qs.map((q) => <tr><td><a href={`/past-papers/${p.slug}/#${q.id}`}>{q.question}</a></td><td>{q.topics.map((t, i) => <>{i ? ', ' : ''}<a href={`/questions/${t}/`}>{topicByslug.get(t)?.name ?? t}</a></>)}</td><td>{q.marks}</td><td>{q.format}</td></tr>)}</tbody></table></div>
   </>; })}
-  <p class="muted">This page regenerates when the next series is added.</p>
+  <p class="muted">This page updates when the next series is added.</p>
 </Base>

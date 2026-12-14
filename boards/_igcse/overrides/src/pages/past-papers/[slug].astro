@@ -14,7 +14,7 @@ const code = `${paper.spec}/${paper.paperNo}`;
 const name = own ? `${IG.qualShort} ${S} ${paper.paper}` : paper.paper;
 const title = `${paper.series} ${name} (${code})`;
 ---
-<Base title={`${IG.boardShort} ${title}: questions, mark scheme and examiner's report`} description={`Every question in ${IG.boardName} ${title} with its topic, marks and AO, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+<Base title={`${IG.boardShort} ${title}: questions, mark scheme and examiner's report`} description={`Every question in ${IG.boardName} ${title} with its topic, marks and AO, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Would you like a paper marked and talked through with you? Our tutor does exactly that.">
   <h1>{paper.series}: {name}</h1>
   <p class="muted">{code}{kind && own ? ` · ${kind.name || paper.qual} · ${kind.time}, ${kind.marks} marks` : ''} · {qs.length} question parts · <a href={AQA_SEP} rel="noopener">Papers on {IG.boardShort}'s site</a></p>
   {!own && <p class="muted">This is a combined-science paper: only its {S.toLowerCase()} questions ({paper.total} marks) are here.</p>}

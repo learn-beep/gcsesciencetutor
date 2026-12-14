@@ -6,7 +6,8 @@ import Base from '../../layouts/Base.astro';
   <h1>Question of the day</h1>
   <p class="muted" id="date"></p>
   <div id="card"><p class="muted">Loading…</p></div>
-  <p><a href="/practice/">Want more? Open the practice player.</a></p>
+  <p>One real exam question a day. It only takes a couple of minutes, and a small daily habit beats a big cram.</p>
+  <p><a href="/practice/">Enjoyed that? Try a few more in Practice.</a></p>
   <script>
     import { loadBank, card } from '../../scripts/player.js';
     const d = new Date(); const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;

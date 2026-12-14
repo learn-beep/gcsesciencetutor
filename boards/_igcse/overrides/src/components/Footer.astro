@@ -2,7 +2,7 @@
 import site from '../data/site.json';
 import family from '../data/family.json';
 import { IG, SUBJECTS } from '../lib/subject';
-const sisters = family.filter((f) => !f.url.includes('sciencegcsetutor.com'));
+const sisters = family.filter((f) => !f.url.includes('sciencegcsetutor.com') && (f as any).live !== false);
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">

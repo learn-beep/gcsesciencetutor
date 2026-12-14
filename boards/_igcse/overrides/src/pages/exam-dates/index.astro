@@ -5,7 +5,7 @@ import { S, IG } from '../../lib/subject';
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const year = exams.series.split(' ').pop();
 ---
-<Base title={`${IG.short} exam dates ${year} with countdown (${IG.code})`} description={`Paper dates for ${IG.full} in ${exams.series}, from ${IG.boardShort}'s timetable, with a countdown.`} context="exam-dates" leadLine="Weeks to go and a topic you still can't do? Message us.">
+<Base title={`${IG.short} exam dates ${year} with countdown (${IG.code})`} description={`Paper dates for ${IG.full} in ${exams.series}, from ${IG.boardShort}'s timetable, with a countdown.`} context="exam-dates" leadLine="Exams getting close and a topic still feels wobbly? There's time. Message us.">
   <h1>{IG.short} exam dates: {exams.series}</h1>
   <p class="muted">Days until the first {S} paper</p>
   <p class="countdown" id="countdown" data-date={exams.papers[0].date}>—</p>

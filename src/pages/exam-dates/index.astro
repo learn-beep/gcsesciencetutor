@@ -5,7 +5,7 @@ import { S, SUBJ } from '../../lib/subject';
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const year = exams.series.split(' ')[1];
 ---
-<Base title={`AQA GCSE ${S} exam dates ${year} with countdown (${SUBJ.code} and Combined Science)`} description={`Paper 1 and Paper 2 dates for AQA GCSE ${S} and the Combined Science: Trilogy ${S} papers in ${exams.series}, from AQA's timetable, with a countdown.`} context="exam-dates" leadLine="Weeks to go and a topic you still can't do? Message us.">
+<Base title={`AQA GCSE ${S} exam dates ${year} with countdown (${SUBJ.code} and Combined Science)`} description={`Paper 1 and Paper 2 dates for AQA GCSE ${S} and the Combined Science: Trilogy ${S} papers in ${exams.series}, from AQA's timetable, with a countdown.`} context="exam-dates" leadLine="Exams getting close and a topic still feels wobbly? There's time. Message us.">
   <h1>{S} exam dates: {exams.series}</h1>
   <p class="muted">Days until {S} Paper 1</p>
   <p class="countdown" id="countdown" data-date={exams.sep[0].date}>—</p>

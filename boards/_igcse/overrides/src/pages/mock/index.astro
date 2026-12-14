@@ -4,7 +4,7 @@ import Icon from '../../components/Icon.astro';
 import { S, IG } from '../../lib/subject';
 const kinds = IG.papers.map((p) => ({ k: p.k, marks: p.marks, mins: p.mins, time: p.time }));
 ---
-<Base title={`${IG.short} mini-mock builder: timed papers from real questions`} description={`Build a timed mini-mock from real ${IG.full} questions in the shape of each paper. Play it on screen or print it with the mark schemes.`} context="mock" leadLine="Want a mock marked properly and gone through? Message us.">
+<Base title={`${IG.short} mini-mock builder: timed papers from real questions`} description={`Build a timed mini-mock from real ${IG.full} questions in the shape of each paper. Play it on screen or print it with the mark schemes.`} context="mock" leadLine="Would you like a mock marked and talked through with you? Our tutor does exactly that.">
   <h1>Mini-mock builder</h1>
   <p>Assembles a paper from real {IG.boardShort} questions in the shape of the exam. {IG.papers.map((p) => `${p.k} is ${p.marks} marks in ${p.time}.`).join(' ')} Questions are kept whole, so every part has the information it needs.</p>
   <div class="panel" id="setup">

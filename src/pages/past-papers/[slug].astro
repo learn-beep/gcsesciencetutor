@@ -16,7 +16,7 @@ const name = tri ? `Combined Science: Trilogy ${S} Paper ${n}` : `GCSE ${S} Pape
 const title = `${paper.series} ${name} (${code})`;
 const withdrawn = isWithdrawn(paper.slug);
 ---
-<Base title={`AQA ${title}: questions, mark scheme and examiner's report`} description={`Every question in AQA ${title}, higher tier, with its topic, marks and AO split, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Want a paper marked and gone through with you? Message us.">
+<Base title={`AQA ${title}: questions, mark scheme and examiner's report`} description={`Every question in AQA ${title}, higher tier, with its topic, marks and AO split, the mark scheme and the examiner's comments.`} context={`paper:${paper.slug}`} leadLine="Would you like a paper marked and talked through with you? Our tutor does exactly that.">
   <h1>{paper.series}: {name}</h1>
   <p class="muted">{code}, higher tier · {tri ? '1 hour 15 minutes, 70 marks' : '1 hour 45 minutes, 100 marks'} · {qs.length} question parts · {withdrawn ? 'AQA has since taken this paper off its website; the questions here are from copies of AQA\'s own PDFs' : <a href={tri ? AQA_TRI : AQA_SEP} rel="noopener">Paper, mark scheme and report on AQA's site</a>}{paper.series.startsWith('November') ? ' · An autumn series held instead of the cancelled summer exams' : ''}{SUBJ.sub === 'physics' ? <> · Have the <a href="/equations/">equation sheet</a> beside you</> : ''}{SUBJ.sub === 'chemistry' ? ' · You are given a periodic table' : ''}</p>
   {paper.total < (tri ? 70 : 100) && <p class="muted">AQA withdrew some questions from the published version of this paper ({paper.total} of {tri ? 70 : 100} marks are here).</p>}

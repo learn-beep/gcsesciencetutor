@@ -6,9 +6,9 @@ import { S, IG } from '../../lib/subject';
 const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, extra: `/questions/${t.slug}/print/`, extraLabel: 'print pack' }));
 const paper1 = exams.papers[0].date;
 ---
-<Base title={`${IG.short} revision planner: week-by-week plan to Paper 1`} description={`Build a week-by-week revision plan to ${IG.short} Paper 1 from the topics you still need to work on, weakest first and revisited, with links to the questions and practice for each; printable.`} context="planner" leadLine="A plan is only as good as the weeks you keep to it. Want someone to check in on it? Message us.">
+<Base title={`${IG.short} revision planner: week-by-week plan to Paper 1`} description={`Build a week-by-week revision plan to ${IG.short} Paper 1 from the topics you still need to work on, weakest first and revisited, with links to the questions and practice for each; printable.`} context="planner" leadLine="A plan is easier to stick to with someone in your corner. Our tutor can check in every week.">
   <h1>Revision planner</h1>
-  <p>Pick the topics you need to work on (the ones you haven't ticked on the <a href="/specification/">checklist</a> and the ones with low practice scores are pre-selected if you've used them), and the planner spreads them over the weeks to Paper 1 on <strong id="p1date"></strong>, weakest first and revisited. Print it or save it as a PDF.</p>
+  <p>Choose the topics you'd like to work on and how many short sessions you can manage each week. The planner spreads them over the weeks until Paper 1 on <strong id="p1date"></strong>, and brings each topic back again later so it sticks. If you've used the <a href="/specification/">checklist</a> or Practice, your topics are already picked for you. Print it and stick it on your wall.</p>
   <div class="panel" id="setup">
     <h3>Topics to work on</h3>
     <div class="chips"><button class="chip" type="button" id="all">Select all</button><button class="chip" type="button" id="none">Clear</button></div>
@@ -39,7 +39,7 @@ const paper1 = exams.papers[0].date;
       const slots = weeks * perWeek; const plan = Array.from({ length: weeks }, () => []);
       let k = 0; for (let s = 0; s < slots; s++) { const t = chosen[k % chosen.length]; plan[Math.floor(s / perWeek)].push({ ...t, pass: Math.floor(k / chosen.length) + 1 }); k++; }
       $('#setup').hidden = true; $('#plan').hidden = false; $('#plantitle').textContent = `${weeks} week${weeks === 1 ? '' : 's'} to Paper 1, ${perWeek} sessions a week, ${chosen.length} topics`;
-      $('#weeks').innerHTML = plan.map((w, i) => { const start = new Date(now.getTime() + i * 7 * 864e5); return `<h3>Week ${i + 1}: from ${start.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</h3><ul>${w.map((t) => `<li><strong>${t.name}</strong> ${t.pass === 1 ? '— first pass: notes, then the questions' : t.pass === 2 ? '— second pass: practice round, mark it' : '— final pass: timed questions only'}: <a href="/questions/${t.slug}/">questions</a> · <a href="/practice/">practice</a>${t.extra ? ` · <a href="${t.extra}">${t.extraLabel}</a>` : ''}</li>`).join('')}</ul>`; }).join('') + `<p class="muted">Last week before Paper 1: a full <a href="/mock/">mock</a> and the <a href="/what-came-up/">latest papers</a>.</p>`;
+      $('#weeks').innerHTML = plan.map((w, i) => { const start = new Date(now.getTime() + i * 7 * 864e5); return `<h3>Week ${i + 1}: from ${start.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</h3><ul>${w.map((t) => `<li><strong>${t.name}</strong> ${t.pass === 1 ? '— first go: look over your notes, then try the questions' : t.pass === 2 ? '— second go: a practice round, then mark it' : '— final go: timed questions'}: <a href="/questions/${t.slug}/">questions</a> · <a href="/practice/">practice</a>${t.extra ? ` · <a href="${t.extra}">${t.extraLabel}</a>` : ''}</li>`).join('')}</ul>`; }).join('') + `<p class="muted">Last week before Paper 1: a full <a href="/mock/">mock</a> and the <a href="/what-came-up/">latest papers</a>.</p>`;
       window.scrollTo({ top: 0 });
     });
     $('#print').addEventListener('click', () => window.print());

@@ -1,7 +1,7 @@
 ---
 import site from '../data/site.json';
 import family from '../data/family.json';
-const sisters = family.filter((f) => !f.url.includes('sciencegcsetutor.com'));
+const sisters = family.filter((f) => !f.url.includes('sciencegcsetutor.com') && (f as any).live !== false);
 const year = new Date().getFullYear();
 import home from '../data/home.json';
 const ig = [['igcse-edexcel', 'Edexcel IGCSE'], ['igcse-cambridge', 'Cambridge IGCSE']].filter(([x]) => (home as any)[`${x}/biology`]);

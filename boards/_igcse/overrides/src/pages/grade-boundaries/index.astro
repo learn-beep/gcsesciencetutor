@@ -5,9 +5,9 @@ import { S, IG } from '../../lib/subject';
 const B: any = b;
 const blocks = [{ key: 'main', title: `${IG.qual} ${S} (${IG.code}), out of ${B.max}`, intro: B.intro || '', ...B }, ...(B.double ? [{ key: 'double', ...B.double }] : [])];
 ---
-<Base title={`${IG.short} grade boundaries and grade calculator (${IG.code})`} description={`${IG.full} grade boundaries from ${IG.boardShort}'s published documents, with a calculator that turns your paper marks into a grade.`} context="grade-boundaries" leadLine="Short of the grade you need? A tutor can work out exactly where the marks are.">
+<Base title={`${IG.short} grade boundaries and grade calculator (${IG.code})`} description={`${IG.full} grade boundaries from ${IG.boardShort}'s published documents, with a calculator that turns your paper marks into a grade.`} context="grade-boundaries" leadLine="A few marks short of the grade you want? A tutor can show you exactly where to find them.">
   <h1>Grade boundaries and grade calculator</h1>
-  <p>{IG.boundaryIntro} Boundaries move every series with the difficulty of the papers, so use the last few as a range, not a target. {IG.tierNote}</p>
+  <p>{IG.boundaryIntro} Boundaries move every series with the difficulty of the papers, so treat them as a guide. Here's the encouraging part: the next grade up is often only a handful of marks away. {IG.tierNote}</p>
   {blocks.map((k: any) => <>
     <h2>{k.title}</h2>
     {k.intro && <p>{k.intro}</p>}
