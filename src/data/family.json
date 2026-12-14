@@ -16,5 +16,5 @@
  {"name": "Classics, Latin and Greek", "url": "https://www.alevelclassicstutor.com/"},
  {"name": "Environmental Science", "url": "https://www.alevelenvironmentalsciencetutor.com/"},
  {"name": "GCSE Science", "url": "https://www.sciencegcsetutor.com/"},
- {"name": "GCSE Maths", "url": "https://www.mathsgcsetutor.com/", "gcse": true, "live": false}
+ {"name": "GCSE Maths", "url": "https://www.mathsgcsetutor.com/", "gcse": true}
 ]
