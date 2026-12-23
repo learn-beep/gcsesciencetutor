@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers } from '../lib/data';
 import Icon from '../components/Icon.astro';
 import Steps from '../components/Steps.astro';
+import BiologyPromo from '../components/BiologyPromo.astro';
 import { SUBJ_ICON } from '../lib/icons.js';
 import family from '../data/family.json';
 import { badgeClass, badgeText } from '../lib/groups';
@@ -59,6 +60,7 @@ const sam = (tutors as any[])[0];
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Sam</strong><span>{sam ? sam.title : 'An experienced science teacher'}. Online one-to-one lessons for GCSE and IGCSE science.</span></a>
   </div>
   {(family as any[]).some((f) => f.url.includes('mathsgcsetutor.com') && f.live !== false) && <a class="sister-card" href="https://www.mathsgcsetutor.com/"><Icon name="sigma" /><div><strong>Doing GCSE Maths too?</strong><span>Our maths site works the same way: real exam questions by topic for Edexcel, AQA and IGCSE.</span></div></a>}
+  <BiologyPromo placement="home" show={['matchersGcse']} />
 </Base>
 ) : (
 <Base title={`AQA GCSE ${S}: past-paper questions by topic, mark schemes and a tutor`} context="home" leadLine="Not sure where to start? Tell us the year group, the course and the target grade and we will arrange a trial lesson with Sam.">
@@ -108,6 +110,8 @@ const sam = (tutors as any[])[0];
     <a class="tile-card" href="/grade-boundaries/"><Icon name="calendar" /><strong>Boundaries and dates</strong><span>Grade calculators and the 2027 exam dates</span></a>
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>One-to-one lessons online with Sam</span></a>
   </div>
+
+  {SUBJ.sub === 'biology' && <BiologyPromo placement="biology-home" show={['matchersGcse']} />}
 
   <script define:vars={{ topics }}>
     try {

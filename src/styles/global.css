@@ -370,3 +370,13 @@ blockquote.review footer { color: var(--ink-2); font-size: .9rem; }
 .board-switch a { flex: 1; text-align: center; white-space: nowrap; padding: .25rem .3rem; }
 .brand, .site-nav a { white-space: nowrap; }
 @media (min-width: 48rem) { .site-nav { gap: .7rem; font-size: .85rem; } .site-nav a { gap: .25rem; } .site-nav .ico { width: 1rem; height: 1rem; } .search-toggle { font-size: .9rem; order: 6; margin: .3rem 0 .45rem; } .board-switch { width: auto; flex: 1 1 60%; } }
+
+/* Biology promos (matchers and group classes): board home pages, tutor page and thank-you page only */
+.promo-grid { display: grid; gap: 1rem; margin-top: 2rem; }
+@media (min-width: 48rem) { .promo-grid { grid-template-columns: 1fr 1fr; } }
+.promo { background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: .5rem; padding: 1rem; }
+.promo h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+.promo p { margin: 0 0 .5rem; }
+.promo .btn-row { margin: .5rem 0; }
+.promo-line { margin: .75rem 0; }
+@media print { .promo-grid, .promo-line { display: none !important; } }
