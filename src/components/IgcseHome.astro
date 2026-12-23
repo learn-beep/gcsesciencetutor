@@ -1,4 +1,6 @@
 ---
+import GcsePartner from './GcsePartner.astro';
+import ALevelPicker from './ALevelPicker.astro';
 // Board home for an IGCSE section (/igcse-edexcel/, /igcse-cambridge/): links to its three subject sections. Counts come from home.json.
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
@@ -30,4 +32,6 @@ const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-
   <p><a href="/">AQA GCSE Biology, Chemistry and Physics (separate sciences and Combined Science: Trilogy, higher tier)</a><slot /></p>
   <h2 class="h-ico"><Icon name="users" />Your tutor</h2>
   <div class="tiles"><a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Sam</strong><span>An experienced science teacher. Online one-to-one lessons for GCSE and IGCSE science, any exam board.</span></a></div>
+  <GcsePartner placement="igcse-home" board={section} />
+  <ALevelPicker placement="igcse-home" />
 </Base>

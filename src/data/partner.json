@@ -1,0 +1,152 @@
+{
+ "promo": "gcse_maths",
+ "icon": "sigma",
+ "heading": "Doing GCSE Maths too?",
+ "text": "Our maths site works just like this one: real exam questions by topic, with the mark schemes, all free. Pick your exam board:",
+ "line": "Doing GCSE Maths too? Our maths site works just like this one. Pick your exam board:",
+ "links": {
+  "default": [
+   {
+    "label": "Edexcel GCSE",
+    "url": "https://www.mathsgcsetutor.com/"
+   },
+   {
+    "label": "AQA GCSE",
+    "url": "https://www.mathsgcsetutor.com/aqa/"
+   },
+   {
+    "label": "Edexcel IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-edexcel/"
+   },
+   {
+    "label": "Cambridge IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-cambridge/"
+   }
+  ],
+  "igcse-edexcel": [
+   {
+    "label": "Edexcel IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-edexcel/"
+   },
+   {
+    "label": "Cambridge IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-cambridge/"
+   },
+   {
+    "label": "Edexcel GCSE",
+    "url": "https://www.mathsgcsetutor.com/"
+   },
+   {
+    "label": "AQA GCSE",
+    "url": "https://www.mathsgcsetutor.com/aqa/"
+   }
+  ],
+  "igcse-cambridge": [
+   {
+    "label": "Cambridge IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-cambridge/"
+   },
+   {
+    "label": "Edexcel IGCSE",
+    "url": "https://www.mathsgcsetutor.com/igcse-edexcel/"
+   },
+   {
+    "label": "Edexcel GCSE",
+    "url": "https://www.mathsgcsetutor.com/"
+   },
+   {
+    "label": "AQA GCSE",
+    "url": "https://www.mathsgcsetutor.com/aqa/"
+   }
+  ]
+ },
+ "tutor": {
+  "heading": "Need help with maths too?",
+  "text": "Tania teaches GCSE and IGCSE Maths one-to-one online. She has nearly 40 years of experience teaching maths.",
+  "label": "Meet Tania, our maths tutor",
+  "url": "https://www.mathsgcsetutor.com/tutors/"
+ },
+ "skills": {
+  "heading": "Want more practice on the maths itself?",
+  "text": "These are the GCSE Maths topics that science papers use most. Practise them with real maths exam questions on our maths site:",
+  "topics": [
+   {
+    "slug": "standard-form",
+    "label": "Standard form"
+   },
+   {
+    "slug": "estimation-and-rounding",
+    "label": "Rounding and significant figures"
+   },
+   {
+    "slug": "percentages",
+    "label": "Percentages"
+   },
+   {
+    "slug": "ratio",
+    "label": "Ratio"
+   },
+   {
+    "slug": "expressions-and-substitution",
+    "label": "Substituting into formulae"
+   },
+   {
+    "slug": "rearranging-formulae",
+    "label": "Rearranging formulae"
+   },
+   {
+    "slug": "compound-measures-and-units",
+    "label": "Speed, density, pressure and units"
+   },
+   {
+    "slug": "straight-line-graphs",
+    "label": "Straight-line graphs and gradients"
+   },
+   {
+    "slug": "real-life-graphs",
+    "label": "Real-life graphs and areas under graphs"
+   },
+   {
+    "slug": "averages-and-spread",
+    "label": "Mean, median and mode"
+   },
+   {
+    "slug": "scatter-graphs",
+    "label": "Scatter graphs and correlation"
+   },
+   {
+    "slug": "probability",
+    "label": "Probability"
+   }
+  ],
+  "boards": {
+   "default": [
+    {
+     "label": "Edexcel",
+     "url": "https://www.mathsgcsetutor.com"
+    },
+    {
+     "label": "AQA",
+     "url": "https://www.mathsgcsetutor.com/aqa"
+    }
+   ],
+   "igcse-edexcel": [
+    {
+     "label": "Edexcel IGCSE",
+     "url": "https://www.mathsgcsetutor.com/igcse-edexcel"
+    }
+   ],
+   "igcse-cambridge": [
+    {
+     "label": "Cambridge IGCSE",
+     "url": "https://www.mathsgcsetutor.com/igcse-cambridge"
+    }
+   ]
+  },
+  "missing": {
+   "igcse-edexcel": [
+    "scatter-graphs"
+   ]
+  }
+ }
+}

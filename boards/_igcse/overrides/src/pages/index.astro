@@ -1,4 +1,6 @@
 ---
+import GcsePartner from '../components/GcsePartner.astro';
+import ALevelPicker from '../components/ALevelPicker.astro';
 import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers } from '../lib/data';
 import Icon from '../components/Icon.astro';
@@ -65,6 +67,8 @@ const fmtDate = (d: string) => new Date(d + 'T09:00:00').toLocaleDateString('en-
     <a class="tile-card" href="/grade-boundaries/"><Icon name="calendar" /><strong>Boundaries and dates</strong><span>{IG.boundaryTile}</span></a>
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>One-to-one lessons online with Sam</span></a>
   </div>
+  <GcsePartner placement="subject-home" board={IG.section} />
+  <ALevelPicker placement="subject-home" preselect={[SUB]} />
 
   <h2>{exams.series} exam dates</h2>
   <div class="table-wrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Length</th></tr></thead>

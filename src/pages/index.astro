@@ -1,4 +1,6 @@
 ---
+import GcsePartner from '../components/GcsePartner.astro';
+import ALevelPicker from '../components/ALevelPicker.astro';
 import Base from '../layouts/Base.astro';
 import { allTopics, allQuestions, allPapers } from '../lib/data';
 import Icon from '../components/Icon.astro';
@@ -59,7 +61,8 @@ const sam = (tutors as any[])[0];
   <div class="tiles">
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Sam</strong><span>{sam ? sam.title : 'An experienced science teacher'}. Online one-to-one lessons for GCSE and IGCSE science.</span></a>
   </div>
-  {(family as any[]).some((f) => f.url.includes('mathsgcsetutor.com') && f.live !== false) && <a class="sister-card" href="https://www.mathsgcsetutor.com/"><Icon name="sigma" /><div><strong>Doing GCSE Maths too?</strong><span>Our maths site works the same way: real exam questions by topic for Edexcel, AQA and IGCSE.</span></div></a>}
+  <GcsePartner placement="home" />
+  <ALevelPicker placement="home" />
   <BiologyPromo placement="home" show={['matchersGcse']} />
 </Base>
 ) : (
@@ -111,6 +114,8 @@ const sam = (tutors as any[])[0];
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>One-to-one lessons online with Sam</span></a>
   </div>
 
+  <GcsePartner placement="subject-home" />
+  <ALevelPicker placement="subject-home" preselect={[SUBJ.sub]} />
   {SUBJ.sub === 'biology' && <BiologyPromo placement="biology-home" show={['matchersGcse']} />}
 
   <script define:vars={{ topics }}>

@@ -1,4 +1,5 @@
 ---
+import MathsTopics from '../../components/MathsTopics.astro';
 import Base from '../../layouts/Base.astro';
 import { allQuestions, allTopics, topicByslug } from '../../lib/data';
 import { S, IG, shortSeries } from '../../lib/subject';
@@ -15,6 +16,7 @@ const mathsText = maths.flatMap((q) => q.skills || []).find((x) => x.code === 'M
   <h2>Calculation questions by topic</h2>
   <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Calculation parts</th><th>Graph parts</th></tr></thead>
   <tbody>{byTopic.map(([t, qs]) => <tr><td><a href={`#${t.slug}`}>{t.name}</a></td><td>{qs.length}</td><td>{graphs.filter((q) => q.topics.includes(t.slug)).length || ''}</td></tr>)}</tbody></table></div>
+  <MathsTopics board={IG.section} />
   {byTopic.map(([t, qs]) => <section id={t.slug}><h2><a href={`/questions/${t.slug}/`}>{t.name}</a></h2>
     <details class="spec-fold"><summary>{qs.length} questions</summary><ul class="qlinks">{qs.map((q) => <li><a href={`/questions/${t.slug}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {q.format}</span></li>)}</ul></details></section>)}
 </Base>
