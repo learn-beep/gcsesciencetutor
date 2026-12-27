@@ -1,40 +1,73 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { decks } from '../../../lib/decks';
+import exams from '../../../data/exams.json';
 import { S, IG } from '../../../lib/subject';
 export function getStaticPaths() {
   return decks.map((d) => ({ params: { slug: d.topic }, props: { deck: d } }));
 }
 const { deck } = Astro.props;
+// The first paper's date caps how far ahead a card can be scheduled.
+const examDate = Object.values(exams as any).filter(Array.isArray).flat().map((p: any) => p.date).filter(Boolean).sort()[0] || '';
 ---
 <Base title={`${deck.name}: key terms flashcards for ${IG.short}`} description={`${deck.terms.length} key terms for ${deck.name.toLowerCase()} as flip cards, with a definition and an exam tip on each.`} context={`terms:${deck.topic}`} leadLine="Definitions fine but the longer questions slipping? Message us.">
   <h1>{deck.name}: key terms</h1>
-  <p>{deck.terms.length} terms. Say the definition out loud, tap to check, then say whether you knew it. <a href={`/questions/${deck.topic}/`}>Back to the topic</a></p>
+  <p>{deck.terms.length} terms. Say the definition out loud, tap to check, then say whether you knew it. Cards you know come back after a few days, then after longer; cards you miss come back tomorrow. <a href={`/questions/${deck.topic}/`}>Back to the topic</a></p>
   {deck.checked === false && <p class="muted small-text">These cards were written by the site from the specification and are being checked by our tutor; <a href="/report/">tell us</a> if you spot an error.</p>}
   <div class="playbar"><span id="progress"></span><span id="boxes" class="muted"></span><span><button class="chip" type="button" id="reset">Reset</button> <button class="chip" type="button" id="print">Print all</button></span></div>
   <div class="flash" id="flash"></div>
   <div class="btn-row" id="verdict" hidden><button class="btn" type="button" id="missed">Didn't know it</button><button class="btn btn-accent" type="button" id="knew">Knew it</button></div>
+  <div class="deck-done" id="deckdone" hidden>
+    <h2 id="donehead">That's today's cards done. Well done!</h2>
+    <p id="donenext"></p>
+    <div class="btn-row"><button class="btn" type="button" id="allagain">Go through every card again</button><a class="btn btn-accent" href={`/questions/${deck.topic}/`}>Try the exam questions</a></div>
+  </div>
   <div class="deck-print" id="printlist" hidden>{deck.terms.map((t) => <div class="pcard"><h3>{t.term}</h3><p>{t.definition}</p><p class="muted"><strong>Exam tip</strong> {t.examiner}</p></div>)}</div>
   <script>
-    import { leitner, shuffle, esc } from '../../../scripts/decks.js';
+    import { shuffle, esc } from '../../../scripts/decks.js';
+    import { scheduler } from '../../../scripts/schedule.js';
+    import { celebrate } from '../../../scripts/extras.js';
     const data = JSON.parse(document.getElementById('deckdata').textContent);
-    const L = leitner(data.key); const ids = data.cards.map((_, i) => String(i));
-    let round = 1, queue = [], i = 0, flipped = false;
+    const L = scheduler(data.key, { examDate: data.examDate, legacyKey: data.legacyKey }); const ids = data.cards.map((_, i) => String(i));
+    // One session: today's cards once each (that answer sets when the card comes back), then the missed ones again until known.
+    let queue = [], retry = [], i = 0, flipped = false, again = false, seen = new Set();
     const $ = (s) => document.querySelector(s);
-    function newRound() { queue = shuffle(L.due(ids, round).slice()); if (!queue.length) { round++; return newRound(); } i = 0; show(); }
+    const fmtDay = (d) => { const days = Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 86400000); return days <= 1 ? 'tomorrow' : days < 7 ? `in ${days} days` : 'on ' + d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); };
+    function tally() { const k = L.counts(ids); $('#boxes').textContent = `new ${k.fresh} · learning ${k.learning} · known ${k.known}`; }
+    function start(everything) {
+      queue = shuffle((everything ? ids : L.due(ids)).slice()); retry = []; again = false; seen = new Set(); i = 0;
+      $('#deckdone').hidden = true;
+      if (!queue.length) return finish(false);
+      $('#flash').hidden = false; show();
+    }
     function show() {
       const c = data.cards[Number(queue[i])]; flipped = false;
-      $('#progress').textContent = `Card ${i + 1} of ${queue.length} · round ${round}`;
-      const k = L.counts(ids); $('#boxes').textContent = `new ${k[1] || 0} · learning ${(k[2] || 0) + (k[3] || 0)} · known ${k[4] || 0}`;
+      $('#progress').textContent = `Card ${i + 1} of ${queue.length}${again ? ' · the ones you missed' : ''}`; tally();
       $('#flash').innerHTML = `<div class="card3d" id="card"><div class="face front"><h2>${esc(c.term)}</h2><p class="muted">Tap to check the definition</p></div><div class="face back" hidden><h2>${esc(c.term)}</h2><p>${esc(c.definition)}</p><p class="examiner"><strong>Exam tip</strong> ${esc(c.examiner)}</p></div></div>`;
       $('#verdict').hidden = true;
       $('#card').addEventListener('click', () => { if (flipped) return; flipped = true; $('#card .front').hidden = true; $('#card .back').hidden = false; $('#verdict').hidden = false; });
     }
-    function next(knew) { const id = queue[i]; knew ? L.knew(id) : L.missed(id); if (i < queue.length - 1) { i++; show(); } else { round++; newRound(); } }
+    function next(knew) {
+      const id = queue[i];
+      if (!seen.has(id)) { L.answer(id, knew); seen.add(id); }
+      if (!knew) retry.push(id);
+      if (i < queue.length - 1) { i++; show(); }
+      else if (retry.length) { queue = shuffle(retry); retry = []; again = true; i = 0; show(); }
+      else finish(true);
+    }
+    function finish(justDone) {
+      $('#flash').hidden = true; $('#flash').innerHTML = ''; $('#verdict').hidden = true; $('#deckdone').hidden = false; tally();
+      $('#progress').textContent = 'All done for now';
+      $('#donehead').textContent = justDone ? "That's today's cards done. Well done!" : 'Nothing due today. You are up to date.';
+      const d = L.nextDue(ids);
+      $('#donenext').textContent = d ? `Your next cards come back ${fmtDay(d)}. Little and often is what makes them stick.` : '';
+      if (justDone) celebrate();
+    }
     $('#knew').addEventListener('click', () => next(true)); $('#missed').addEventListener('click', () => next(false));
-    $('#reset').addEventListener('click', () => { L.reset(); round = 1; newRound(); });
+    $('#allagain').addEventListener('click', () => start(true));
+    $('#reset').addEventListener('click', () => { L.reset(); start(false); });
     $('#print').addEventListener('click', () => { $('#printlist').hidden = false; setTimeout(() => { window.print(); $('#printlist').hidden = true; }, 200); });
-    newRound();
+    start(false);
   </script>
-  <script type="application/json" id="deckdata" set:html={JSON.stringify({ cards: deck.terms, key: `gcsesci-deck-${deck.topic}` })} />
+  <script type="application/json" id="deckdata" set:html={JSON.stringify({ cards: deck.terms, key: `gcsesci-cards-${deck.topic}`, legacyKey: `gcsesci-deck-${deck.topic}`, examDate })} />
 </Base>

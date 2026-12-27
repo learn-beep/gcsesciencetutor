@@ -13,6 +13,7 @@ const year = exams.series.split(' ').pop();
     <thead><tr><th>Paper</th><th>Date</th><th>Session</th><th>Length</th></tr></thead>
     <tbody>{exams.papers.map((e) => <tr><td>{e.name}<br /><span class="muted">{e.code}</span></td><td>{fmt(e.date)}</td><td>{e.session}</td><td>{e.length}, {e.marks} marks</td></tr>)}</tbody>
   </table></div>
+  <p><a class="btn" href="/exam-dates/exams.ics" download="exam-dates.ics">Add these dates to my calendar</a></p>
   <p class="muted">{exams.source}. {exams.note}</p>
   <p><a href="/grade-boundaries/">Grade boundaries and calculator</a> · <a href="/planner/">Build a revision plan to the first paper</a></p>
   <script>

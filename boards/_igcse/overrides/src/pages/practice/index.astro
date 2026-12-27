@@ -34,6 +34,7 @@ const groups = GROUPS.map((g) => [g.sec + ' ' + g.key.replace('Option: ', ''), g
   </div>
   <script>
     import { loadBank, card, saveScore, clearScores, shuffle } from '../../scripts/player.js';
+    import { celebrate } from '../../scripts/extras.js';
     const $ = (s) => document.querySelector(s);
     let bank = null, queue = [], i = 0, earnedThis = null, roundScores = {}, roundEarned = 0, roundTotal = 0;
     const sel = { topics: new Set(), fmt: '', level: '', n: 5 };
@@ -62,7 +63,7 @@ const groups = GROUPS.map((g) => [g.sec + ' ' + g.key.replace('Option: ', ''), g
       if (i < queue.length - 1) { i++; show(); } else finish();
     });
     function finish() {
-      $('#play').hidden = true; $('#done').hidden = false;
+      $('#play').hidden = true; $('#done').hidden = false; celebrate();
       const names = Object.fromEntries(bank.topics.map((t) => [t.slug, t.name]));
       const rows = Object.entries(roundScores);
       $('#summary').innerHTML = rows.length ? `<p><strong>${roundEarned}/${roundTotal}</strong> this round</p>` + rows.map(([t, r]) => `<div><a href="/questions/${t}/">${names[t] || t}</a>: ${r.e}/${r.m}<div class="bar"><i style="width:${r.m ? Math.round(100 * r.e / r.m) : 0}%"></i></div></div>`).join('') : '<p class="muted">You didn\'t mark any questions this round. Tap an answer, or open the mark scheme and tap the marks you earned, to keep a score.</p>';
