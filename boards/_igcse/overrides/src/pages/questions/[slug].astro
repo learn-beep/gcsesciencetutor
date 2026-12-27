@@ -4,6 +4,7 @@ import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
 import Icon from '../../components/Icon.astro';
 import Hint from '../../components/Hint.astro';
+import Explorer from '../../components/Explorer.astro';
 import { allTopics, questionsForTopic } from '../../lib/data';
 import { badgeClass, badgeText, motifFor, whereExamined } from '../../lib/groups';
 import { S, IG } from '../../lib/subject';
@@ -34,6 +35,8 @@ const shared = (topic.asStatements || []).length;
     </dl>
   </div>
   <div class="score-note" id="myscore" hidden></div>
+
+  <Explorer slug={topic.slug} />
 
     
 

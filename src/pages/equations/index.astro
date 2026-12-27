@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { EQUATIONS, AQA_SEP } from '../../lib/subject';
+import 'katex/dist/katex.min.css';
+import { texFor } from '../../lib/tex';
 const n = EQUATIONS.reduce((k, [, rows]) => k + rows.length, 0);
 const tag = (r) => [r[2] ? 'Separate only' : '', r[3] ? 'Higher tier' : ''].filter(Boolean).join(', ');
 ---
@@ -10,7 +12,7 @@ const tag = (r) => [r[2] ? 'Separate only' : '', r[3] ? 'Higher tier' : ''].filt
   <p>These are the equations on the sheet, in the same order. Ones marked <em>separate only</em> are not in Combined Science; <em>higher tier</em> ones are only needed on the higher-tier papers.</p>
   {EQUATIONS.map(([h, rows]) => <>
     <h2>{h}</h2>
-    <div class="table-wrap"><table><thead><tr><th>Equation</th><th>In words</th><th></th></tr></thead><tbody>{rows.map((r) => <tr><td><strong>{r[0]}</strong></td><td>{r[1]}</td><td class="muted">{tag(r)}</td></tr>)}</tbody></table></div>
+    <div class="table-wrap"><table><thead><tr><th>Equation</th><th>In words</th><th></th></tr></thead><tbody>{rows.map((r) => <tr><td>{texFor(r[0]) ? <span class="eq-tex" set:html={texFor(r[0])} /> : <strong>{r[0]}</strong>}</td><td>{r[1]}</td><td class="muted">{tag(r)}</td></tr>)}</tbody></table></div>
   </>)}
   <p class="muted">Checked against AQA's Physics Equations Sheet for June 2027 (GCSE Physics, 8463). The separate-only labels are the site's, from the specification, and are being checked by our tutor. If anything differs from the sheet in your exam, the sheet is right: please <a href="/report/">tell us</a>. <a href={AQA_SEP} rel="noopener">AQA's Physics resources</a>.</p>
   <h2>Using the sheet in the exam</h2>

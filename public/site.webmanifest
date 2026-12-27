@@ -1,0 +1,15 @@
+{
+  "name": "GCSE Science Tutor",
+  "short_name": "GCSE Science",
+  "description": "Free GCSE Biology, Chemistry and Physics past-paper questions by topic, with mark schemes, flashcards and practice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#14213d",
+  "icons": [
+    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

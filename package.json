@@ -11,6 +11,9 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
-    "astro": "^5.5.0"
+    "astro": "^5.5.0",
+    "canvas-confetti": "^1.9.4",
+    "katex": "^0.16.47",
+    "ts-fsrs": "^5.4.2"
   }
 }

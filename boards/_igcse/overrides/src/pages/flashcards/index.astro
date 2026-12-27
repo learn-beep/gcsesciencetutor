@@ -13,12 +13,21 @@ const n = decks.reduce((k, d) => k + d.terms.length, 0);
   <p class="muted small-text">The cards were written by the site from the {IG.docName} and are being checked by our tutor; <a href="/report/">tell us</a> if you spot an error.</p>
   <div class="table-wrap"><table>
     <thead><tr><th>Topic</th><th>Terms</th><th>Drill</th></tr></thead>
-    <tbody>{sorted.map((d) => <tr><td><a href={`/questions/${d.topic}/`}>{d.name}</a></td><td><a href={`/questions/${d.topic}/terms/`}>{d.terms.length} terms</a></td><td><a href="/practice/define/">Define it</a></td></tr>)}</tbody>
+    <tbody>{sorted.map((d) => <tr><td><a href={`/questions/${d.topic}/`}>{d.name}</a></td><td><a href={`/questions/${d.topic}/terms/`}>{d.terms.length} terms</a> <span class="due-badge" data-due-key={`gcsesci-cards-${d.topic}`} data-legacy={`gcsesci-deck-${d.topic}`} data-total={d.terms.length} hidden></span></td><td><a href="/practice/define/">Define it</a></td></tr>)}</tbody>
   </table></div>
   <h2>How to use them</h2>
   <ul>
-    <li>Say the answer out loud before you flip. Then be honest with "Knew it" or "Didn't know it": the cards you miss come back every round, the ones you know come back less often.</li>
+    <li>Say the answer out loud before you flip. Then be honest with "Knew it" or "Didn't know it": the cards you miss come back tomorrow, the ones you know come back after a few days and then after longer and longer gaps. Nothing is scheduled for after your first exam.</li>
+    <li>Once you have started a deck, this page shows how many of its cards are due today. A few minutes most days beats an hour once a week.</li>
     <li>Aim for the definition that would score full marks: the term's meaning in one precise sentence, using the key words on the card.</li>
     <li>"Print all" on any deck gives you paper cards.</li>
   </ul>
+  <script>
+    import { dueCount } from '../../scripts/due.js';
+    document.querySelectorAll('[data-due-key]').forEach((el) => {
+      const r = dueCount(el.dataset.dueKey, Number(el.dataset.total), el.dataset.legacy);
+      if (!r.started) return;
+      el.hidden = false; el.textContent = r.due ? `${r.due} due today` : 'up to date'; el.classList.toggle('due-none', !r.due);
+    });
+  </script>
 </Base>

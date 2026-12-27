@@ -1,0 +1,38 @@
+// The physics equations typeset at build time with KaTeX, keyed by the plain-text equation in lib/subject.ts.
+// An equation with no entry here shows as plain text, so a new row never breaks the page.
+import katex from 'katex';
+const TEX: Record<string, string> = {
+  'Eₖ = ½ m v²': 'E_k = \\tfrac{1}{2}mv^2',
+  'Eₑ = ½ k e²': 'E_e = \\tfrac{1}{2}ke^2',
+  'Eₚ = m g h': 'E_p = mgh',
+  'ΔE = m c Δθ': '\\Delta E = mc\\,\\Delta\\theta',
+  'P = E / t': 'P = \\dfrac{E}{t}',
+  'P = W / t': 'P = \\dfrac{W}{t}',
+  'Q = I t': 'Q = It',
+  'V = I R': 'V = IR',
+  'P = V I': 'P = VI',
+  'P = I² R': 'P = I^2R',
+  'E = P t': 'E = Pt',
+  'E = Q V': 'E = QV',
+  'ρ = m / V': '\\rho = \\dfrac{m}{V}',
+  'E = m L': 'E = mL',
+  'p V = constant': 'pV = \\text{constant}',
+  'W = m g': 'W = mg',
+  'W = F s': 'W = Fs',
+  'F = k e': 'F = ke',
+  'M = F d': 'M = Fd',
+  'p = F / A': 'p = \\dfrac{F}{A}',
+  'p = h ρ g': 'p = h\\rho g',
+  's = v t': 's = vt',
+  'a = Δv / t': 'a = \\dfrac{\\Delta v}{t}',
+  'v² − u² = 2 a s': 'v^2 - u^2 = 2as',
+  'F = m a': 'F = ma',
+  'p = m v': 'p = mv',
+  'F = m Δv / Δt': 'F = \\dfrac{m\\,\\Delta v}{\\Delta t}',
+  'T = 1 / f': 'T = \\dfrac{1}{f}',
+  'v = f λ': 'v = f\\lambda',
+  'F = B I l': 'F = BIl',
+  'Vₚ / Vₛ = nₚ / nₛ': '\\dfrac{V_p}{V_s} = \\dfrac{n_p}{n_s}',
+  'Vₚ Iₚ = Vₛ Iₛ': 'V_pI_p = V_sI_s',
+};
+export const texFor = (plain: string): string | null => (TEX[plain] ? katex.renderToString(TEX[plain], { throwOnError: true, displayMode: false }) : null);

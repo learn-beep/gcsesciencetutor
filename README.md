@@ -30,3 +30,13 @@ Free AQA GCSE science revision site (higher tier) with Sam as the tutor. Static 
 When AQA publishes the June 2026 papers (after the secure period), rebuild the three banks, re-run `scripts/export.py` for each subject into `boards/<subject>/data`, convert the new crops with `scripts/webp_all.py`, and update `exams.json` and `boundaries.json` each year.
 
 Question papers, mark schemes and examiner reports © AQA. Site © aleveltutors.online Limited (company 14401016).
+
+## Trial extras (branch `trial/extras-and-explorers`, 27 December 2026)
+- **Flashcard scheduling**: `src/scripts/schedule.js` uses ts-fsrs. Each card comes back on a date (missed: tomorrow; known: a few days, then longer), never later than two days before the first paper in `exams.json`. Saved per deck under `gcsesci-cards-<topic>` (the board builds rewrite the prefix). On first use it carries over a student's old box data from `gcsesci-deck-<topic>`. The flashcards index shows "N due today" for decks a student has started (`src/scripts/due.js`).
+- **Explorers**: interactive graphs on three AQA topic pages and any IGCSE topic with the same slug (`src/lib/explorers.ts`, `src/components/Explorer.astro`, `src/scripts/explorers.js`). JSXGraph is vendored in `public/vendor/jsxgraph-<version>/` and loads only when opened. Wording is the site's own, flagged "being checked by our tutor".
+- **Physics equations**: typeset at build time with KaTeX (`src/lib/tex.ts`, keyed by the plain-text equation in `subject.ts`; an equation with no entry shows as text). AQA section only.
+- **Font**: Atkinson Hyperlegible is served from `public/fonts/` instead of Google Fonts, so pages make no third-party font requests. The privacy page says so.
+- **Exam dates**: calendar files at `/<subject>/exam-dates/separate.ics` and `combined.ics` (IGCSE: `exams.ics`), all-day events built from `exams.json`.
+- **Practice and flashcards**: a short confetti burst at the end (`src/scripts/extras.js`), skipped for reduced-motion devices.
+- **Home screen**: `public/site.webmanifest` and a 512 px icon.
+- Do not put board names in `src/scripts/explorers.js` or keep vendored libraries under `src/`: the board builds run `replace.json` over `src/`.
