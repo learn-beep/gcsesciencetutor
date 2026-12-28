@@ -5,6 +5,7 @@ import Motif from '../../components/Motif.astro';
 import Icon from '../../components/Icon.astro';
 import Hint from '../../components/Hint.astro';
 import Explorer from '../../components/Explorer.astro';
+import TopicQuiz from '../../components/TopicQuiz.astro';
 import { allTopics, questionsForTopic } from '../../lib/data';
 import { badgeClass, badgeText, motifFor, whereExamined } from '../../lib/groups';
 import { S, SUBJ } from '../../lib/subject';
@@ -37,6 +38,7 @@ const where = whereExamined(topic);
   <div class="score-note" id="myscore" hidden></div>
 
   <Explorer slug={topic.slug} />
+  <TopicQuiz slug={topic.slug} />
 
     {deck && <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms flashcards ({deck.terms.length})</a><a class="btn" href="/practice/define/"><Icon name="target" />Define-it drill</a></div>}
 

@@ -6,3 +6,5 @@ dist/
 .env
 /past-papers/
 *.zip
+.oak-cache/
+oak-key*

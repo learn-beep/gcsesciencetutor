@@ -478,3 +478,18 @@ blockquote.review footer { color: var(--ink-2); font-size: .9rem; }
 .due-badge { display: inline-block; margin-left: 0.35rem; padding: 0.05rem 0.5rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 0.8rem; font-weight: 700; white-space: nowrap; }
 .due-badge.due-none { background: var(--tint-easy, #e4f3eb); color: var(--easy, #1f7a4d); }
 .eq-tex { font-size: 1.1rem; white-space: nowrap; }
+
+/* ---- Quick quiz on topic pages (Oak National Academy questions) ---- */
+.tquiz { border: 1px solid var(--rule); border-radius: 12px; background: var(--paper); padding: 1rem; margin: 1.5rem 0; }
+.tquiz h2 { margin-top: 0; }
+.tquiz-body[hidden], .tquiz-start[hidden] { display: none; }
+.tquiz-progress { color: var(--ink-2); font-weight: 700; margin: 0 0 0.25rem; }
+.tquiz-q { font-size: 1.1rem; font-weight: 700; margin: 0 0 0.75rem; }
+.tquiz-options { display: grid; gap: 0.5rem; margin-bottom: 0.75rem; }
+.tquiz-opt { text-align: left; font: inherit; color: var(--ink); background: var(--page); border: 2px solid var(--rule); border-radius: 10px; padding: 0.7rem 0.9rem; min-height: 3rem; cursor: pointer; }
+.tquiz-opt[aria-pressed='true'] { border-color: var(--accent); }
+.tquiz-opt:disabled { cursor: default; opacity: 1; }
+.tquiz-opt.is-right { border-color: var(--easy, #1f7a4d); background: var(--tint-easy, #e4f3eb); }
+.tquiz-opt.is-wrong { border-color: var(--hard, #b3261e); background: var(--tint-hard, #fbe9e7); }
+.tquiz-feedback { margin: 0 0 0.75rem; min-height: 1.5rem; }
+.tquiz-score { font-size: 1.25rem; }
