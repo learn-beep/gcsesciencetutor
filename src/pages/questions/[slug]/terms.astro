@@ -10,7 +10,7 @@ const { deck } = Astro.props;
 // The first paper's date caps how far ahead a card can be scheduled.
 const examDate = Object.values(exams as any).filter(Array.isArray).flat().map((p: any) => p.date).filter(Boolean).sort()[0] || '';
 ---
-<Base title={`${deck.name}: key terms flashcards for AQA GCSE ${S}`} description={`${deck.terms.length} key terms for ${deck.name.toLowerCase()} as flip cards, with a definition and an exam tip on each.`} context={`terms:${deck.topic}`} leadLine="Definitions fine but the longer questions slipping? Message us.">
+<Base title={`${deck.name}: AQA GCSE ${S} flashcards`} description={`${deck.terms.length} key terms for ${deck.name.toLowerCase()} as flip cards, with a definition and an exam tip on each.`} context={`terms:${deck.topic}`} leadLine="Definitions fine but the longer questions slipping? Message us.">
   <h1>{deck.name}: key terms</h1>
   <p>{deck.terms.length} terms. Say the definition out loud, tap to check, then say whether you knew it. Cards you know come back after a few days, then after longer; cards you miss come back tomorrow. <a href={`/questions/${deck.topic}/`}>Back to the topic</a></p>
   {deck.checked === false && <p class="muted small-text">These cards were written by the site from the specification and are being checked by our tutor; <a href="/report/">tell us</a> if you spot an error.</p>}
