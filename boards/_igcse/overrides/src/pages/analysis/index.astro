@@ -14,7 +14,7 @@ const own = (p) => p.spec === IG.code;
 const marks = (qual) => (s, area) => allPapers.filter((p) => own(p) && p.qual === qual && p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0);
 const kinds = IG.papers.filter((k) => allPapers.some((p) => own(p) && p.qual === k.k));
 ---
-<Base title={`What comes up in ${IG.short}: marks by topic in every series`} context="analysis">
+<Base title={`What comes up in ${IG.short}: marks by topic in every series`} description={`Marks set on each section of ${IG.short} in every series, counted from our tagging of every question part and shown as heat maps.`} context="analysis">
   <h1>What comes up, paper by paper</h1>
   <p>Marks assessed under each section of the {IG.docName} in each series, from our tagging of every question part. Darker cells carry more marks; the right-hand column is the total. A part that assesses two sections counts its marks under both, and where a series has more than one version of a paper their marks are added together.</p>
   {kinds.map((k) => <>

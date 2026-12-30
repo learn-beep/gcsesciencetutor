@@ -9,7 +9,7 @@ const series = [...new Set(allPapers.filter((p) => p.kind === 'exam').map((p) =>
 const marksFor = (qual) => (s, area) => allPapers.filter((p) => p.qual === qual && p.series === s).reduce((n, p) => n + (weighting.byPaper[p.id]?.[area] || 0), 0);
 const triAreas = areas.filter(([k]) => series.some((s) => marksFor('Trilogy')(s, k)));
 ---
-<Base title={`What comes up in AQA GCSE ${S}: marks by topic, 2018–2025`} context="analysis">
+<Base title={`What comes up in AQA GCSE ${S}: marks by topic, 2018–2025`} description={`Marks set on each part of the AQA GCSE ${S} specification in every higher-tier series, counted from our tagging of every question part and shown as a heat map.`} context="analysis">
   <h1>What comes up, paper by paper</h1>
   <p>Marks assessed under each part of the specification in each series, from our tagging of every question part. Darker cells carry more marks; the right-hand column is the total since June 2018. A part that assesses two areas counts its marks under both, so a column can add up to more than the marks on the papers.</p>
   <h2>Separate {S} (Papers 1 and 2, 200 marks)</h2>
