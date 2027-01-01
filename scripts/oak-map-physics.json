@@ -1,0 +1,109 @@
+{
+  "energy-stores-and-calculations": [
+    "energy-of-moving-objects::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(calculating energy changes|energy of moving objects|energy of (a )?springs?)"
+  ],
+  "specific-heat-capacity-and-power": [
+    "energy-of-moving-particles::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(specific heat|heating different)"
+  ],
+  "conservation-efficiency-and-insulation": [
+    "energy-of-moving-objects::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(efficiency)",
+    "energy-of-moving-particles::insulation"
+  ],
+  "energy-resources": [],
+  "current-potential-difference-and-resistance": [
+    "circuit-components::^(?!.*potential divider)",
+    "electric-fields-and-circuit-calculations::resistance|linking current|moving electric charge",
+    "mains-electricity::calculating with electric charge"
+  ],
+  "series-and-parallel-circuits": [
+    "electric-fields-and-circuit-calculations::parallel",
+    "circuit-components::potential divider"
+  ],
+  "mains-electricity": [
+    "mains-electricity::shock"
+  ],
+  "electrical-power-and-national-grid": [
+    "mains-electricity::national grid|power of an appliance|transformers"
+  ],
+  "static-electricity": [
+    "electric-fields-and-circuit-calculations::electric fields"
+  ],
+  "density-and-changes-of-state": [
+    "particle-explanations-of-density-and-pressure::density",
+    "energy-of-moving-particles::heating curve"
+  ],
+  "internal-energy-and-specific-latent-heat": [
+    "energy-of-moving-particles::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(latent heat|heating curve)"
+  ],
+  "gas-pressure": [
+    "particle-explanations-of-density-and-pressure::changes of pressure"
+  ],
+  "atoms-and-isotopes": [
+    "nuclear-physics::unstable nuclei"
+  ],
+  "radioactive-decay": [
+    "nuclear-physics::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(nuclear decay|half-life|ionising radiation)"
+  ],
+  "contamination-and-irradiation": [],
+  "hazards-and-uses-of-radiation": [],
+  "fission-and-fusion": [
+    "nuclear-physics::power stations"
+  ],
+  "forces-and-resultant-forces": [
+    "forces-make-things-change::two dimensions|balancing"
+  ],
+  "work-done": [
+    "energy-of-moving-objects::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(work done)"
+  ],
+  "forces-and-elasticity": [
+    "energy-of-moving-objects::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(stretching a spring|energy of (a )?springs?)"
+  ],
+  "moments-levers-and-gears": [],
+  "pressure-in-fluids": [
+    "particle-explanations-of-density-and-pressure::pressure in a fluid|upthrust"
+  ],
+  "speed-velocity-and-acceleration": [
+    "measuring-and-calculating-motion::^(?!.*(x/t|v = x|F=kx|kx²|∆Q|Q = m|m l\\)|2ax|beta–plus|E = F|\\(E = 1/2|(?-i:KE|GPE)|\\(E\\))).*(.)"
+  ],
+  "newtons-laws": [
+    "forces-make-things-change::force, mass and acceleration|terminal velocity"
+  ],
+  "stopping-distances": [
+    "forces-make-things-change::stopping"
+  ],
+  "momentum": [
+    "forces-make-things-change::momentum"
+  ],
+  "transverse-and-longitudinal-waves": [
+    "measuring-waves::transverse|longitudinal|wave speed|ripple|water waves"
+  ],
+  "reflection-sound-and-ultrasound": [
+    "measuring-waves::sound|oscilloscope|probing",
+    "electromagnetic-waves::reflection"
+  ],
+  "electromagnetic-spectrum": [
+    "electromagnetic-waves::ionising|absorbing infrared"
+  ],
+  "lenses-and-visible-light": [
+    "electromagnetic-waves::lens"
+  ],
+  "black-body-radiation": [
+    "electromagnetic-waves::black body|emitting infrared"
+  ],
+  "magnets-and-electromagnets": [
+    "electromagnetism::electromagnet"
+  ],
+  "motor-effect": [
+    "electromagnetism::motor"
+  ],
+  "generators-and-transformers": [
+    "electromagnetism::generator",
+    "mains-electricity::transformers"
+  ],
+  "solar-system-and-life-cycle-of-stars": [
+    "gravity-in-space::stellar|birth of a star"
+  ],
+  "red-shift": [
+    "gravity-in-space::changing universe|observing"
+  ]
+}

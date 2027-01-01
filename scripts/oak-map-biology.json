@@ -1,0 +1,86 @@
+{
+  "cell-structure-and-microscopy": [
+    "eukaryotic-and-prokaryotic-cells"
+  ],
+  "cell-division-and-stem-cells": [
+    "cell-division-mitosis-and-meiosis::growth|mitosis",
+    "stem-cells-and-differentiation"
+  ],
+  "diffusion-osmosis-active-transport": [
+    "transport-and-exchange-surfaces-in-humans::diffusion",
+    "coordination-and-control-maintaining-a-constant-internal-environment::osmosis"
+  ],
+  "digestive-system-and-enzymes": [
+    "biological-molecules-and-enzymes"
+  ],
+  "heart-blood-and-circulation": [
+    "transport-and-exchange-surfaces-in-humans::^(?!.*diffusion)"
+  ],
+  "non-communicable-diseases": [
+    "health-and-disease::non-communicable"
+  ],
+  "plant-tissues-and-transport": [
+    "transport-and-exchange-surfaces-in-plants"
+  ],
+  "communicable-diseases": [
+    "health-and-disease::^(?!.*non-communicable)"
+  ],
+  "immune-system-and-vaccination": [
+    "defences-against-pathogens-the-human-immune-system-and-vaccination"
+  ],
+  "monoclonal-antibodies": [],
+  "plant-disease": [],
+  "photosynthesis": [
+    "photosynthesis-requirements-and-products",
+    "photosynthesis-factors-affecting-the-rate"
+  ],
+  "respiration": [
+    "aerobic-and-anaerobic-cellular-respiration"
+  ],
+  "nervous-system": [
+    "coordination-and-control-the-human-nervous-system"
+  ],
+  "blood-glucose-and-diabetes": [
+    "coordination-and-control-hormones-and-the-human-endocrine-system"
+  ],
+  "kidneys-and-water-balance": [
+    "coordination-and-control-maintaining-a-constant-internal-environment::^(?!.*osmosis and sugar)"
+  ],
+  "reproductive-hormones-and-contraception": [
+    "hormones-and-human-reproduction"
+  ],
+  "plant-hormones": [
+    "plant-growth-and-development"
+  ],
+  "reproduction-and-meiosis": [
+    "cell-division-mitosis-and-meiosis::meiosis|reproduction"
+  ],
+  "dna-and-protein-synthesis": [
+    "dna-and-the-genome"
+  ],
+  "genetic-inheritance": [
+    "inheritance-genotype-and-phenotype"
+  ],
+  "variation-evolution-and-genetic-engineering": [
+    "variation-and-natural-selection-at-the-genetic-level",
+    "gene-technology"
+  ],
+  "evolution-evidence-and-fossils": [
+    "fossil-evidence-selective-breeding-and-explaining-evolution"
+  ],
+  "classification": [
+    "classification-in-modern-biology"
+  ],
+  "adaptations-and-interdependence": [
+    "living-organisms-and-their-environments::^(?!.*decompos)"
+  ],
+  "ecosystems-and-cycles": [
+    "living-organisms-and-their-environments::decompos|cycle"
+  ],
+  "biodiversity-and-human-impact": [
+    "biomass-transfer-food-security-and-biodiversity::human|biodiversity"
+  ],
+  "trophic-levels-and-food-security": [
+    "biomass-transfer-food-security-and-biodiversity::trophic|biomass|food"
+  ]
+}
