@@ -1,0 +1,90 @@
+{
+  "atoms-isotopes-and-electrons": [
+    "atomic-structure-and-the-periodic-table::atom"
+  ],
+  "periodic-table-and-groups": [
+    "atomic-structure-and-the-periodic-table::modern periodic table",
+    "groups-of-the-periodic-table"
+  ],
+  "transition-metals": [
+    "industrial-chemistry::transition metals"
+  ],
+  "ionic-covalent-and-metallic-bonding": [
+    "structure-and-bonding"
+  ],
+  "structure-and-properties": [
+    "chemistry-of-carbon::structure and properties|state changes",
+    "states-of-matter"
+  ],
+  "carbon-structures": [
+    "chemistry-of-carbon::bonding to carbon"
+  ],
+  "nanoparticles": [],
+  "conservation-of-mass-and-relative-formula-mass": [
+    "atomic-structure-and-the-periodic-table::relative formula mass",
+    "calculations-involving-masses::balancing|mass in a chemical reaction(?!: using moles)"
+  ],
+  "moles-and-reacting-masses": [
+    "calculations-involving-masses::moles|empirical|determining an equation"
+  ],
+  "yield-and-atom-economy": [],
+  "concentration-and-titration-calculations": [],
+  "gas-volumes": [],
+  "reactivity-of-metals": [
+    "using-earths-resources::reactivity series|redox"
+  ],
+  "acids-salts-and-neutralisation": [
+    "making-salts"
+  ],
+  "ph-titrations-and-strong-acids": [],
+  "electrolysis": [
+    "electrolysis"
+  ],
+  "exothermic-and-endothermic-reactions": [
+    "energy-changes-in-reactions"
+  ],
+  "cells-and-fuel-cells": [],
+  "rates-of-reaction": [
+    "rate-of-reaction"
+  ],
+  "reversible-reactions-and-equilibrium": [
+    "industrial-chemistry::equilibrium"
+  ],
+  "crude-oil-and-alkanes": [
+    "chemistry-of-carbon::hydrocarbons"
+  ],
+  "cracking-and-alkenes": [
+    "organic-chemistry::alkenes"
+  ],
+  "alkenes-alcohols-and-carboxylic-acids": [
+    "organic-chemistry::alkenes|alcohols|carboxylic"
+  ],
+  "polymers": [
+    "organic-chemistry::polymer",
+    "using-earths-resources::polymer"
+  ],
+  "purity-formulations-and-chromatography": [
+    "separating-substances::chromatogra"
+  ],
+  "tests-for-gases": [],
+  "identifying-ions": [
+    "chemical-analysis::identifying|ion tests"
+  ],
+  "earths-atmosphere": [
+    "atmosphere-and-changing-climate::carbon dioxide in the atmosphere"
+  ],
+  "greenhouse-gases-and-climate-change": [
+    "atmosphere-and-changing-climate::greenhouse|carbon dioxide"
+  ],
+  "atmospheric-pollutants": [
+    "atmosphere-and-changing-climate::acid rain"
+  ],
+  "earths-resources-and-water": [
+    "separating-substances::water sample|distillation"
+  ],
+  "life-cycle-assessment-and-recycling": [],
+  "using-materials": [],
+  "haber-process-and-fertilisers": [
+    "industrial-chemistry::ammonia|balance between rate"
+  ]
+}
